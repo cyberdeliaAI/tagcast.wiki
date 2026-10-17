@@ -1,0 +1,79 @@
+# 1001 Albums
+
+[Documentation home](Home)
+
+Based on [*1001 Albums You Must Hear Before You Die*](https://en.wikipedia.org/wiki/1001_Albums_You_Must_Hear_Before_You_Die),
+edited by **Robert Dimery**, with contributions from music critics.
+
+Enable **1001 Albums** in **Settings → Discovery** and save. The sidebar then shows
+the optional listening list. Press **Analyse my library** to compare it with your
+loaded albums. Enabling the feature or opening the page never starts an analysis.
+
+The page separates **In your library**, **Possible matches** and **Not found**.
+Small decade buttons filter by the reference release year; **Year · oldest first**
+and **Year · newest first** sort the complete filtered selection before pagination.
+These choices combine with search and matching status and are restored on Back.
+Open or queue a found album as usual. Multiple discs/editions count once for each
+reference entry. Results are saved locally for your account; library changes are
+flagged and require **Analyse again**. No audio is scanned and nothing is written
+to iBroadcast.
+
+Uncheck **Show matching details**, next to **Analyse again**, to hide the match
+labels and the choose/change/undo link buttons on cards. Check it again to manage
+links. This display choice is saved on this computer, including after a restart
+or when Tagcast opens on a different local port or in another browser. Matches and links stay saved. Album names, editions, counts, filters and queue actions remain available.
+
+Open a confirmed matching album to find **About this album** above its tracks.
+Expand it for a locally bundled background text, with Wikipedia attribution and
+license links. All 1,001 reference entries have a background text; reviewed title
+and credit variants keep their original reference IDs. Reading a text makes no request to
+Wikipedia or 1001 Albums Generator. See [offline texts and the capture tool](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md#offline-album-background)
+for the comparison report and adding reviewed source links.
+
+Choose **Confirm match…** for a possible match, or **Choose album…** to search your
+loaded library and select the correct album yourself. Confirm with **Use this
+album**. It then counts as found and is marked **Linked by you**. Manual links stay
+local to your account and survive **Analyse again**. Use **Change link…** or **Undo
+link** to revise a choice; undo restores the automatic analysis result.
+
+The bundled selection contains the supplied 1,001 albums from 1955–2007, with repaired
+characters, titles, artist names, swapped columns and selected release years. The
+original entry order and manual links remain intact. After updating, restart Tagcast
+and choose **Analyse again** to use the revised reference. Matching allows recognised remaster/deluxe suffixes while
+retaining live/remix distinctions. A match does not confirm that every track is
+present. See [reference cleanup and matching details](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md).
+
+<details>
+<summary><b>1001 Albums: results and choosing your edition</b></summary>
+
+**In your library:** browse the matched albums, filter by decade and sort by year.
+
+![1001 Albums showing matched albums, decade buttons and matching filters](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/1001-albums-found.png)
+
+**Not found:** grey, softened placeholders keep missing entries visible in the list.
+
+![Missing reference albums shown with grey placeholder covers](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/1001-albums-missing.png)
+
+**Possible matches:** compare suggested editions before confirming them.
+
+[Earlier-interface example of possible matches](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshots/1001-albums-possible.png).
+The current capture set has no unresolved possible matches.
+
+**Confirm a match:** check the album and choose **Use this album** to save a local link.
+
+![Local album chooser finding Lady Soul with bonus selections by Aretha Franklin, with Use this album](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/1001-albums-chooser.png)
+
+**Search the reference list:** find entries by artist or title. To choose a local
+edition, use the search field in the chooser shown above.
+
+![1001 Albums reference-list search showing Emmylou Harris and Violent Femmes results](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/1001-albums-reference-search.png)
+
+**Album background:** open a confirmed match to read its locally bundled, attributed text.
+
+![In The Wee Small Hours by Frank Sinatra with About this album expanded and the Wikipedia and CC BY-SA attribution visible](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/1001-albums-background.png)
+
+Background text: adapted from [Wikipedia contributors, *In the Wee Small Hours*](https://en.wikipedia.org/wiki/In_the_Wee_Small_Hours),
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The source and
+license links are visible below the text; [text-license notice](https://github.com/cyberdeliaAI/tagcast/blob/main/src/tagcast/static/1001-album-notes-LICENSE.txt).
+
+</details>
