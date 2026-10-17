@@ -31,6 +31,26 @@ Sonos or Safari's native AirPlay picker.
 
 Each archive has a separate `.sha256` checksum file under Assets. See the [standalone guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/native-builds.md) for checksum verification, the bundled browser CLI and platform requirements. GitHub's **Source code** archives are for the source installation below.
 
+## Connect your iBroadcast account
+
+Tagcast initially shows a demo library. To load your own collection:
+
+1. Click **Connect iBroadcast** at the bottom of the left sidebar, or
+   **Demo · Connect** at the top right. On a small screen, open the navigation
+   menu to reach the sidebar controls.
+2. If **Use Tagcast sign-in** appears, select it first. Choose **Sign in with a
+   code**, then **Open iBroadcast sign-in**. Sign in on the iBroadcast website,
+   enter the code if asked, and click **Allow** to grant the requested access.
+3. After the authorization success message, return to the Tagcast window. The
+   website's “return to your device” means return to Tagcast on this computer.
+   Keep Tagcast open: it should show **Loading library…**, then **Live** and
+   replace the demo with your own artists and albums. The first download of a
+   large library can take a little while.
+
+No client ID, client secret or redirect-URL setup is needed for this sign-in.
+See [Connecting to iBroadcast](Connecting-to-iBroadcast) for the complete steps
+and [what to check if the demo remains](Connecting-to-iBroadcast#if-tagcast-still-shows-the-demo).
+
 ## Homebrew on macOS
 
 Install the same standalone app through the [Cyberdelia Homebrew tap](https://github.com/cyberdeliaAI/homebrew-apps):
