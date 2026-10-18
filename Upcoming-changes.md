@@ -153,6 +153,12 @@ results. Stop/resume and JSON report export remain available; progress counts di
 records, while the selection shows affected tracks. No normal metadata History or
 automatic batch Undo is added.
 
+**Album artist cleanup in progress:** original screenshot supplied on 18 October
+2026, showing an approved run. Confirmed discs have been read back; **Sent / checking**
+discs are still awaiting confirmation. This is an unreleased source build.
+
+![Album artist cleanup running with separate primary and additional names and checked disc progress](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/cleanup-album-artists-running.png)
+
 The iBroadcast **Show Additional Artists and Composers** display option may remain
 off. It does not remove saved credits or gate Tagcast's native reads. New names
 split from the primary field use the **Artist** role, which iBroadcast treats as

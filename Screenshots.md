@@ -2,12 +2,14 @@
 
 [Documentation home](Home)
 
-Captured on 16 October 2026 while preparing 0.50.0, with the cassette logo,
+Most screenshots were captured on 16 October 2026 while preparing 0.50.0, with the cassette logo,
 compact sidebar, album breadcrumbs, tags and Sound controls. Some captures still
 show the previous development version beside Settings. All supplied originals
 are indexed in the [capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshot-checklist.md), which also
 records the supplied views and accepted earlier-interface examples. The older
 sign-in illustration and linked cleanup examples retain their earlier styling.
+The album artist cleanup screenshot was supplied on 18 October 2026 and shows an
+unreleased source build; it is labelled below.
 
 <details open>
 <summary><b>Artists, albums and reviewed album selection</b></summary>
@@ -72,6 +74,13 @@ Artwork has its own comparison and save action.
 [Earlier-interface credit cleanup preview](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshots/cleanup-artists-preview.png)
 · [Earlier-interface genre cleanup progress](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshots/cleanup-genres-running.png).
 These earlier examples are retained; a new cleanup session is not needed for documentation.
+
+**Album artist cleanup (unreleased):** an approved run splitting semicolon-separated
+names into a primary artist and additional album artists. This original capture
+from 18 October 2026 shows progress, not a completed job. Available in current
+source builds; see [Upcoming changes](Upcoming-changes#split-combined-album-artists-in-cleanup).
+
+![Album artist cleanup in progress with primary and additional names, confirmed discs and pending read-back](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/cleanup-album-artists-running.png)
 
 </details>
 
