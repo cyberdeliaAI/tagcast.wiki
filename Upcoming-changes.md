@@ -94,8 +94,12 @@ One exact artist/title match is required, allowing differences in case and spaci
 while preserving accents, punctuation, numbered volumes and edition/version text.
 Uncertain matches are left unresolved; some albums have no English description.
 Check the source link, since names alone cannot prove the identity of a release.
-Existing **1001 Albums** texts remain in their own panel with their Wikipedia
-attribution and license links.
+**1001 Albums texts take priority.** When that feature is enabled and a confirmed
+album has an available reference text, Tagcast shows only that text, retaining its
+Wikipedia attribution and license links. It does not read or request TheAudioDB
+text for that album. Tagcast waits for the local report/text check before choosing
+a source; it never starts a 1001 Albums analysis automatically. Albums without an
+available confirmed reference text can still use TheAudioDB.
 
 Public text is stored in `album-information.sqlite3` in Tagcast's settings folder.
 Available text is reused for 30 days before checking again when the album is
