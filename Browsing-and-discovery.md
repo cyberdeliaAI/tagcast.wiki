@@ -2,6 +2,10 @@
 
 [Documentation home](Home)
 
+> **Upcoming version:** [artist favourites, biographies, rating and upload-date
+> sorting](Upcoming-changes) are available in the development source and are not
+> included in the published 0.60.0 downloads.
+
 Tagcast starts on **Album artists**. Choose an artist to see their albums, or use **Albums** to browse the whole collection. Search, filter, sort, and switch between covers and a compact list. Choose **24, 50, 100 or 200 items per page**; Tracks and Favourites offer 50, 100 or 200.
 
 | Page | What you can do |

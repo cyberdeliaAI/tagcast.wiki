@@ -18,6 +18,7 @@
 - [Settings and help](Settings-and-help)
 
 **More**
+- [Upcoming changes (unreleased)](Upcoming-changes)
 - [Screenshots](Screenshots)
 - [Development](Development)
 - [Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)

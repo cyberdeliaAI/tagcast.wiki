@@ -2,6 +2,10 @@
 
 [Documentation home](Home)
 
+> **Upcoming version:** [artist favourites, native artist stars and the shared
+> Favourites page](Upcoming-changes) are available in the development source.
+> The 0.60.0 downloads keep the track and album controls described below.
+
 ## Album hearts and stars
 
 The album page has native **0–5 star ratings** and a separate **album favourite**

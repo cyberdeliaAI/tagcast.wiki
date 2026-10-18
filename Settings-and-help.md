@@ -2,6 +2,10 @@
 
 [Documentation home](Home)
 
+> **Upcoming version:** [optional artist biographies, Export changes in Settings
+> and Electron Help opening the Wiki](Upcoming-changes) are documented separately
+> until the next release. The 0.60.0 downloads retain their current interface.
+
 ## Interface and playback settings
 
 **Settings** in the sidebar contains playback recording, online sources and keys,

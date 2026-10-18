@@ -2,6 +2,10 @@
 
 [Documentation home](Home)
 
+> **Upcoming version:** [the new Sound icon, player tint and track-row
+> refinements](Upcoming-changes#appearance-refinements) are in the development
+> source. They are not included in the published 0.60.0 downloads.
+
 Open an album and choose **Play album**, or use ▶ beside a track to start there and continue through the album. Playback continues while you browse or edit another album.
 
 | Control | What happens |
