@@ -4,7 +4,7 @@ Tagcast is a local metadata editor and music player for iBroadcast. Use the Elec
 
 [Download Tagcast 0.60.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.60.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
-**In development:** artist favourites and ratings, optional biographies, a shared
+**In development:** artist favourites and ratings, optional artist and album background texts, a shared
 Favourites page and interface refinements are documented in
 [Upcoming changes (unreleased)](Upcoming-changes). These are in the current source
 code and are not included in the 0.60.0 desktop downloads.

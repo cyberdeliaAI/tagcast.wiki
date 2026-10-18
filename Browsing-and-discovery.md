@@ -2,7 +2,7 @@
 
 [Documentation home](Home)
 
-> **Upcoming version:** [artist favourites, biographies and new rating/date sorts](Upcoming-changes),
+> **Upcoming version:** [artist favourites, biographies, album information and new rating/date sorts](Upcoming-changes),
 > plus [combined filter/sort menus with hidden empty filters](Upcoming-changes#combined-browse-menus),
 > are available in the development source, outside the published 0.60.0 downloads.
 

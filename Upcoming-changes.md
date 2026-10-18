@@ -76,6 +76,40 @@ averaging ratings from that artist's albums.
 Sorting reuses the loaded album summaries; it does not download track details.
 Stars remain separate from metadata Change history and Undo.
 
+## Optional album information
+
+1. Open **Settings → Album information**.
+2. Enable **Show album information from TheAudioDB**, then save Settings.
+3. Open an album and expand **About this album · TheAudioDB** to read the
+   available English background text and follow its source link.
+
+This option is **off by default** and independent of artist biographies and
+1001 Albums. Enabling it does not scan your collection or fetch any text by
+itself. Visiting an album first checks the local cache; only missing or expired
+information is fetched in the background. Only the stored primary album artist
+and full album title are sent to TheAudioDB, without credentials or track lists.
+Album controls and playback stay available while text loads or if a lookup fails.
+
+One exact artist/title match is required, allowing differences in case and spacing
+while preserving accents, punctuation, numbered volumes and edition/version text.
+Uncertain matches are left unresolved; some albums have no English description.
+Check the source link, since names alone cannot prove the identity of a release.
+Existing **1001 Albums** texts remain in their own panel with their Wikipedia
+attribution and license links.
+
+Public text is stored in `album-information.sqlite3` in Tagcast's settings folder.
+Available text is reused for 30 days before checking again when the album is
+revisited. Missing or ambiguous results are remembered for one day. The cache
+holds at most 5,000 records / 20 MiB of content, plus SQLite overhead. Turning
+the option off stops lookups and retains the cache. A multi-disc album makes
+one lookup for its displayed identity.
+
+Cached text stays visible while refreshing. After a provider failure, **Try again
+at …** shows when a manual retry becomes available; Tagcast does not retry by
+itself. Expanding the text adds no history entry, and Back preserves the panel's
+open/closed state within the current page session. Nothing is written to
+iBroadcast. This uses the free API and does not add a Premium key.
+
 ## Optional artist biographies
 
 1. Open **Settings → Artist biographies**.
