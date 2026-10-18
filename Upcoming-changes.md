@@ -60,6 +60,14 @@ browser-local change-history download.
 See the [format and completeness guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/metadata-export.md).
 This feature is in current source/test builds, not the published 0.60.0 downloads.
 
+## Library loading feedback
+
+Loading the library now shows a visible message and a moving progress bar beneath
+the header, on every page. This appears during startup and **Reload library**, even
+when the library information banner is hidden. It clears when loading finishes or
+fails. The bar is indeterminate: the current whole-response library request does
+not provide reliable intermediate percentages. An ordinary reload keeps audio playing.
+
 ## Import playlists from CSV
 
 Open **Playlists → Import CSV…**. The import creates a **new private iBroadcast
@@ -103,9 +111,24 @@ metadata, artwork, favourites or the current play queue.
    keeps CSV order, omits skipped/blank records and retains repeated selected track IDs
    once, at their first position. It does not sort by a rank/date column.
 6. Choose **Create private playlist in iBroadcast** and wait for the read-back
-   confirmation. The playlist then opens normally; use the existing cover and folder
+   confirmation. When unresolved records remain, a **Playlist created** screen lets
+   you export them before choosing **Open imported playlist**. Otherwise the playlist
+   opens immediately. Use the existing cover and folder
    controls to organise it further. If creation is uncertain, check **Playlists** before
    importing again; the same reviewed creation cannot be sent twice.
+
+**Export N unresolved records as CSV** is available beside the matches, in the final
+review and after a partial import. It includes every unresolved row across all pages,
+with the original columns, cell values and CSV order. Automatically matched, manually
+chosen and explicitly skipped records are excluded. You can review the file or import
+it again later. Tagcast adds no native track IDs or replacement metadata to the file.
+
+The download uses UTF-8 with a BOM, commas and quoted multiline cells. A short Tagcast
+format line allows spreadsheet-safe text escaping to be reversed automatically during
+re-import; keep that line when editing the file. Re-import can accept these identified
+Tagcast exports up to 12 MB. Confirm column mappings, duration units and artist-name
+splitting as usual. Download before closing the import dialog: the draft is held only
+in memory, expires after one hour and is not retained for a restart.
 
 Parsing, matching and manual search use only the loaded library on the local server.
 CSV cells remain text: URLs, Spotify links, ISRCs, artwork URLs and other unlinked
