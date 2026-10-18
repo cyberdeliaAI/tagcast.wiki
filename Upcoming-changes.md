@@ -3,8 +3,21 @@
 [Documentation home](Home)
 
 The previously listed features were released in **[Tagcast 0.70.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.0)**.
-There are no further unreleased changes documented here. Current instructions
-have moved to the relevant guide pages; the links below preserve earlier bookmarks.
+Current instructions for that release have moved to the relevant guide pages;
+the links below preserve earlier bookmarks.
+
+## Playlist playback marker
+
+The current source/test builds mark the playing track in playlist lists with the
+same quiet background, left accent stripe and speaker icon as album tracks. The
+playlist position becomes Play on hover or keyboard focus, and the speaker while
+playing. The marker follows track changes, pause, resume and stopping, including
+when returning to a playlist during playback or browsing a large playlist page.
+Numbering remains the position in the playlist, not the track number on its album.
+
+This uses the existing player and loaded row IDs, without extra library requests,
+metadata writes or replacing the queue when opening a list. The change is not
+included in the published 0.70.0 downloads.
 
 ## Connection reliability
 

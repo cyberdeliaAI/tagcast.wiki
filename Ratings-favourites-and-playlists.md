@@ -2,6 +2,10 @@
 
 [Documentation home](Home)
 
+> **Upcoming version:** [playlist rows show the playing track with a speaker and
+> highlight](Upcoming-changes#playlist-playback-marker). This is available in source/test
+> builds; the published 0.70.0 downloads retain their current playlist list.
+
 ## Album hearts and stars
 
 The album page has native **0–5 star ratings** and a separate **album favourite**
