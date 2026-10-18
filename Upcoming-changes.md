@@ -22,16 +22,25 @@ This improvement is in current source/test builds, not the published 0.60.0 down
 
 ## Choose existing artists while editing
 
-The **Album artist**, individual **Track artist** and additional artist/credit name
-fields now offer a searchable list of existing library artists. Click the arrow to
-browse, or type part of a name to filter. Choose with the mouse or Up/Down and Enter;
-Escape closes the list and Tab continues through the form. A new name can still be
-typed normally. Selecting a name only changes the draft; review and save are unchanged.
+The **Album artist**, individual **Track artist**, additional artist/credit name,
+**Genres** and **Composers** fields now offer searchable lists of existing library
+names. Click the arrow to browse, or type part of a name to filter. Choose with the
+mouse or Up/Down and Enter; Escape closes the list and Tab continues through the
+form. A new name can still be typed normally. Selection only changes the draft;
+review and save are unchanged.
 
-The list reuses names already loaded with the library, including track-only artists.
-It displays up to 40 matches at once and makes no extra iBroadcast or provider requests.
-Use more of the name to narrow a longer list. Genre labels and credit phrases keep their
-existing controls.
+Genres and composers work on the selection-wide fields and on individual tracks.
+Selecting a suggestion adds one complete chip. A stored genre such as `Pop;Rock`
+stays one label until you explicitly choose **Split**. The first genre remains the
+main genre. Free typing still accepts Enter or `;` to add another label, and existing
+length/count limits remain in place without silently truncating text.
+
+Artist choices reuse loaded native names, including track-only artists. Genre choices
+use exact active labels, and composer choices use existing composer credits. The small
+unique catalogues are collected during the existing album-summary pass and refreshed
+with confirmed read-backs; no extra iBroadcast or provider request or full track view
+is needed. Lists display up to 40 matches at once; type more to narrow a longer list.
+Credit phrases keep their existing free-text field.
 
 ## Artist favourites
 
