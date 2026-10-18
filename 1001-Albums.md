@@ -2,6 +2,10 @@
 
 [Documentation home](Home)
 
+> **Upcoming version:** [album background texts also work with the discovery option
+> off, without running an analysis, and take priority over optional TheAudioDB text](Upcoming-changes#optional-album-information).
+> The 0.60.0 downloads retain their existing behaviour.
+
 Based on [*1001 Albums You Must Hear Before You Die*](https://en.wikipedia.org/wiki/1001_Albums_You_Must_Hear_Before_You_Die),
 edited by **Robert Dimery**, with contributions from music critics.
 
