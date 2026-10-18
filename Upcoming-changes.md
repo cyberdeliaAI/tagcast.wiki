@@ -84,6 +84,12 @@ text stays available during a refresh. The cache is limited to 5,000 records and
 20 MiB of stored content, plus SQLite overhead. Turning the feature off stops
 future lookups and keeps the existing cache.
 
+After a temporary provider failure, **Try again at …** shows when another attempt
+is available. The button becomes usable at that time without fetching automatically;
+click it to retry. Cached text stays visible and the biography stays open during
+the retry. Artists without a stored name are not looked up using the **Unknown
+artist** display placeholder; the page explains that a name is needed.
+
 Exact artist names are matched; ambiguous results are left unresolved. A
 same-name result can still describe a different artist, so check the attribution
 link. Text may be missing or outdated. The feature uses TheAudioDB's free API;
