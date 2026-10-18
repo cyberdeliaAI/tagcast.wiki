@@ -2,12 +2,6 @@
 
 [Documentation home](Home)
 
-> **Upcoming version:** [the new Sound icon, player tint and track-row
-> refinements](Upcoming-changes#appearance-refinements) are in the development
-> source. They are not included in the published 0.60.0 downloads.
-> [Track thumbs-down and large-playlist playback](Upcoming-changes#track-thumbs-down)
-> are also documented as unreleased.
-
 Open an album and choose **Play album**, or use ▶ beside a track to start there and continue through the album. Playback continues while you browse or edit another album.
 
 | Control | What happens |
@@ -25,7 +19,7 @@ Open an album and choose **Play album**, or use ▶ beside a track to start ther
 
 Use the player's previous/next buttons, seek bar and volume controls while browsing. Its album artist and album title link to their pages. A third line appears when the track artist differs; that name opens albums featuring that track artist.
 
-The **speaker button → Sound** always provides a **Player volume** slider and
+The **speaker-cabinet button → Sound** always provides a **Player volume** slider and
 **Mute**, independently of the browser's native media controls. It adjusts the same
 audio element without restarting playback or changing the queue, and follows
 volume changes made through the native controls. It controls this player, separately
@@ -129,3 +123,9 @@ These flows are covered by mock API/WebSocket tests and browser interaction chec
 compatibility with a particular real iBroadcast device still requires its live
 session and the additional OAuth consent. Queue synchronisation is independent
 of optional play reporting and is off by default.
+
+See [track thumbs-down](Ratings-favourites-and-playlists#track-thumbs-down) and
+[large playlists](Ratings-favourites-and-playlists#large-playlists) for native track
+ratings and playback from the current playlist page. The Sound icon is separate
+from the native player volume icon; the native panel follows the selected colour
+palette where the browser supports it.

@@ -4,11 +4,12 @@
 
 The application uses a Python server and plain JavaScript. Standalone packaging and release checks are described in [native builds](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/native-builds.md).
 
-The development source also contains [artist profiles](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/artist-profiles.md):
+Tagcast 0.70.0 includes [artist profiles](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/artist-profiles.md):
 local account-specific favourites, native artist ratings and optional, lazily cached
 TheAudioDB biographies. These use the same server and frontend, with Python's
 standard-library SQLite and no new runtime dependency. See
-[Upcoming changes (unreleased)](Upcoming-changes) for availability and user instructions.
+[ratings and favourites](Ratings-favourites-and-playlists) and
+[background texts](Browsing-and-discovery#optional-artist-biographies) for user instructions.
 The Electron shell shares those files unchanged; its lifecycle and navigation tests
 run with `node --test electron/tests/*.test.cjs`. Node.js is only needed to develop
 or build the desktop shell, not to use a packaged download or the Python/browser route.

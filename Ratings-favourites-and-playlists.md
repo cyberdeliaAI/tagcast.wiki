@@ -2,17 +2,13 @@
 
 [Documentation home](Home)
 
-> **Upcoming version:** [artist favourites, native artist stars, track thumbs-down,
-> the shared Favourites page, large-playlist browsing, playlist covers, folders and CSV import](Upcoming-changes) are available in the development source.
-> The 0.60.0 downloads keep the track and album controls described below.
-
 ## Album hearts and stars
 
 The album page has native **0–5 star ratings** and a separate **album favourite**
 heart. Stars are saved to iBroadcast. The heart is saved locally per account in
 `~/.tagcast/album-favourites.json` (or `TAGCAST_HOME`); it survives restarts and is
 shared by browsers using that Tagcast settings folder. It does not sync to other
-computers or change album/track ratings, tags or playlists. **Album favourites**
+computers or change album/track ratings, tags or playlists. **Favourites → Albums**
 lists these hearts using existing summaries. A merged set appears once when every
 disc is a favourite, independently of its stars.
 
@@ -38,7 +34,7 @@ same for a selected track without loading its entire album. Choose a private new
 or find an existing playlist by name; **Add current queue…** on a playlist page
 appends directly to that playlist after review. Repeated track IDs are retained
 once in their first position, as iBroadcast's append operation does. System
-playlists and folders cannot be edited. Nothing is sent until **Save to
+playlists cannot be edited; folders have separate reference-management controls. Nothing is sent until **Save to
 iBroadcast**, and a stale preview is rejected before writing. A failed/uncertain
 creation or append is never retried automatically; inspect Playlists first.
 
@@ -50,6 +46,197 @@ is read back, cannot be undone in Tagcast and is never retried automatically.
 
 ## Track favourites
 
-Click the **heart** on an album track, a track search result or the player to add or remove a favourite. **Favourites** gives you a searchable, paginated list of your liked tracks; you can play them or add them to the queue.
+Click the **heart** on an album track, a track search result or the player to add or remove a favourite. **Favourites → Tracks** gives you a searchable, paginated list of your liked tracks; you can play them or add them to the queue.
 
 Favourites use **iBroadcast's native track ratings**: adding sets the rating to **5**, and removing clears it to **0**. Tracks rated 5 or higher are already included. Replacing a lower nonzero rating asks for confirmation first. These changes save directly, check the displayed rating against iBroadcast and read the result back. They are separate from metadata Change history and Undo.
+
+## Artist favourites
+
+Open an album artist and click the **heart beside their name**. A filled heart
+marks that artist as a favourite and also appears on their card. To find them,
+choose **Album artists → Favourite artists** in the filter, or use
+**Favourites → Album artists**.
+
+Artist hearts are saved locally per iBroadcast account in
+`artist-favourites.json`, in the normal Tagcast settings folder (`~/.tagcast/`
+unless `TAGCAST_HOME` overrides it). They survive restarts and are shared by
+browsers connecting to the same settings folder. They do not sync to another
+computer. If one displayed artist name represents several native artist IDs, the
+heart applies to that complete group. Renaming an artist retains their saved ID.
+
+Changing the heart never changes artist, album or track stars, tags or playlists.
+It does not write to iBroadcast or add a metadata Change history entry.
+
+## One Favourites page
+
+The sidebar has one **Favourites** shortcut, with three tabs:
+
+| Tab | What it shows | Where it is stored |
+|---|---|---|
+| **Tracks** | Tracks marked with a favourite heart. | Native iBroadcast track ratings: adding sets 5, removing clears to 0. |
+| **Albums** | Albums whose independent local hearts are filled. | Local account-specific album favourites. |
+| **Album artists** | Artists whose local hearts are filled. | Local account-specific artist favourites. |
+
+Each tab keeps its own search and position when switching or returning from an
+album/artist. Use a mouse or touch; keyboard users can select tabs with Left/Right
+or Home/End. Existing track and album favourite addresses still work. The former
+separate Album favourites sidebar shortcut moves into this page.
+
+## Artist stars and sorting
+
+Below an album artist's name, **iBroadcast rating** offers 1–5 stars and **Clear**
+when rated. These stars are saved to iBroadcast and checked again after writing.
+The local favourite heart remains independent. Wait for the saved confirmation;
+if the result is uncertain, reload before trying again.
+
+One displayed name can represent several native artist IDs. Different ratings are
+identified explicitly; choosing a rating applies to the complete named group.
+The control and rating sort use the lowest value in a mixed group, rather than
+averaging ratings from that artist's albums.
+
+- **Album artists** and the **Album artists favourites tab** can sort by rating,
+  highest or lowest first.
+- **Albums**, including an artist's album collection, can sort by album rating
+  and **Date uploaded**, newest or oldest first.
+- Date uploaded uses the latest known upload among active tracks in the displayed
+  album, including all discs of a set. It is not the album's release date.
+- Unrated items and unknown upload dates stay at the end in either direction.
+  Names break ties. There is no upload-date sort for artists.
+
+Sorting reuses the loaded album summaries; it does not download track details.
+Stars remain separate from metadata Change history and Undo.
+
+## Track thumbs-down
+
+The **thumbs-down** button appears beside the track favourite heart, including in
+the player. It uses iBroadcast's native track rating **1**. The heart uses **5**;
+click the active heart or thumbs-down to clear the rating to **0**. These are choices
+for the same native track rating, so a track cannot be both liked and disliked.
+Replacing an existing nonzero rating asks for confirmation.
+
+An active or pending thumbs-down remains visible, just like a filled heart. Other
+row actions appear on hover/focus and stay visible on touch devices. Wait for the
+read-back confirmation before treating the rating as saved. A dislike does not
+skip the track, remove it from a playlist, change the queue or move music to trash.
+Rating changes remain separate from metadata Change history.
+
+## Playlist covers and folders
+
+**Playlists** now shows native covers and playlist folders. Open a folder to browse
+its contents; **← Playlists** returns to the root. Search from the root also finds
+playlists inside folders. Folder pages show up to 100 references at a time.
+
+- **Create folder…** asks for a name, then presents a review. Confirm explicitly
+  to create an empty folder in iBroadcast.
+- **Rename folder…** changes the name and optional description after review.
+- **Add playlists or folders…** offers searchable, paginated existing choices.
+  Select up to 100 references per review, including nested folders. A folder cannot
+  be placed inside itself or a parent folder.
+- **Remove from folder…** removes only that reference. The playlist and its music
+  remain available. Other folder references retain their order.
+- **Delete empty folder…** is available only after the folder is empty and has
+  been removed from its parent folders. It never deletes member playlists or music.
+
+To change a playlist cover, open that playlist and choose **Change cover…**.
+Use an image file or image URL, compare **Now** and **New**, then choose **Save to
+iBroadcast**. The image uses the existing format/size validation. Only the playlist's
+artwork ID is changed; track/album artwork, track order, playback and metadata
+Change history are preserved. Covers appear on playlist cards and in their headers.
+
+Folder and cover writes check the reviewed account, session and current native
+playlist definition before sending, then read back the result. An uncertain
+mutation is never automatically repeated; check Playlists before trying again.
+System playlists remain protected, and folders are excluded from track destination
+choices. CSV playlist import is described below.
+
+## Large playlists
+
+Existing playlists with **more than 10,000 tracks** can now be opened and browsed,
+**100 tracks per page**. Only the current page's details and track IDs are sent to
+the browser. The button says **Play this page**: it queues that page, or starts
+from the selected row within it, without loading the whole playlist.
+
+You can still append an album, individual tracks or the current queue after review,
+and delete the playlist definition after review. Tagcast checks the complete stored
+playlist against a compact snapshot before either action; changes made elsewhere
+require a new review. Deleting a playlist never deletes its music.
+
+Creating/appending a submitted list and full-content replacement remain limited to
+**10,000 tracks per operation**. Full-content editing is disabled for oversized
+playlists; use iBroadcast for that. This is a Tagcast write/UI boundary, not an
+inferred iBroadcast playlist-size limit.
+
+## Import playlists from CSV
+
+Open **Playlists → Import CSV…**. The import creates a **new private iBroadcast
+playlist** after review. It does not replace an existing playlist or change music
+metadata, artwork, favourites or the current play queue.
+
+1. Choose a CSV/TSV file (up to 5 MB), or expand **Or paste CSV / tab-separated text**.
+   Choose the separator and whether the first record is a header. UTF-8 and Unicode
+   BOMs are detected; Windows-1252 and UTF-16 can also be chosen. Check the preview.
+2. Link **Track title** and **Performing artist**, using separate columns. Suggested
+   mappings can be changed. Album, album artist, duration, release year/date and track
+   number are optional. Choose **Milliseconds** for Spotify's `Duration (ms)`;
+   `mm:ss` and `hh:mm:ss` work too. Generic `Date` columns are not assumed to be release
+   dates. Semicolons inside artist cells split names only if explicitly selected.
+3. Choose **Match tracks**. Only a unique exact full-title and performer match,
+   consistent with the mapped optional fields, is selected automatically. Multiple
+   library copies, invalid cells and live/remix/remaster title differences remain
+   for manual review. Album or year differences can also prevent an automatic choice;
+   omit those optional columns if the export uses compilation/remaster metadata you
+   do not want to require. **Change columns (resets matches)…** allows a fresh mapping.
+4. Results open with **Show → Unresolved records** selected. Use **Show** to inspect
+   automatic or manual matches too. **Find / choose a track…** and **Change match…** show up
+   to ten suggestions with full title, artists, album, duration, format and native
+   track identity. Search the entire loaded library for other copies or spelling
+   differences; results are paginated. Choose a track or explicitly **Skip this CSV
+   record**. The **Unresolved records** filter helps find remaining decisions.
+   **Match explanation** says why a row was not linked automatically, comparing it
+   with the first suggestion where available. Each suggestion lists its differences
+   from the CSV: title/version, performing artist, album, album artist, year, track
+   number or duration. Duration differences up to three seconds are accepted; missing
+   library values, invalid CSV fields, multiple matching copies and absent suggestions
+   are explained separately. These explanations do not relax the matching rules.
+5. You can choose more matches, or immediately continue with the tracks already
+   selected. Enter the playlist name/description and choose **Review N matched tracks**
+   when unresolved records remain, or **Prepare playlist review** when all are resolved.
+   At least one selected track is required. For example, a 1,000-row CSV with 100 matches
+   can create a 100-track playlist without reviewing the other 900 rows individually.
+   The final review explicitly shows how many unresolved records will be left out;
+   **Back to matches** preserves those rows and your choices if you want to add more.
+   Check the final ordered list and counts. The importer
+   keeps CSV order, omits skipped/blank records and retains repeated selected track IDs
+   once, at their first position. It does not sort by a rank/date column.
+6. Choose **Create private playlist in iBroadcast** and wait for the read-back
+   confirmation. When unresolved records remain, a **Playlist created** screen lets
+   you export them before choosing **Open imported playlist**. Otherwise the playlist
+   opens immediately. Use the existing cover and folder
+   controls to organise it further. If creation is uncertain, check **Playlists** before
+   importing again; the same reviewed creation cannot be sent twice.
+
+**Export N unresolved records as CSV** is available beside the matches, in the final
+review and after a partial import. It includes every unresolved row across all pages,
+with the original columns, cell values and CSV order. Automatically matched, manually
+chosen and explicitly skipped records are excluded. You can review the file or import
+it again later. Tagcast adds no native track IDs or replacement metadata to the file.
+
+The download uses UTF-8 with a BOM, commas and quoted multiline cells. A short Tagcast
+format line allows spreadsheet-safe text escaping to be reversed automatically during
+re-import; keep that line when editing the file. Re-import can accept these identified
+Tagcast exports up to 12 MB. Confirm column mappings, duration units and artist-name
+splitting as usual. Download before closing the import dialog: the draft is held only
+in memory, expires after one hour and is not retained for a restart.
+
+Parsing, matching and manual search use only the loaded library on the local server.
+CSV cells remain text: URLs, Spotify links, ISRCs, artwork URLs and other unlinked
+columns are not fetched or sent to providers. The browser receives small pages,
+not the complete track catalogue. Native additional performing artists are considered;
+composer credits do not count as performing artists.
+
+Limits are 10,000 data records, 100 columns and 2,000 characters per cell. Quoted
+separators, accents, multiline cells, short rows with empty trailing cells and blank
+records are supported; malformed or oversized input is rejected visibly. The original
+CSV is never changed. Drafts stay in memory, expire after one hour and are cancelled
+when the dialog closes; selections are not saved for a restart. A library/account/
+connection change requires a new import. Available in Tagcast 0.70.0.

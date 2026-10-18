@@ -2,10 +2,6 @@
 
 [Documentation home](Home)
 
-> **Upcoming version:** [album background texts also work with the discovery option
-> off, without running an analysis, and take priority over optional TheAudioDB text](Upcoming-changes#optional-album-information).
-> The 0.60.0 downloads retain their existing behaviour.
-
 Based on [*1001 Albums You Must Hear Before You Die*](https://en.wikipedia.org/wiki/1001_Albums_You_Must_Hear_Before_You_Die),
 edited by **Robert Dimery**, with contributions from music critics.
 
@@ -27,9 +23,12 @@ labels and the choose/change/undo link buttons on cards. Check it again to manag
 links. This display choice is saved on this computer, including after a restart
 or when Tagcast opens on a different local port or in another browser. Matches and links stay saved. Album names, editions, counts, filters and queue actions remain available.
 
-Open a confirmed matching album to find **About this album** above its tracks.
-Expand it for a locally bundled background text, with Wikipedia attribution and
-license links. All 1,001 reference entries have a background text; reviewed title
+Open an album to find **About this album** above its tracks when it uniquely
+matches the local reference or has an active manual link. This text works even
+when the discovery option is off or no analysis has been run. It takes priority
+over optional TheAudioDB text. Only the visited album identity is checked, without
+scanning the library or changing discovery counts. Expand it for a locally bundled
+background text, with Wikipedia attribution and license links. All 1,001 reference entries have a background text; reviewed title
 and credit variants keep their original reference IDs. Reading a text makes no request to
 Wikipedia or 1001 Albums Generator. See [offline texts and the capture tool](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md#offline-album-background)
 for the comparison report and adding reviewed source links.

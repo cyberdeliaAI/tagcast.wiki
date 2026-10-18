@@ -4,10 +4,6 @@
 
 Without an account, Tagcast opens a **demo library** so you can try browsing and preview metadata edits. Demo edits are never saved to iBroadcast. Playback, the play queue and favourites need a live connection.
 
-For the token-refresh reliability improvement in current source/test builds, see
-[Upcoming changes](Upcoming-changes#connection-reliability). The published 0.60.0
-downloads keep their existing connection behaviour and sign-in steps below.
-
 ## Sign in from Tagcast
 
 Tagcast includes its public iBroadcast client ID. **You do not need to create an
@@ -110,3 +106,22 @@ public; access and refresh tokens are private and stay in the local server.
 iBroadcast Support confirmed that Tagcast may distribute its public client ID
 while review is pending. The review determines listing on iBroadcast's Apps page;
 Tagcast does not claim that listing or endorsement.
+
+## Connection reliability
+
+Concurrent library/API requests, artwork uploads and audio streams now share one
+token refresh for their connection. A delayed rejection of an older token reuses
+the newer token instead of starting another refresh. Normal requests still run
+in parallel; waiting requests share the outcome if refreshing fails.
+
+New credentials stay on the local server and are saved only for the active
+connection. Delayed saves cannot overwrite newer credentials or bring back a
+disconnected account. The sign-in steps and stored settings are unchanged.
+
+## Library loading feedback
+
+Loading the library now shows a visible message and a moving progress bar beneath
+the header, on every page. This appears during startup and **Reload library**, even
+when the library information banner is hidden. It clears when loading finishes or
+fails. The bar is indeterminate: the current whole-response library request does
+not provide reliable intermediate percentages. An ordinary reload keeps audio playing.
