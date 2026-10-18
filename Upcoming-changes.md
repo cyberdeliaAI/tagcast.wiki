@@ -20,6 +20,19 @@ connection. Delayed saves cannot overwrite newer credentials or bring back a
 disconnected account. The sign-in steps and stored settings are unchanged.
 This improvement is in current source/test builds, not the published 0.60.0 downloads.
 
+## Choose existing artists while editing
+
+The **Album artist**, individual **Track artist** and additional artist/credit name
+fields now offer a searchable list of existing library artists. Click the arrow to
+browse, or type part of a name to filter. Choose with the mouse or Up/Down and Enter;
+Escape closes the list and Tab continues through the form. A new name can still be
+typed normally. Selecting a name only changes the draft; review and save are unchanged.
+
+The list reuses names already loaded with the library, including track-only artists.
+It displays up to 40 matches at once and makes no extra iBroadcast or provider requests.
+Use more of the name to narrow a longer list. Genre labels and credit phrases keep their
+existing controls.
+
 ## Artist favourites
 
 Open an album artist and click the **heart beside their name**. A filled heart

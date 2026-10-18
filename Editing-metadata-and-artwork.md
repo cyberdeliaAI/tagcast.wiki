@@ -5,6 +5,8 @@
 > **Upcoming version:** [multiple album artists, full track credits and consistent
 > genre validation](Upcoming-changes#multiple-album-artists-and-track-credits) are
 > available in the development source, outside the published 0.60.0 downloads.
+> [Searchable existing-artist choices](Upcoming-changes#choose-existing-artists-while-editing)
+> are also available there; you can still type a new name.
 
 1. Open an album and choose **Edit**. Edit its title, album artist, release year or disc number, and genres or composers for its tracks. Individual tracks can also have their own title, artist, year, track number, genres and composers.
 2. Use the online suggestions beside the form if helpful. Click a year or genre to fill the form, Shift-click a genre to add it, or choose **Use all** for the suggested genres. Suggestions do not save anything by themselves.
