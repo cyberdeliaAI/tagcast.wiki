@@ -80,7 +80,8 @@ metadata, artwork, favourites or the current play queue.
    for manual review. Album or year differences can also prevent an automatic choice;
    omit those optional columns if the export uses compilation/remaster metadata you
    do not want to require. **Change columns (resets matches)…** allows a fresh mapping.
-4. Check automatic choices. **Find / choose a track…** and **Change match…** show up
+4. Results open with **Show → Unresolved records** selected. Use **Show** to inspect
+   automatic or manual matches too. **Find / choose a track…** and **Change match…** show up
    to ten suggestions with full title, artists, album, duration, format and native
    track identity. Search the entire loaded library for other copies or spelling
    differences; results are paginated. Choose a track or explicitly **Skip this CSV
@@ -91,8 +92,14 @@ metadata, artwork, favourites or the current play queue.
    number or duration. Duration differences up to three seconds are accepted; missing
    library values, invalid CSV fields, multiple matching copies and absent suggestions
    are explained separately. These explanations do not relax the matching rules.
-5. Resolve or skip every record, enter the playlist name/description and choose
-   **Prepare playlist review**. Check the final ordered list and counts. The importer
+5. You can choose more matches, or immediately continue with the tracks already
+   selected. Enter the playlist name/description and choose **Review N matched tracks**
+   when unresolved records remain, or **Prepare playlist review** when all are resolved.
+   At least one selected track is required. For example, a 1,000-row CSV with 100 matches
+   can create a 100-track playlist without reviewing the other 900 rows individually.
+   The final review explicitly shows how many unresolved records will be left out;
+   **Back to matches** preserves those rows and your choices if you want to add more.
+   Check the final ordered list and counts. The importer
    keeps CSV order, omits skipped/blank records and retains repeated selected track IDs
    once, at their first position. It does not sort by a rank/date column.
 6. Choose **Create private playlist in iBroadcast** and wait for the read-back
