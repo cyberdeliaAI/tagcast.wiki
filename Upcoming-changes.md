@@ -54,11 +54,59 @@ Close Settings and return to download; files expire 15 minutes after preparation
 starts. Library/account/connection changes invalidate an older export. Preparation
 can be cancelled. No music metadata, settings, change history or playback is changed.
 Audio, image binaries, credentials, signed file URLs and provider prose are excluded.
-There is no import/restore function yet. **Export changes** remains a separate
+This metadata archive has no restore function; CSV playlist import is a separate workflow. **Export changes** remains a separate
 browser-local change-history download.
 
 See the [format and completeness guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/metadata-export.md).
 This feature is in current source/test builds, not the published 0.60.0 downloads.
+
+## Import playlists from CSV
+
+Open **Playlists → Import CSV…**. The import creates a **new private iBroadcast
+playlist** after review. It does not replace an existing playlist or change music
+metadata, artwork, favourites or the current play queue.
+
+1. Choose a CSV/TSV file (up to 5 MB), or expand **Or paste CSV / tab-separated text**.
+   Choose the separator and whether the first record is a header. UTF-8 and Unicode
+   BOMs are detected; Windows-1252 and UTF-16 can also be chosen. Check the preview.
+2. Link **Track title** and **Performing artist**, using separate columns. Suggested
+   mappings can be changed. Album, album artist, duration, release year/date and track
+   number are optional. Choose **Milliseconds** for Spotify's `Duration (ms)`;
+   `mm:ss` and `hh:mm:ss` work too. Generic `Date` columns are not assumed to be release
+   dates. Semicolons inside artist cells split names only if explicitly selected.
+3. Choose **Match tracks**. Only a unique exact full-title and performer match,
+   consistent with the mapped optional fields, is selected automatically. Multiple
+   library copies, invalid cells and live/remix/remaster title differences remain
+   for manual review. Album or year differences can also prevent an automatic choice;
+   omit those optional columns if the export uses compilation/remaster metadata you
+   do not want to require. **Change columns (resets matches)…** allows a fresh mapping.
+4. Check automatic choices. **Find / choose a track…** and **Change match…** show up
+   to ten suggestions with full title, artists, album, duration, format and native
+   track identity. Search the entire loaded library for other copies or spelling
+   differences; results are paginated. Choose a track or explicitly **Skip this CSV
+   record**. The **Unresolved records** filter helps find remaining decisions.
+5. Resolve or skip every record, enter the playlist name/description and choose
+   **Prepare playlist review**. Check the final ordered list and counts. The importer
+   keeps CSV order, omits skipped/blank records and retains repeated selected track IDs
+   once, at their first position. It does not sort by a rank/date column.
+6. Choose **Create private playlist in iBroadcast** and wait for the read-back
+   confirmation. The playlist then opens normally; use the existing cover and folder
+   controls to organise it further. If creation is uncertain, check **Playlists** before
+   importing again; the same reviewed creation cannot be sent twice.
+
+Parsing, matching and manual search use only the loaded library on the local server.
+CSV cells remain text: URLs, Spotify links, ISRCs, artwork URLs and other unlinked
+columns are not fetched or sent to providers. The browser receives small pages,
+not the complete track catalogue. Native additional performing artists are considered;
+composer credits do not count as performing artists.
+
+Limits are 10,000 data records, 100 columns and 2,000 characters per cell. Quoted
+separators, accents, multiline cells, short rows with empty trailing cells and blank
+records are supported; malformed or oversized input is rejected visibly. The original
+CSV is never changed. Drafts stay in memory, expire after one hour and are cancelled
+when the dialog closes; selections are not saved for a restart. A library/account/
+connection change requires a new import. These features are in source/test builds,
+not the published 0.60.0 downloads.
 
 ## Playlist covers and folders
 
@@ -88,7 +136,7 @@ playlist definition before sending, then read back the result. An uncertain
 mutation is never automatically repeated; check Playlists before trying again.
 System playlists remain protected, and folders are excluded from track destination
 choices. These features are in source/test builds, not the published 0.60.0 downloads.
-CSV playlist import remains a separate future feature.
+CSV playlist import is also available in current source/test builds; see below.
 
 ## Choose existing artists while editing
 
