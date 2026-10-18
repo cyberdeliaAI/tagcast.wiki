@@ -8,6 +8,18 @@ has been published for them yet. Source builds may still display version 0.60.0
 while development continues. The other guide pages describe the published version
 and link here where the interface is changing.
 
+## Connection reliability
+
+Concurrent library/API requests, artwork uploads and audio streams now share one
+token refresh for their connection. A delayed rejection of an older token reuses
+the newer token instead of starting another refresh. Normal requests still run
+in parallel; waiting requests share the outcome if refreshing fails.
+
+New credentials stay on the local server and are saved only for the active
+connection. Delayed saves cannot overwrite newer credentials or bring back a
+disconnected account. The sign-in steps and stored settings are unchanged.
+This improvement is in current source/test builds, not the published 0.60.0 downloads.
+
 ## Artist favourites
 
 Open an album artist and click the **heart beside their name**. A filled heart

@@ -4,6 +4,10 @@
 
 Without an account, Tagcast opens a **demo library** so you can try browsing and preview metadata edits. Demo edits are never saved to iBroadcast. Playback, the play queue and favourites need a live connection.
 
+For the token-refresh reliability improvement in current source/test builds, see
+[Upcoming changes](Upcoming-changes#connection-reliability). The published 0.60.0
+downloads keep their existing connection behaviour and sign-in steps below.
+
 ## Sign in from Tagcast
 
 Tagcast includes its public iBroadcast client ID. **You do not need to create an
