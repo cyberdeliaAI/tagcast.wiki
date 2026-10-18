@@ -182,6 +182,31 @@ In the Electron app, **Help → Tagcast Help** opens this Wiki. That menu change
 will be included when the next desktop app is built; an existing 0.60.0 download
 keeps its original menu.
 
+## Combined browse menus
+
+**Album artists** and **Albums** each have one **Filter and sort** menu instead
+of separate dropdowns. The button shows the current filter and sorting order.
+Inside, **Sort** and **Show** are independent choices, each with a checkmark:
+changing the order keeps the filter, and changing the filter keeps the order.
+Search, page-size and grid/list controls remain separate.
+
+Show filters with no matching artists/albums are omitted. Counts reuse the loaded
+artist groups or merged albums within the current album artist, before text search;
+opening the menu does not download tracks. **All album artists** / **All albums**
+always remains available. If a previously selected filter becomes empty after a
+library change, it stays active until you choose another filter.
+
+The former album sorts **Most tracks without genre**, **Track count · fewest first**
+and **Track count · most first** have been removed. Use **Show** for metadata and
+track-count filters. Old history states for these sorts fall back to album artist
+order. Other sort choices, including rating and Date uploaded, remain available.
+
+Use a mouse/touch, or open with Enter/Space or an arrow key. Up/Down and Home/End
+move through the menu; Enter/Space chooses an option. Escape, the close button or
+an outside click dismisses it. A long menu scrolls on mobile. Choosing an option
+returns focus to the button; opening or closing never changes playback or adds
+a browser history entry. Back restores the filter and sort together.
+
 ## Appearance refinements
 
 - A speaker cabinet icon opens **Sound**, distinguishing it from the native
