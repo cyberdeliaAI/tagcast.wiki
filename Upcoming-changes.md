@@ -39,6 +39,12 @@ Optional loaded tags/playlists and saved local album/artist hearts are selected 
 default. They are read only when already available; missing or damaged optional
 data is reported in the manifest rather than silently shown as empty. Playlist
 order, repeated track IDs and playlists over 10,000 positions are preserved.
+
+Export **schema 2** separates native playlist folders into `playlist_folders` and
+`playlist_folder_items`. Folder contents refer to playlist/folder IDs, never music
+track IDs; nesting, order, repeated and missing references are preserved. Schema 1
+incorrectly placed folder contents in `playlist_tracks`; prepare a new export if
+you need folder relationships. The app version remains 0.60.0 during development.
 CSV files use UTF-8 and quote multiline text, escape spreadsheet formulas and
 preserve null versus empty text; JSON preserves native scalar types.
 
@@ -53,6 +59,36 @@ browser-local change-history download.
 
 See the [format and completeness guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/metadata-export.md).
 This feature is in current source/test builds, not the published 0.60.0 downloads.
+
+## Playlist covers and folders
+
+**Playlists** now shows native covers and playlist folders. Open a folder to browse
+its contents; **← Playlists** returns to the root. Search from the root also finds
+playlists inside folders. Folder pages show up to 100 references at a time.
+
+- **Create folder…** asks for a name, then presents a review. Confirm explicitly
+  to create an empty folder in iBroadcast.
+- **Rename folder…** changes the name and optional description after review.
+- **Add playlists or folders…** offers searchable, paginated existing choices.
+  Select up to 100 references per review, including nested folders. A folder cannot
+  be placed inside itself or a parent folder.
+- **Remove from folder…** removes only that reference. The playlist and its music
+  remain available. Other folder references retain their order.
+- **Delete empty folder…** is available only after the folder is empty and has
+  been removed from its parent folders. It never deletes member playlists or music.
+
+To change a playlist cover, open that playlist and choose **Change cover…**.
+Use an image file or image URL, compare **Now** and **New**, then choose **Save to
+iBroadcast**. The image uses the existing format/size validation. Only the playlist's
+artwork ID is changed; track/album artwork, track order, playback and metadata
+Change history are preserved. Covers appear on playlist cards and in their headers.
+
+Folder and cover writes check the reviewed account, session and current native
+playlist definition before sending, then read back the result. An uncertain
+mutation is never automatically repeated; check Playlists before trying again.
+System playlists remain protected, and folders are excluded from track destination
+choices. These features are in source/test builds, not the published 0.60.0 downloads.
+CSV playlist import remains a separate future feature.
 
 ## Choose existing artists while editing
 

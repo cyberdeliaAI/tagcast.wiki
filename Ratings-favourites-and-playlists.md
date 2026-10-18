@@ -3,7 +3,7 @@
 [Documentation home](Home)
 
 > **Upcoming version:** [artist favourites, native artist stars, track thumbs-down,
-> the shared Favourites page and large-playlist browsing](Upcoming-changes) are available in the development source.
+> the shared Favourites page, large-playlist browsing, playlist covers and folders](Upcoming-changes) are available in the development source.
 > The 0.60.0 downloads keep the track and album controls described below.
 
 ## Album hearts and stars
