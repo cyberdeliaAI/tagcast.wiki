@@ -85,6 +85,12 @@ metadata, artwork, favourites or the current play queue.
    track identity. Search the entire loaded library for other copies or spelling
    differences; results are paginated. Choose a track or explicitly **Skip this CSV
    record**. The **Unresolved records** filter helps find remaining decisions.
+   **Match explanation** says why a row was not linked automatically, comparing it
+   with the first suggestion where available. Each suggestion lists its differences
+   from the CSV: title/version, performing artist, album, album artist, year, track
+   number or duration. Duration differences up to three seconds are accepted; missing
+   library values, invalid CSV fields, multiple matching copies and absent suggestions
+   are explained separately. These explanations do not relax the matching rules.
 5. Resolve or skip every record, enter the playlist name/description and choose
    **Prepare playlist review**. Check the final ordered list and counts. The importer
    keeps CSV order, omits skipped/blank records and retains repeated selected track IDs
