@@ -4,6 +4,11 @@
 
 ## Batch metadata cleanup
 
+**Upcoming:** current source/test builds also support reviewed **Album artists**
+semicolon splitting, with the first name primary and remaining names as additional
+album artists. See [Upcoming changes](Upcoming-changes#split-combined-album-artists-in-cleanup).
+This category is not in the published 0.60.0 desktop downloads.
+
 Open **Overview → Metadata health → Clean up metadata…**, or use the shortcut
 in the Combined genres album filter. Prepare a
 library-wide preview for combined genres, track artists or composers. The separate
