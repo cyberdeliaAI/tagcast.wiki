@@ -2,6 +2,10 @@
 
 [Documentation home](Home)
 
+> **Upcoming version:** [multiple album artists, full track credits and consistent
+> genre validation](Upcoming-changes#multiple-album-artists-and-track-credits) are
+> available in the development source, outside the published 0.60.0 downloads.
+
 1. Open an album and choose **Edit**. Edit its title, album artist, release year or disc number, and genres or composers for its tracks. Individual tracks can also have their own title, artist, year, track number, genres and composers.
 2. Use the online suggestions beside the form if helpful. Click a year or genre to fill the form, Shift-click a genre to add it, or choose **Use all** for the suggested genres. Suggestions do not save anything by themselves.
 3. **Review** the before/after values, then choose **Save to iBroadcast**. Tagcast checks the existing values first and downloads the library again to confirm accepted writes. Change history shows the progress and result.

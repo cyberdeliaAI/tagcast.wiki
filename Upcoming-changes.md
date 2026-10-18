@@ -96,6 +96,81 @@ link. Text may be missing or outdated. The feature uses TheAudioDB's free API;
 there is no bundled Premium key or Last.fm sign-in. Additional languages remain
 outside this update.
 
+## Multiple album artists and track credits
+
+Open an album and choose **Edit**. Keep the primary **Album artist** in its existing
+field; use **Additional album artists → + Add album artist** for each other artist
+or band. Names stay separate, including names containing commas or semicolons.
+Each credited album artist has the album in their own artist view, with their own
+native stars, local favourite heart and artist image. Album pages and the player
+show the additional names as links.
+
+Use **Edit** beside an individual track to open **Additional artists and credits**.
+Add one person or band per row, choose a role and optionally enter a credit phrase.
+The available track roles are Artist, Band, Composer, Lyricist, Conductor, Publisher,
+Involved person, Original lyricist and Original artist. Existing unfamiliar roles
+remain available on their original rows. Editing a name assigns another artist;
+leaving it unchanged preserves its native artist ID. Changing a credit does not
+rename that artist throughout the library.
+
+There can be up to **100 additional credits per record**, with names and phrases
+up to **1,000 characters**. These are Tagcast safeguards, not confirmed iBroadcast
+service limits. New names are created only when a reviewed, allowed save needs
+them. Existing IDs, order, roles and phrases are preserved until explicitly changed.
+
+- The album-wide **Composers** shortcut remains available and preserves other roles.
+  A track's individual full-credit edit takes precedence over that shortcut for
+  that track, including an explicitly empty list.
+- Selected albums must share one album artist. Additional-credit replacement is
+  opt-in for selections or discs whose credits differ; review every affected album.
+- **Various Artists** keeps track artists and track credits, and explicitly clears
+  additional **album** artists in the review.
+- **Combine Multi-Disc Album Sets** still blocks album metadata changes; track
+  credit changes can proceed. Different additional album artists keep discs in
+  separate displayed sets.
+- All changes use the normal before/after review, current-value checks and read-back.
+  Metadata changes have no automatic Undo; Change history records the actual saved
+  credit IDs after confirmation.
+
+## Track thumbs-down
+
+The **thumbs-down** button appears beside the track favourite heart, including in
+the player. It uses iBroadcast's native track rating **1**. The heart uses **5**;
+click the active heart or thumbs-down to clear the rating to **0**. These are choices
+for the same native track rating, so a track cannot be both liked and disliked.
+Replacing an existing nonzero rating asks for confirmation.
+
+An active or pending thumbs-down remains visible, just like a filled heart. Other
+row actions appear on hover/focus and stay visible on touch devices. Wait for the
+read-back confirmation before treating the rating as saved. A dislike does not
+skip the track, remove it from a playlist, change the queue or move music to trash.
+Rating changes remain separate from metadata Change history.
+
+## Genre validation
+
+The editor, server and cleanup now use **200 characters per genre label** and
+**20 labels per track**, including the main genre. These are Tagcast's limits.
+Overlong input shows a message beside the field and stays editable; it is never
+silently shortened. Existing values can remain untouched while editing other fields.
+The same length check applies to legacy single-genre writes.
+
+## Large playlists
+
+Existing playlists with **more than 10,000 tracks** can now be opened and browsed,
+**100 tracks per page**. Only the current page's details and track IDs are sent to
+the browser. The button says **Play this page**: it queues that page, or starts
+from the selected row within it, without loading the whole playlist.
+
+You can still append an album, individual tracks or the current queue after review,
+and delete the playlist definition after review. Tagcast checks the complete stored
+playlist against a compact snapshot before either action; changes made elsewhere
+require a new review. Deleting a playlist never deletes its music.
+
+Creating/appending a submitted list and full-content replacement remain limited to
+**10,000 tracks per operation**. Full-content editing is disabled for oversized
+playlists; use iBroadcast for that. This is a Tagcast write/UI boundary, not an
+inferred iBroadcast playlist-size limit.
+
 ## Settings and Help
 
 **Export changes** moves from the top bar to **Settings → Change history**. It

@@ -5,6 +5,8 @@
 > **Upcoming version:** [the new Sound icon, player tint and track-row
 > refinements](Upcoming-changes#appearance-refinements) are in the development
 > source. They are not included in the published 0.60.0 downloads.
+> [Track thumbs-down and large-playlist playback](Upcoming-changes#track-thumbs-down)
+> are also documented as unreleased.
 
 Open an album and choose **Play album**, or use ▶ beside a track to start there and continue through the album. Playback continues while you browse or edit another album.
 
