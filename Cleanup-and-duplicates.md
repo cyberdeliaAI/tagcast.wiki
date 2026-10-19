@@ -1,5 +1,7 @@
 # Cleanup and duplicates
 
+> **Upcoming version:** [search fields offer a clear button](Upcoming-changes#clear-search-fields). In Cleanup this only clears the label search query; the reviewed rule stays intact.
+
 [Documentation home](Home)
 
 ## Batch metadata cleanup

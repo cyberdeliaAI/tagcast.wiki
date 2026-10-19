@@ -6,18 +6,27 @@ The previously listed features were released in **[Tagcast 0.70.0](https://githu
 Current instructions for that release have moved to the relevant guide pages;
 the links below preserve earlier bookmarks.
 
-## Clear album artist search
+<a id="clear-album-artist-search"></a>
+## Clear search fields
 
-The Album artists search field has an **×** button at its right edge while text
-is entered. Choose it to clear the search immediately and show the first results
-page again. The current Show filter, sort order and page size stay selected.
-Keyboard users can Tab to **Clear album artist search** and press Enter or Space;
-focus returns to the search field so another query can be typed immediately.
-The button disappears when the field is empty and follows restored Back/Forward
-search state. This local action makes no library requests or metadata writes and
-keeps playback and the queue intact.
+Search fields show an **×** button at their right edge while text is entered.
+This includes Albums, Album artists, browse groups, all three Favourites views,
+Tracks, Recently played, Playlists, 1001 Albums and the search fields in dialogs
+(tags, Cleanup, manual album links, CSV track matching, playlist destinations and
+folders, and online source searches).
 
-This is available in current source/test builds, not the published 0.70.0 downloads.
+Choose **Clear search**, or Tab to it and press Enter or Space. It clears only
+that search text and returns focus to the field. Live searches show the first
+results page again; the current filters, sort order and page size stay selected.
+Where a dialog has an explicit **Search** or **Find** button, clearing only edits
+the query: press Search/Find to refresh those results. Existing choices and drafts
+stay intact. Metadata editing fields are separate from these search queries.
+
+The button disappears when the field is empty or unavailable and follows restored
+Back/Forward search state. Playback and the queue stay intact. Clearing makes no
+metadata writes; live searches reuse their usual local filtering or bounded search
+request. This is available in current source/test builds, not the published 0.70.0
+downloads.
 
 ## Shuffle playlist
 

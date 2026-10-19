@@ -1,5 +1,7 @@
 # Ratings, favourites and playlists
 
+> **Upcoming version:** [search fields also offer a clear button](Upcoming-changes#clear-search-fields), including search dialogs. This is not in the published 0.70.0 downloads.
+
 [Documentation home](Home)
 
 > **Upcoming version:** [Shuffle playlist](Upcoming-changes#shuffle-playlist) and

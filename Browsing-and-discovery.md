@@ -2,7 +2,7 @@
 
 [Documentation home](Home)
 
-> **Upcoming version:** [the Album artists search has a clear button](Upcoming-changes#clear-album-artist-search)
+> **Upcoming version:** [search fields have a clear button](Upcoming-changes#clear-search-fields)
 > in current source/test builds. The 0.70.0 downloads retain their current search field.
 
 Tagcast starts on **Album artists**. Choose an artist to see their albums, or use **Albums** to browse the whole collection. Search, filter, sort, and switch between covers and a compact list. Choose **24, 50, 100 or 200 items per page**; Tracks and Favourites offer 50, 100 or 200.
