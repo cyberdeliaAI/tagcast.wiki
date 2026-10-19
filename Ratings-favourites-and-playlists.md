@@ -2,9 +2,10 @@
 
 [Documentation home](Home)
 
-> **Upcoming version:** [playlist rows show the playing track with a speaker and
-> highlight](Upcoming-changes#playlist-playback-marker). This is available in source/test
-> builds; the published 0.70.0 downloads retain their current playlist list.
+> **Upcoming version:** [Shuffle playlist](Upcoming-changes#shuffle-playlist) and
+> [playback markers in playlist rows](Upcoming-changes#playlist-playback-marker) are
+> available in source/test builds. The published 0.70.0 downloads retain their current
+> playlist controls.
 
 ## Album hearts and stars
 

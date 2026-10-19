@@ -6,6 +6,26 @@ The previously listed features were released in **[Tagcast 0.70.0](https://githu
 Current instructions for that release have moved to the relevant guide pages;
 the links below preserve earlier bookmarks.
 
+## Shuffle playlist
+
+Open a playlist and choose **Shuffle playlist**, beside **Play playlist**, to start
+all of its entries in a newly mixed play queue. Each stored position is included
+once per pass, with no extra repetitions. Choosing Shuffle again makes another
+random order. A small playlist can happen to receive the same order by chance.
+Previous/Next follows that mixed queue; **Now playing** shows its order.
+
+The stored playlist and its displayed row positions keep their original order.
+**Play playlist** starts ordinary ordered playback again. Neither opening a
+playlist nor changing its display reshuffles or replaces the current queue.
+Above 10,000 tracks, the button is **Shuffle this page** and mixes only the
+current page, just like **Play this page**. Empty playlists disable both buttons.
+
+Track metadata is read in the existing bounded batches. Stop, a newer Play or
+Shuffle choice, library replacement or a connection change cancels a pending
+load; failed loads retain the previous audio and queue. Remote controllers use
+the connected device controls. No native playlist definition or metadata is saved.
+This is in current source/test builds, not the published 0.70.0 downloads.
+
 ## Playlist playback marker
 
 The current source/test builds mark the playing track in playlist lists with the
