@@ -6,6 +6,19 @@ The previously listed features were released in **[Tagcast 0.70.0](https://githu
 Current instructions for that release have moved to the relevant guide pages;
 the links below preserve earlier bookmarks.
 
+## Clear album artist search
+
+The Album artists search field has an **×** button at its right edge while text
+is entered. Choose it to clear the search immediately and show the first results
+page again. The current Show filter, sort order and page size stay selected.
+Keyboard users can Tab to **Clear album artist search** and press Enter or Space;
+focus returns to the search field so another query can be typed immediately.
+The button disappears when the field is empty and follows restored Back/Forward
+search state. This local action makes no library requests or metadata writes and
+keeps playback and the queue intact.
+
+This is available in current source/test builds, not the published 0.70.0 downloads.
+
 ## Shuffle playlist
 
 Open a playlist and choose **Shuffle playlist**, beside **Play playlist**, to start
