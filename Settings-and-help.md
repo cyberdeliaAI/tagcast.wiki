@@ -1,5 +1,7 @@
 # Settings and help
 
+> **Upcoming version:** [choose which online sources are used](Upcoming-changes#choose-online-sources) for metadata and image suggestions. Not yet in the published 0.70.0 downloads.
+
 [Documentation home](Home)
 
 ## Interface and playback settings
