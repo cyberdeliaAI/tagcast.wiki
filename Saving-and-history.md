@@ -44,3 +44,22 @@ As an example, a tested library of roughly **286,000 tracks** required a full do
 Tagcast does not upload music, permanently delete tracks or edit local music files. It does not send Last.fm scrobbles. Queue synchronisation and native iBroadcast play reporting are optional and off by default. Playlist changes and metadata suggestions require your review; automatic updates only notify you and do not install software.
 
 An artist name change assigns an existing artist or creates a new one; it does not rename the original artist in place. Metadata saves stay limited to one album or albums by one album artist. Artwork Undo needs a previous image; it does not undo metadata, ratings or trash moves.
+
+## Subtle activity feedback
+
+Reviewed actions now show a small moving bar beside their status text while
+working. It is deliberately smaller than the library-loading banner. This includes
+selected-album trash, Cleanup and duplicate-copy processing, metadata and artwork
+saves, tag operations, CSV playlist import, and playlist/folder saves.
+
+Album trash distinguishes checking/moving a batch from verifying its result.
+**Stop after current request** remains available; the indicator stays active while
+the current request and its read-back finish. After a metadata or image dialog
+closes, **Checking saves…** shows the same activity cue until background read-back
+finishes. Finished/error messages stay readable with the animation stopped.
+
+No percentage is invented and no extra requests or polling are introduced. Reduced
+motion preferences use a still indicator. Review, stop/resume, partial-result
+handling, playback and the queue keep their existing behavior.
+
+Available in Tagcast 0.70.2.

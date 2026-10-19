@@ -1,11 +1,5 @@
 # Editing metadata and artwork
 
-> **Upcoming version:** [subtle activity feedback](Upcoming-changes#subtle-activity-feedback) makes pending requests and verification visible. Not yet in the published 0.70.0 downloads.
-
-> **Upcoming version:** [choose which online sources are used](Upcoming-changes#choose-online-sources) for metadata and image suggestions. Not yet in the published 0.70.0 downloads.
-
-> **Upcoming version:** [search fields also offer a clear button](Upcoming-changes#clear-search-fields), including search dialogs. This is not in the published 0.70.0 downloads.
-
 [Documentation home](Home)
 
 1. Open an album and choose **Edit**. Edit its title, album artist, release year or disc number, and genres or composers for its tracks. Individual tracks can also have their own title, artist, year, track number, genres and composers.

@@ -1,15 +1,6 @@
 # Ratings, favourites and playlists
 
-> **Upcoming version:** [subtle activity feedback](Upcoming-changes#subtle-activity-feedback) makes pending requests and verification visible. Not yet in the published 0.70.0 downloads.
-
-> **Upcoming version:** [search fields also offer a clear button](Upcoming-changes#clear-search-fields), including search dialogs. This is not in the published 0.70.0 downloads.
-
 [Documentation home](Home)
-
-> **Upcoming version:** [Shuffle playlist](Upcoming-changes#shuffle-playlist) and
-> [playback markers in playlist rows](Upcoming-changes#playlist-playback-marker) are
-> available in source/test builds. The published 0.70.0 downloads retain their current
-> playlist controls.
 
 ## Album hearts and stars
 
@@ -162,12 +153,11 @@ Changing a cover sends one artwork-only playlist update, regardless of playlist
 length. The dialog then waits for verification through a fresh full-library download.
 For a large iBroadcast library, this check can take much longer than the image
 upload. It does not upload a cover for each playlist track. If the library changed
-elsewhere, a pre-save check can also need a full download. The current source/test
-builds show [compact activity feedback](Upcoming-changes#subtle-activity-feedback)
+elsewhere, a pre-save check can also need a full download. Tagcast 0.70.2
+shows [compact activity feedback](Saving-and-history#subtle-activity-feedback)
 while saving/checking; this does not shorten the verification itself.
 
 ![Compare the current and new playlist cover](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-cover-compare.png)
-
 
 ## Large playlists
 
@@ -261,11 +251,10 @@ CSV is never changed. Drafts stay in memory, expire after one hour and are cance
 when the dialog closes; selections are not saved for a restart. A library/account/
 connection change requires a new import. Available in Tagcast 0.70.0.
 
-
 ### CSV import walkthrough
 
 These screenshots were supplied on 19 October 2026 and show the 0.70.0 interface.
-Later source/test builds add shuffle, playback markers and compact activity feedback;
+Tagcast 0.70.2 adds shuffle, playback markers and compact activity feedback;
 the import steps below remain the same.
 
 **1. Choose the export.** Select the file, encoding, separator and header setting.
@@ -301,3 +290,35 @@ tracks. Create the playlist only after confirming the order and counts.
 Change cover to open the separate image comparison shown above.
 
 ![Imported playlist in the library](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-created.png)
+
+## Shuffle playlist
+
+Open a playlist and choose **Shuffle playlist**, beside **Play playlist**, to start
+all of its entries in a newly mixed play queue. Each stored position is included
+once per pass, with no extra repetitions. Choosing Shuffle again makes another
+random order. A small playlist can happen to receive the same order by chance.
+Previous/Next follows that mixed queue; **Now playing** shows its order.
+
+The stored playlist and its displayed row positions keep their original order.
+**Play playlist** starts ordinary ordered playback again. Neither opening a
+playlist nor changing its display reshuffles or replaces the current queue.
+Above 10,000 tracks, the button is **Shuffle this page** and mixes only the
+current page, just like **Play this page**. Empty playlists disable both buttons.
+
+Track metadata is read in the existing bounded batches. Stop, a newer Play or
+Shuffle choice, library replacement or a connection change cancels a pending
+load; failed loads retain the previous audio and queue. Remote controllers use
+the connected device controls. No native playlist definition or metadata is saved.
+Available in Tagcast 0.70.2.
+
+## Playlist playback marker
+
+Tagcast 0.70.2 marks the playing track in playlist lists with the
+same quiet background, left accent stripe and speaker icon as album tracks. The
+playlist position becomes Play on hover or keyboard focus, and the speaker while
+playing. The marker follows track changes, pause, resume and stopping, including
+when returning to a playlist during playback or browsing a large playlist page.
+Numbering remains the position in the playlist, not the track number on its album.
+
+This uses the existing player and loaded row IDs, without extra library requests,
+metadata writes or replacing the queue when opening a list. Available in Tagcast 0.70.2.

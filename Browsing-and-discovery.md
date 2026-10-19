@@ -2,9 +2,6 @@
 
 [Documentation home](Home)
 
-> **Upcoming version:** [search fields have a clear button](Upcoming-changes#clear-search-fields)
-> in current source/test builds. The 0.70.0 downloads retain their current search field.
-
 Tagcast starts on **Album artists**. Choose an artist to see their albums, or use **Albums** to browse the whole collection. Search, filter, sort, and switch between covers and a compact list. Choose **24, 50, 100 or 200 items per page**; Tracks and Favourites offer 50, 100 or 200.
 
 | Page | What you can do |
@@ -208,3 +205,23 @@ iBroadcast. This uses the free API and does not add a Premium key.
 
 See [artist profile implementation notes](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/artist-profiles.md)
 for local storage, API validation and testing details.
+
+## Clear search fields
+
+Search fields show an **×** button at their right edge while text is entered.
+This includes Albums, Album artists, browse groups, all three Favourites views,
+Tracks, Recently played, Playlists, 1001 Albums and the search fields in dialogs
+(tags, Cleanup, manual album links, CSV track matching, playlist destinations and
+folders, and online source searches).
+
+Choose **Clear search**, or Tab to it and press Enter or Space. It clears only
+that search text and returns focus to the field. Live searches show the first
+results page again; the current filters, sort order and page size stay selected.
+Where a dialog has an explicit **Search** or **Find** button, clearing only edits
+the query: press Search/Find to refresh those results. Existing choices and drafts
+stay intact. Metadata editing fields are separate from these search queries.
+
+The button disappears when the field is empty or unavailable and follows restored
+Back/Forward search state. Playback and the queue stay intact. Clearing makes no
+metadata writes; live searches reuse their usual local filtering or bounded search
+request. Available in Tagcast 0.70.2.

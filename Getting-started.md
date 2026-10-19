@@ -4,14 +4,14 @@
 
 ## Standalone downloads — no Python required
 
-Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the archive for your computer under **Assets**. These are the **0.70.0** packages:
+Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the archive for your computer under **Assets**. These are the **0.70.2** packages:
 
 | System | Download | Start |
 |---|---|---|
-| macOS, Apple Silicon | [tagcast-0.70.0-macos-arm64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.70.0/tagcast-0.70.0-macos-arm64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
-| macOS, Intel | [tagcast-0.70.0-macos-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.70.0/tagcast-0.70.0-macos-x64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
-| Windows, x64 | [tagcast-0.70.0-windows-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.70.0/tagcast-0.70.0-windows-x64.zip) | Extract the whole archive, then open `Tagcast.exe` in the extracted folder. |
-| Linux, x64 | [tagcast-0.70.0-linux-x64.tar.gz](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.70.0/tagcast-0.70.0-linux-x64.tar.gz) | Extract with `tar -xzf tagcast-0.70.0-linux-x64.tar.gz`, then run `./Tagcast` inside the extracted `Tagcast` folder. |
+| macOS, Apple Silicon | [tagcast-0.70.2-macos-arm64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.70.2/tagcast-0.70.2-macos-arm64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
+| macOS, Intel | [tagcast-0.70.2-macos-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.70.2/tagcast-0.70.2-macos-x64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
+| Windows, x64 | [tagcast-0.70.2-windows-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.70.2/tagcast-0.70.2-windows-x64.zip) | Extract the whole archive, then open `Tagcast.exe` in the extracted folder. |
+| Linux, x64 | [tagcast-0.70.2-linux-x64.tar.gz](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.70.2/tagcast-0.70.2-linux-x64.tar.gz) | Extract with `tar -xzf tagcast-0.70.2-linux-x64.tar.gz`, then run `./Tagcast` inside the extracted `Tagcast` folder. |
 
 On a Mac, **About This Mac** tells you whether you have an Apple chip or an Intel processor. Linux needs a graphical desktop and glibc 2.35 or newer. Keep the complete extracted Windows/Linux package together; keep the macOS app's Contents intact.
 

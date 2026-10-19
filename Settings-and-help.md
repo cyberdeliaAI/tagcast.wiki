@@ -1,7 +1,5 @@
 # Settings and help
 
-> **Upcoming version:** [choose which online sources are used](Upcoming-changes#choose-online-sources) for metadata and image suggestions. Not yet in the published 0.70.0 downloads.
-
 [Documentation home](Home)
 
 ## Interface and playback settings
@@ -83,3 +81,23 @@ entries. Exporting does not submit Settings or change iBroadcast. The export
 action in Change history remains available.
 
 In the Electron app, **Help → Tagcast Help** opens this Wiki.
+
+## Choose online sources
+
+In **Settings → Online sources & keys**, select the providers used for metadata
+and image suggestions. All are selected by default. For example, uncheck **Deezer**
+and **Apple Music / iTunes**, then choose **Save**. Check them again and save to
+restore them. Choices are remembered locally across restarts and browsers using
+the same Tagcast settings folder.
+
+Disabled sources are skipped for automatic lookups, manual Search and image
+suggestions. Turning off automatic lookup alone still allows manual searches;
+turning off a source excludes it from both. Sources requiring keys still need a
+key even when selected. Disabling a source keeps its saved or environment key;
+**Remove** remains a separate action. Late answers from earlier searches are
+ignored after source preferences change; an open editor can use **Search** to
+refresh without changing its draft, playback or queue.
+
+The separate **Artist biographies** and **Album information** switches control
+TheAudioDB background texts. Source switches apply to suggestions. No music
+metadata is changed. Available in Tagcast 0.70.2.

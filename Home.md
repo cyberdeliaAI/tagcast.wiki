@@ -2,11 +2,11 @@
 
 Tagcast is a local metadata editor and music player for iBroadcast. Use the Electron desktop app on macOS, Windows or Linux, or keep using Python and your browser. Both share the same editor and player. Your local music files are never changed.
 
-[Download Tagcast 0.70.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Download Tagcast 0.70.2](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.2) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
-**New in 0.70.0:** CSV playlist import with reviewed matching, complete JSON/CSV
-metadata exports, playlist covers and folders, separate artist credits, artist
-favourites and ratings, and optional artist/album background texts.
+**New in 0.70.2:** playlist shuffle and playback markers, clear search buttons,
+individual online source switches and compact activity feedback during saves
+and verification.
 
 ## Start here
 
@@ -29,11 +29,11 @@ favourites and ratings, and optional artist/album background texts.
 | [Screenshots](Screenshots) | A gallery of the main workflows. |
 | [Development](Development) | Shared architecture, tests, native builds and API notes. |
 
-## Tagcast 0.70.0
+## Tagcast 0.70.2
 
-This release adds CSV playlist import, full metadata exports, native playlist
-covers and folders, separate artist credits, artist favourites and ratings,
-locally cached background texts and connection/browsing improvements.
-Python/browser use stays available. See the [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.0).
+This small follow-up improves playlist playback, search controls, source selection
+and feedback during reviewed actions. It retains the CSV import, full metadata
+exports, artist credits and background texts introduced in 0.70.0.
+Python/browser use stays available. See the [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.2).
 
 Tagcast is an independent project, not made or endorsed by iBroadcast. [Media kit](https://github.com/cyberdeliaAI/tagcast/tree/main/media) · [MIT license](https://github.com/cyberdeliaAI/tagcast/blob/main/LICENSE).
