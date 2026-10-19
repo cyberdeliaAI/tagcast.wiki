@@ -158,6 +158,17 @@ mutation is never automatically repeated; check Playlists before trying again.
 System playlists remain protected, and folders are excluded from track destination
 choices. CSV playlist import is described below.
 
+Changing a cover sends one artwork-only playlist update, regardless of playlist
+length. The dialog then waits for verification through a fresh full-library download.
+For a large iBroadcast library, this check can take much longer than the image
+upload. It does not upload a cover for each playlist track. If the library changed
+elsewhere, a pre-save check can also need a full download. The current source/test
+builds show [compact activity feedback](Upcoming-changes#subtle-activity-feedback)
+while saving/checking; this does not shorten the verification itself.
+
+![Compare the current and new playlist cover](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-cover-compare.png)
+
+
 ## Large playlists
 
 Existing playlists with **more than 10,000 tracks** can now be opened and browsed,
@@ -249,3 +260,44 @@ records are supported; malformed or oversized input is rejected visibly. The ori
 CSV is never changed. Drafts stay in memory, expire after one hour and are cancelled
 when the dialog closes; selections are not saved for a restart. A library/account/
 connection change requires a new import. Available in Tagcast 0.70.0.
+
+
+### CSV import walkthrough
+
+These screenshots were supplied on 19 October 2026 and show the 0.70.0 interface.
+Later source/test builds add shuffle, playback markers and compact activity feedback;
+the import steps below remain the same.
+
+**1. Choose the export.** Select the file, encoding, separator and header setting.
+
+![Choose a playlist CSV](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-file.png)
+
+**2. Link the columns.** Check title, performing artist and optional album/duration
+fields against the preview. This export stores numeric durations in seconds.
+
+![Link CSV columns and duration units](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-columns.png)
+
+**3. Review unresolved records.** This example finds 716 automatic matches among
+767 records and leaves 51 choices for manual review. Reasons identify differences.
+
+![Unresolved records and matching explanations](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-unresolved.png)
+
+**4. Choose a library copy.** Compare the candidate's artist, album and duration
+before selecting it. A different album or duration remains a manual decision.
+
+![Compare library tracks and choose a match](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-choose-track.png)
+
+**5. Name the playlist.** After the manual choices, all 767 records are resolved.
+One repeated selected track is kept once, leaving 766 distinct tracks in CSV order.
+
+![Ready to prepare the playlist review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-ready.png)
+
+**6. Check the final list.** The review is paginated; use Next to inspect later
+tracks. Create the playlist only after confirming the order and counts.
+
+![Final ordered playlist review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-review.png)
+
+**7. Open the confirmed playlist.** The playlist appears after read-back. Use
+Change cover to open the separate image comparison shown above.
+
+![Imported playlist in the library](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-created.png)
