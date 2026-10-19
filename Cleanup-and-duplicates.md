@@ -1,5 +1,7 @@
 # Cleanup and duplicates
 
+> **Upcoming version:** [subtle activity feedback](Upcoming-changes#subtle-activity-feedback) makes pending requests and verification visible. Not yet in the published 0.70.0 downloads.
+
 > **Upcoming version:** [search fields offer a clear button](Upcoming-changes#clear-search-fields). In Cleanup this only clears the label search query; the reviewed rule stays intact.
 
 [Documentation home](Home)

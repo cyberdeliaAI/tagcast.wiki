@@ -1,5 +1,7 @@
 # Editing metadata and artwork
 
+> **Upcoming version:** [subtle activity feedback](Upcoming-changes#subtle-activity-feedback) makes pending requests and verification visible. Not yet in the published 0.70.0 downloads.
+
 > **Upcoming version:** [choose which online sources are used](Upcoming-changes#choose-online-sources) for metadata and image suggestions. Not yet in the published 0.70.0 downloads.
 
 > **Upcoming version:** [search fields also offer a clear button](Upcoming-changes#clear-search-fields), including search dialogs. This is not in the published 0.70.0 downloads.

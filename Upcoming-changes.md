@@ -6,6 +6,25 @@ The previously listed features were released in **[Tagcast 0.70.0](https://githu
 Current instructions for that release have moved to the relevant guide pages;
 the links below preserve earlier bookmarks.
 
+## Subtle activity feedback
+
+Reviewed actions now show a small moving bar beside their status text while
+working. It is deliberately smaller than the library-loading banner. This includes
+selected-album trash, Cleanup and duplicate-copy processing, metadata and artwork
+saves, tag operations, CSV playlist import, and playlist/folder saves.
+
+Album trash distinguishes checking/moving a batch from verifying its result.
+**Stop after current request** remains available; the indicator stays active while
+the current request and its read-back finish. After a metadata or image dialog
+closes, **Checking saves…** shows the same activity cue until background read-back
+finishes. Finished/error messages stay readable with the animation stopped.
+
+No percentage is invented and no extra requests or polling are introduced. Reduced
+motion preferences use a still indicator. Review, stop/resume, partial-result
+handling, playback and the queue keep their existing behavior.
+
+This is available in current source/test builds, not the published 0.70.0 downloads.
+
 ## Choose online sources
 
 In **Settings → Online sources & keys**, select the providers used for metadata
