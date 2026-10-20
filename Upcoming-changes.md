@@ -6,6 +6,31 @@ The changes below are available in current source/test builds, ahead of the next
 desktop release. The latest published version is
 **[Tagcast 0.70.2](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.2)**.
 
+## Pause and resume CSV imports
+
+After reading a CSV, choose **Pause import** in its heading to save your work locally
+for the current account. **Playlists → Paused imports** keeps up to **10 imports /
+64 MB per account**, including after restarting Tagcast. No playlist is created by
+pausing, listing or resuming. Saved copies do not expire after one hour; ordinary
+unsaved active drafts still do.
+
+Upload missing tracks to iBroadcast, then choose **Refresh library & resume**.
+Tagcast refreshes the shared library and matches the original CSV again. Unchanged
+manual choices and skipped records are retained, along with the playlist name,
+description, filter and matching page. If a chosen track changed or disappeared,
+its row returns to unresolved with an explanation. New or ambiguous copies use the
+same conservative matching rules. Changing column mappings resets previous choices.
+
+Resuming returns to matching (or unfinished column mapping), requiring a new final
+review before creation. Closing a resumed draft leaves its last saved checkpoint;
+choose Pause again to replace that checkpoint with your latest choices. **Remove…**
+separately reviews deletion of the local saved copy, without changing existing
+playlists or music. Full storage and write errors leave the open draft intact.
+
+Creation consumes a saved import before its request is sent. A confirmed read-back
+removes its checkpoint. An uncertain request remains visible for checking Playlists
+and cannot be resumed or sent again, including after restart.
+
 ## Protect CSV import progress
 
 Local HTML, JavaScript and CSS are now served fresh rather than reused from the
