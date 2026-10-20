@@ -6,6 +6,27 @@ The changes below are available in current source/test builds, ahead of the next
 desktop release. The latest published version is
 **[Tagcast 0.70.2](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.2)**.
 
+## Playlist list view and text-only edits
+
+The playlist catalogue and folders offer **Cards** and **List** view buttons.
+This browser remembers the choice independently of album layout. List rows show a
+small cover, name, active track count and total duration. Folder rows count playlist
+references instead of tracks. Unavailable tracks and missing duration are labelled.
+Switching uses the current page; the totals come from the already-loaded library.
+It adds no iBroadcast requests and preserves playback, search and pagination.
+
+When editing a playlist, leave all track choices checked to change only its name
+or description. The review shows **Before** and **After** for changed text only.
+Saving sends only those fields, without a track list; repeated, missing or trashed
+stored positions and the cover remain intact. Empty descriptions are supported.
+No changes means no write. Returning to Edit review preserves typed text and choices.
+
+Unchecking a track still prepares the existing full replacement, with its ordered
+track review and 10,000-track limit. Both routes check the current playlist first
+and read back afterwards. Name and description are verified explicitly; uncertain
+writes are not automatically repeated. This does not establish a cause for the
+separately reported iBroadcast artwork/sharing errors.
+
 ## Playlist duration and image controls
 
 Playlist details show the duration of the whole active playlist beside its track
