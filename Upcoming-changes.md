@@ -2,9 +2,37 @@
 
 [Documentation home](Home)
 
-The latest listed changes are available in **[Tagcast 0.70.2](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.2)**.
-There are currently no further unreleased changes listed here. Instructions have
-moved to the guide pages below; these headings preserve earlier bookmarks.
+The changes below are available in current source/test builds, ahead of the next
+desktop release. The latest published version is
+**[Tagcast 0.70.2](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.2)**.
+
+## Remove individual play queue entries
+
+In **Now playing → Play queue**, hover a row or focus it with the keyboard to
+replace its number with **×**. On touch devices the remove button is always
+visible. Its tooltip is **Remove from play queue**; Tab to the button and press
+Enter or Space to remove that one queue position. The title/artist part of the row
+remains a separate Play button.
+
+Removing a track before or after the current one keeps the current audio and
+listening position intact. Removing the current entry selects the following
+track, preserving a paused state. If no track follows, playback stops and earlier
+queue positions remain available to replay. Removing the only entry stops the
+player. Repeated track IDs are separate positions: only the chosen occurrence is
+removed, including an entry in Up next. Focus moves to the next available remove
+button and the queue stays at the same scroll position.
+
+This changes only the play queue, never a saved playlist, library metadata or music
+files. It uses already-loaded queue metadata; no extra library requests are needed.
+An optional queue-sync player publishes the changed queue through its existing
+bridge. Remote controllers keep their existing device controls.
+
+**Play next** already adds tracks or albums to a separate FIFO Up next block before
+returning to the ordinary queue. This update adds no extra row menu or shortcut
+for moving an existing queue position to that block.
+
+The features under the following headings were released in 0.70.2 or earlier;
+their links preserve existing bookmarks.
 
 ## Subtle activity feedback
 

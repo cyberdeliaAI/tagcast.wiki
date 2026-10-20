@@ -1,5 +1,7 @@
 # Playback and queue
 
+> **Upcoming version:** [remove an individual play queue entry](Upcoming-changes#remove-individual-play-queue-entries) with a cross in its number column. This is available in source/test builds, ahead of the next desktop release.
+
 [Documentation home](Home)
 
 Open an album and choose **Play album**, or use ▶ beside a track to start there and continue through the album. Playback continues while you browse or edit another album.
