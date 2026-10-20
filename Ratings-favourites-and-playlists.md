@@ -2,6 +2,8 @@
 
 [Documentation home](Home)
 
+Source/test builds also include [playlist duration and image controls](Upcoming-changes#playlist-duration-and-image-controls), ahead of the next desktop release.
+
 ## Album hearts and stars
 
 The album page has native **0–5 star ratings** and a separate **album favourite**

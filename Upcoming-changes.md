@@ -6,6 +6,27 @@ The changes below are available in current source/test builds, ahead of the next
 desktop release. The latest published version is
 **[Tagcast 0.70.2](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.2)**.
 
+## Playlist duration and image controls
+
+Playlist details show the duration of the whole active playlist beside its track
+count, including repeated positions and tracks on other pages. The total uses the
+already-loaded library and adds no iBroadcast requests. Missing durations are
+reported separately; a partial known time is labelled **known**.
+
+Hover the playlist cover or focus it with the keyboard to choose **Change cover**.
+This replaces the separate toolbar button and opens the same comparison and
+explicit save. The action remains visible on touch devices, including when there
+is no cover yet. Playlist folders keep their existing folder display.
+
+Album artist cards and the artist-page photo now use squares with slightly rounded
+corners, retaining their existing size and card spacing. The repeated album/track
+counts beside the artist-page photo have been removed; the album count stays above
+the album list. Hover/focus the image to
+choose **Change image** or **Add image**; touch devices show the action persistently.
+Choose the artist name or card background to open their albums. These are separate
+keyboard-accessible buttons. The same artwork comparison still explains that an
+artist image changes everywhere in iBroadcast; nothing saves just by hovering.
+
 ## Remove individual play queue entries
 
 In **Now playing → Play queue**, hover a row or focus it with the keyboard to

@@ -2,6 +2,8 @@
 
 [Documentation home](Home)
 
+Source/test builds also include [playlist duration and image controls](Upcoming-changes#playlist-duration-and-image-controls), ahead of the next desktop release.
+
 Tagcast starts on **Album artists**. Choose an artist to see their albums, or use **Albums** to browse the whole collection. Search, filter, sort, and switch between covers and a compact list. Choose **24, 50, 100 or 200 items per page**; Tracks and Favourites offer 50, 100 or 200.
 
 | Page | What you can do |
