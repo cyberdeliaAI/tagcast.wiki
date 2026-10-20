@@ -2,7 +2,7 @@
 
 [Documentation home](Home)
 
-Source/test builds also include [paused CSV imports](Upcoming-changes#pause-and-resume-csv-imports), [CSV import close confirmation](Upcoming-changes#protect-csv-import-progress), [playlist list view and text-only edits](Upcoming-changes#playlist-list-view-and-text-only-edits), plus [playlist duration and image controls](Upcoming-changes#playlist-duration-and-image-controls), ahead of the next desktop release.
+Source/test builds also include [CSV matching-copy preferences](Upcoming-changes#choose-between-matching-csv-copies), [paused CSV imports](Upcoming-changes#pause-and-resume-csv-imports), [CSV import close confirmation](Upcoming-changes#protect-csv-import-progress), [playlist list view and text-only edits](Upcoming-changes#playlist-list-view-and-text-only-edits), plus [playlist duration and image controls](Upcoming-changes#playlist-duration-and-image-controls), ahead of the next desktop release.
 
 ## Album hearts and stars
 

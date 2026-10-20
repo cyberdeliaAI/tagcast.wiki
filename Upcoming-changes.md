@@ -6,6 +6,27 @@ The changes below are available in current source/test builds, ahead of the next
 desktop release. The latest published version is
 **[Tagcast 0.70.2](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.2)**.
 
+## Choose between matching CSV copies
+
+In **Link columns**, **When multiple tracks match** defaults to **Choose manually**.
+You can instead choose **Prefer FLAC**, **Prefer oldest year**, **Choose first match**,
+or **FLAC first, then oldest year**. These options select only among active tracks
+that already match every mapped field, including title/version, performing artist
+and any mapped album, year, track number or duration (within three seconds).
+Invalid CSV fields and different versions still require attention.
+
+FLAC is preferred when available. Oldest year uses the stored track year, falling
+back to album year, with unknown years last; this may be a compilation or reissue
+year. First match and remaining ties use the lowest native track ID for a stable
+choice. The explanation identifies preference selections and **Change match** lets
+you choose another copy. The final review and explicit creation remain required.
+Paused imports retain the preference and reapply it on resume; older saved imports
+keep manual selection. Changing the preference and matching again resets choices.
+
+The Album title field now explains that mapping it makes matching stricter: a
+nonempty album value must match for automatic selection. Choose **do not use** to
+allow matching copies on other albums or compilations.
+
 ## Pause and resume CSV imports
 
 After reading a CSV, choose **Pause import** in its heading to save your work locally
