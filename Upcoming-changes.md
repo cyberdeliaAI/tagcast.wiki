@@ -27,6 +27,15 @@ The repeated album/track counts beside the photo have been removed; the album
 count stays above the album list. The same artwork comparison still explains
 that an artist image changes everywhere in iBroadcast; nothing saves just by hovering.
 
+## Consistent dialog controls
+
+Playlist-cover Help sits beside Close in the top-right action group. Playlist
+reviews and Devices use the same heading and circular Close control as other
+dialogs. Close crosses are drawn with centered strokes rather than a font glyph,
+so their alignment is independent of the browser's font rendering. Long headings
+can wrap while Help and Close stay together. Keyboard labels and dismissal remain
+unchanged.
+
 ## Remove individual play queue entries
 
 In **Now playing → Play queue**, hover a row or focus it with the keyboard to
