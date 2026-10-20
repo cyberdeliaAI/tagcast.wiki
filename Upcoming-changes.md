@@ -15,6 +15,13 @@ references instead of tracks. Unavailable tracks and missing duration are labell
 Switching uses the current page; the totals come from the already-loaded library.
 It adds no iBroadcast requests and preserves playback, search and pagination.
 
+Opening, searching and paging playlists or folders now use the loaded account
+library, without a remote status check on each visit. Destination choices share
+the same copy. **Reload library** retrieves changes made in another app; Tagcast's
+existing save read-backs also refresh this copy. An older cache without playlists
+is upgraded on first use. Write preconditions and verification still check fresh
+iBroadcast data, so caching does not bypass stale-review checks.
+
 When editing a playlist, leave all track choices checked to change only its name
 or description. The review shows **Before** and **After** for changed text only.
 Saving sends only those fields, without a track list; repeated, missing or trashed
