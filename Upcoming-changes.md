@@ -6,6 +6,17 @@ The changes below are available in current source/test builds, ahead of the next
 desktop release. The latest published version is
 **[Tagcast 0.70.2](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.2)**.
 
+## Protect CSV import progress
+
+After choosing/pasting CSV input or starting a draft, Close, Cancel and Escape ask
+before discarding the import. Choose **Keep importing**, close that confirmation,
+or press Escape in it to continue with the same column mapping, matches, manual
+choices, text, filter, page and scroll position. **Discard import** closes the draft.
+While playlist creation is running, the confirmation explains that closing does
+not cancel the accepted request. Empty and finished imports close directly.
+Account/library replacement still clears an invalid draft automatically; successful
+creation and single-use save protection are unchanged.
+
 ## Playlist list view and text-only edits
 
 The playlist catalogue and folders offer **Cards** and **List** view buttons.
