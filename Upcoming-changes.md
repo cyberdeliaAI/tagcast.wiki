@@ -19,13 +19,13 @@ explicit save. The action remains visible on touch devices, including when there
 is no cover yet. Playlist folders keep their existing folder display.
 
 Album artist cards and the artist-page photo now use squares with slightly rounded
-corners, retaining their existing size and card spacing. The repeated album/track
-counts beside the artist-page photo have been removed; the album count stays above
-the album list. Hover/focus the image to
-choose **Change image** or **Add image**; touch devices show the action persistently.
-Choose the artist name or card background to open their albums. These are separate
-keyboard-accessible buttons. The same artwork comparison still explains that an
-artist image changes everywhere in iBroadcast; nothing saves just by hovering.
+corners. Overview cards retain their size and spacing and only open the artist's
+albums; they have no image-editing overlay. The artist-page photo is larger
+(160 pixels on desktop, 96 on narrow screens). Hover/focus that photo to choose
+**Change image** or **Add image**; touch devices show the action persistently.
+The repeated album/track counts beside the photo have been removed; the album
+count stays above the album list. The same artwork comparison still explains
+that an artist image changes everywhere in iBroadcast; nothing saves just by hovering.
 
 ## Remove individual play queue entries
 
