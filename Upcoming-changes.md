@@ -16,8 +16,9 @@ remains a separate Play button.
 
 Removing a track before or after the current one keeps the current audio and
 listening position intact. Removing the current entry selects the following
-track, preserving a paused state. If no track follows, playback stops and earlier
-queue positions remain available to replay. Removing the only entry stops the
+track, preserving a paused state. If no track follows, playback pauses on the
+preceding retained entry so the player and queue remain reachable without starting
+audio again. Removing the only entry stops the
 player. Repeated track IDs are separate positions: only the chosen occurrence is
 removed, including an entry in Up next. Focus moves to the next available remove
 button and the queue stays at the same scroll position.
