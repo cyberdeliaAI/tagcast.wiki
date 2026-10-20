@@ -8,6 +8,12 @@ desktop release. The latest published version is
 
 ## Protect CSV import progress
 
+Local HTML, JavaScript and CSS are now served fresh rather than reused from the
+browser cache. This prevents an updated Close button from calling older import
+code. If a tab was already open during a source update, restart the source server
+and hard-reload that tab once (Command–Shift–R on macOS). Reloading discards its
+current temporary import. Library/reference-data caching and music files are unchanged.
+
 After choosing/pasting CSV input or starting a draft, Close, Cancel and Escape ask
 before discarding the import. Choose **Keep importing**, close that confirmation,
 or press Escape in it to continue with the same column mapping, matches, manual
