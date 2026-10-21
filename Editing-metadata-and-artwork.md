@@ -2,6 +2,8 @@
 
 [Documentation home](Home)
 
+Current source builds on `main` add [Edit album / Edit tracks tabs](Upcoming-changes#album-and-track-editor-tabs) and [track lyrics](Upcoming-changes#track-lyrics). These are not yet in the downloadable desktop release; see the availability note on Upcoming changes.
+
 1. Open an album and choose **Edit**. Edit its title, album artist, release year or disc number, and genres or composers for its tracks. Individual tracks can also have their own title, artist, year, track number, genres and composers.
 2. Use the online suggestions beside the form if helpful. Click a year or genre to fill the form, Shift-click a genre to add it, or choose **Use all** for the suggested genres. Suggestions do not save anything by themselves.
 3. **Review** the before/after values, then choose **Save to iBroadcast**. Tagcast checks the existing values first and downloads the library again to confirm accepted writes. Change history shows the progress and result.

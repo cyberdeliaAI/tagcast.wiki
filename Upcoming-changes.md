@@ -2,9 +2,96 @@
 
 [Documentation home](Home)
 
-The changes below are available in current source/test builds, ahead of the next
-desktop release. The latest published version is
+This page covers changes ahead of the next desktop release. The latest published version is
 **[Tagcast 0.70.2](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.70.2)**.
+
+Public playlist URLs, CSV copy preferences, paused imports, close confirmation,
+playlist caching/list view/text-only edits, image controls, queue removal, editor
+tabs, lyrics and playlist-card durations are available in the public source on
+`main`. They are not yet included in the downloadable desktop release. The guide
+pages retain the released interface below their availability notes. Earlier
+screenshots illustrate the version named in their captions.
+
+## Album and track editor tabs
+
+Opening **Edit** keeps the existing album dialog, with **Edit album** and
+**Edit tracks** tabs styled like Favourites. The album tab contains shared fields
+and online suggestions. The tracks tab shows an independently scrolling track
+list beside the selected track’s details, credits and lyrics; narrow screens stack
+the list above the form. Multi-disc sets retain their disc headings.
+
+Switching tabs keeps typed values, credit choices and drafts. It does not fetch
+metadata, save, change playback or add browser history. Arrow keys, Home and End
+move between tabs. **Review draft** still includes metadata changes from both tabs;
+validation returns to the tab containing the invalid field. Lyrics keep their
+separate review/save. Editing several albums by one artist retains its shared
+fields and existing save scope.
+
+## Track lyrics
+
+**Now playing** shows ordinary lyrics from the selected track's native iBroadcast
+lyrics field, with its line breaks. A visited/current track reuses saved text or
+reads that track's native lyrics lazily. Checking a complete album is a separate
+explicit action below. Tagcast does not scan your library or read embedded tags
+from audio files.
+
+Once text is known from the current read or saved local cache, a small **Lyrics**
+label appears after
+the track title on its album page. Select it to read the text and its source in a
+separate window, without starting playback or requesting lyrics. Opening albums
+does not check every track. No label may mean that the track has not been checked
+yet; missing results and text from an older account/library are not marked.
+
+To check an album without starting playback, choose **… → Check album lyrics** on
+its album page. Tagcast checks the loaded album/disc set one track at a time and
+adds labels as text becomes available. Successful and empty native results are
+saved locally in `native-lyrics.sqlite3`, separately for each account and exact
+track/album identity. They survive restarts without a timed expiry. Opening an
+album restores known labels from this local cache, without iBroadcast requests.
+The cache keeps up to 5,000 tracks / 20 MiB of text plus SQLite overhead; older
+entries may be evicted when full. Use **Check iBroadcast again** on a track to
+explicitly refresh text changed elsewhere. Confirmed lyrics saves also refresh
+that track; uncertain saves invalidate its cached text. Checks cover up to 100
+distinct album tracks, within
+the existing bounded memory cache; larger albums can use individual track reads.
+**Stop checking** stops before the next request; the current read may finish.
+Navigation, library/account replacement or a request error also stop further reads.
+Already-read results remain available. This action makes no LRCLIB searches and is
+not offered for playlists. Opening an album or its menu does not start a check.
+
+When no native text is available, **Find lyrics on LRCLIB** explicitly sends the
+track's title, performing artist and known duration to the free public service.
+Full title/version and artist must match; known durations must be within two seconds.
+A missing result is kept visible, and instrumental recordings are labelled.
+LRCLIB can be disabled under **Settings → Online sources & keys**. Public results
+are cached separately on this computer in `lyrics.sqlite3`, up to 1,000 entries /
+10 MB. Found text lasts 30 days; missing results last one day. Native lyrics take
+priority over a public cached result. There is no synchronized scrolling yet.
+
+In the existing album editor, choose **Edit tracks** and select a track. A separate
+**Track lyrics in iBroadcast** field
+lets you enter text. For a public result, choose **Use these lyrics** to copy it
+into that field. **Review lyrics** shows Before and After; **Save lyrics to
+iBroadcast** requires Premium and affects only this track's lyrics. Empty After
+explicitly removes lyrics. Other additional metadata, including unknown custom
+fields, is preserved. This save is separate from the normal metadata draft and
+has no automatic Undo. **Check iBroadcast again** refreshes the native text while
+retaining your typed draft.
+
+Free accounts can read native lyrics and search/read LRCLIB results. The editable
+field, **Use these lyrics**, review and save controls appear only when saving is
+available. Settings also hides Premium streaming choices for known free accounts
+and shows their MP3 128 kbps playback quality.
+
+Before sending, Tagcast checks current track membership and the complete native
+userdata snapshot. It sends once and reads back both the lyrics and unchanged
+custom data. Changed userdata blocks the save; an uncertain request is not
+resent automatically. Check iBroadcast before preparing a new review. Native
+custom userdata and review tokens stay in memory, bound to the account and playback
+session. Only native lyrics text and empty results enter the separate private cache;
+they are not written into the public LRCLIB cache or original music files. Editing
+cached text first rereads the current lyrics; if they changed elsewhere, your typed
+draft is retained and you must review the refreshed text before continuing.
 
 ## Public playlist URLs
 
@@ -30,8 +117,8 @@ review is still required. Unresolved rows can also be exported as CSV.
 Only complete, nonempty playlists of up to 10,000 tracks are accepted. Requests have
 bounded duration, size and pagination; malformed, private, changed or incomplete lists
 produce an error without preparing a partial import. Browser checks and rate limits
-are reported with a CSV fallback. ListenBrainz currently returns a browser check in our
-live test environment: its adapter is covered against the official JSPF schema and
+are reported with a CSV fallback. ListenBrainz returned a browser check during our
+earlier live test: its adapter is covered against the official JSPF schema and
 mocks, but a live successful fetch is not confirmed here. Deezer was verified against
 a complete public 60-track playlist. There is no Spotify, Apple Music or TIDAL URL input.
 CSV cells containing links remain plain text and are never fetched.
@@ -128,6 +215,12 @@ writes are not automatically repeated. This does not establish a cause for the
 separately reported iBroadcast artwork/sharing errors.
 
 ## Playlist duration and image controls
+
+Playlist overview cards also show total time after the track count, for example
+**267 tracks / 18:42:37**, including cards inside folders. Missing durations remain
+labelled; these totals reuse the loaded library without extra requests. Cards and
+list rows count active positions, including repeats, and show unavailable positions
+separately so the count and total time describe the same playable selection.
 
 Playlist details show the duration of the whole active playlist beside its track
 count, including repeated positions and tracks on other pages. The total uses the
