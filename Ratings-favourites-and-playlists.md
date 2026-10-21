@@ -4,6 +4,8 @@
 
 Current source builds on `main` include [public playlist URL import](Upcoming-changes#public-playlist-urls), [CSV matching-copy preferences](Upcoming-changes#choose-between-matching-csv-copies), [paused CSV imports](Upcoming-changes#pause-and-resume-csv-imports), [CSV import close confirmation](Upcoming-changes#protect-csv-import-progress), [playlist list view and text-only edits](Upcoming-changes#playlist-list-view-and-text-only-edits), [playlist duration and image controls](Upcoming-changes#playlist-duration-and-image-controls), plus [track lyrics](Upcoming-changes#track-lyrics) and playlist-card durations. These are ahead of the downloadable desktop release. See [Upcoming changes](Upcoming-changes) for details; the guide below describes the released interface.
 
+Current source builds on `main` also add [playlist reordering](Upcoming-changes#playlist-order), with dragging, Move to position and separate Save order/Cancel controls.
+
 ## Album hearts and stars
 
 The album page has native **0–5 star ratings** and a separate **album favourite**

@@ -7,10 +7,29 @@ This page covers changes ahead of the next desktop release. The latest published
 
 Public playlist URLs, CSV copy preferences, paused imports, close confirmation,
 playlist caching/list view/text-only edits, image controls, queue removal, editor
-tabs, lyrics and playlist-card durations are available in the public source on
+tabs, lyrics, playlist-card durations and playlist reordering are available in the public source on
 `main`. They are not yet included in the downloadable desktop release. The guide
 pages retain the released interface below their availability notes. Earlier
 screenshots illustrate the version named in their captions.
+
+## Playlist order
+
+**Available in current source builds on `main`; not yet in the desktop release.**
+
+Open a playlist and choose **Reorder tracks…**. Drag a handle to the insertion line
+for a small move, or choose **Move to position…** and enter a number for a larger
+jump, including another page. A focused handle also supports Up/Down. The editor
+shows 100 positions per page and reveals the moved position. Touch users can use
+Move to position. Repeated tracks and unavailable positions stay separate and are
+retained; this does not remove, add or deduplicate tracks.
+
+Changes stay local until **Save order**. **Cancel**, Close or Escape discards the
+unsaved draft. The playing queue stays as it was. Save order checks that the
+playlist has not changed elsewhere, sends only its new track order and verifies
+both that order and unchanged playlist details/cover. An uncertain save is never
+repeated automatically: close and reload the playlist before preparing another
+change. Reordering is available for user playlists with 2–10,000 saved positions;
+folders and iBroadcast-managed lists are excluded.
 
 ## Album and track editor tabs
 
