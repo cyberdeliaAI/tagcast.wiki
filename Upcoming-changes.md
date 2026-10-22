@@ -17,9 +17,9 @@ screenshots illustrate the version named in their captions.
 
 The refreshed [screenshot gallery](Screenshots#development-captures--22-october-2026)
 includes the album/track tabs, artist images, lyrics and a public Deezer import
-sequence through a paused checkpoint. The six import images demonstrate a fetched
-50-record Deezer list and shared matching; they do not show a completed resume or
-final creation, and do not establish ListenBrainz live success.
+sequence through a paused checkpoint and a resumed import retaining its manual
+choice. The seven import images demonstrate a fetched 50-record Deezer list and
+shared matching; they do not show final creation or establish ListenBrainz live success.
 
 The captured local test build also has **playlist track search**, a reviewed
 **remove-from-playlist cross per position**, and **search inside Reorder tracks**.
@@ -55,6 +55,9 @@ Up/Down and **Move to position** refer to that full draft, including hidden rows
 Clear the search to see every position again. **Save order** still saves the full
 permutation; **Cancel** discards the local moves, independently of the search.
 
+Capture examples: [search at original position 33](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-search-results.png)
+and [single-occurrence removal review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-remove-review.png).
+
 ## Interface refinements
 
 The sidebar's WORKSPACE caption is replaced by a subtle line aligned with the main
@@ -81,6 +84,12 @@ both that order and unchanged playlist details/cover. An uncertain save is never
 repeated automatically: close and reload the playlist before preparing another
 change. Reordering is available for user playlists with 2–10,000 saved positions;
 folders and iBroadcast-managed lists are excluded.
+
+The supplied follow-up sequence shows [original order](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-original.png),
+[an unsaved move](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-moved.png),
+[the checking phase](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-checking.png) and
+[the resulting playlist](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-result.png). The checking capture
+alone is not a success confirmation; the later detail view shows the new first track.
 
 ## Album and track editor tabs
 
@@ -162,6 +171,10 @@ session. Only native lyrics text and empty results enter the separate private ca
 they are not written into the public LRCLIB cache or original music files. Editing
 cached text first rereads the current lyrics; if they changed elsewhere, your typed
 draft is retained and you must review the refreshed text before continuing.
+
+Capture examples: [Check album lyrics in More](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-menu.png),
+[completed labels](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-checked.png) and
+[the native lyrics viewer](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/lyrics-viewer.png).
 
 ## Public playlist URLs
 
@@ -270,6 +283,10 @@ Creation consumes a saved import before its request is sent. A confirmed read-ba
 removes its checkpoint. An uncertain request remains visible for checking Playlists
 and cannot be resumed or sent again, including after restart.
 
+A [resumed Deezer import](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-resumed.png) shows the resume
+notice and one retained manual choice, alongside two automatic matches and
+47 unresolved records. This is matching progress, not a created playlist.
+
 ## Protect CSV import progress
 
 Local HTML, JavaScript and CSS are now served fresh rather than reused from the
@@ -314,6 +331,10 @@ track review and 10,000-track limit. Both routes check the current playlist firs
 and read back afterwards. Name and description are verified explicitly; uncertain
 writes are not automatically repeated. This does not establish a cause for the
 separately reported iBroadcast artwork/sharing errors.
+
+The supplied [266-track replacement review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-replacement-review.png)
+illustrates the membership replacement route. It is not an example of a text-only
+name or description review.
 
 ## Playlist duration and image controls
 

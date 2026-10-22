@@ -4,8 +4,8 @@
 
 ## Development captures — 22 October 2026
 
-50 original screenshots supplied by the contributor, including a six-image public
-Deezer import and pause sequence. These show a development/test build; some
+61 original screenshots supplied by the contributor, including a seven-image public
+Deezer import, pause and resume sequence. These show a development/test build; some
 controls are ahead of the published **0.70.2** desktop release even though its
 version number appears in the sidebar. See [Upcoming changes](Upcoming-changes)
 for feature availability. Source PNGs are preserved without resizing or edits;
@@ -73,6 +73,18 @@ the contributor's Overview account-field redaction is retained.
 **Native iBroadcast lyrics in Now playing and a known Lyrics label on the track.**
 
 ![Native iBroadcast lyrics in Now playing and a known Lyrics label on the track](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/now-playing-lyrics.png)
+
+**Explicit Check album lyrics action in the album More menu.**
+
+![Explicit Check album lyrics action in the album More menu](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-menu.png)
+
+**Completed seven-track album lyrics check with known Lyrics labels.**
+
+![Completed seven-track album lyrics check with known Lyrics labels](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-checked.png)
+
+**Read-only lyrics viewer showing text saved in iBroadcast.**
+
+![Read-only lyrics viewer showing text saved in iBroadcast](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/lyrics-viewer.png)
 
 </details>
 
@@ -169,6 +181,34 @@ the contributor's Overview account-field redaction is retained.
 
 ![Separate playlist order editor with search, drag handles, Move to position, Save order and Cancel](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order.png)
 
+**Playlist search for Radio Ga Ga with one match at original position 33.**
+
+![Playlist search for Radio Ga Ga with one match at original position 33](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-search-results.png)
+
+**Review removing one playlist occurrence while keeping the library track and play queue.**
+
+![Review removing one playlist occurrence while keeping the library track and play queue](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-remove-review.png)
+
+**Full playlist replacement review retaining 266 selected tracks before saving.**
+
+![Full playlist replacement review retaining 266 selected tracks before saving](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-replacement-review.png)
+
+**Original 266-position order with separate search, paging, Save order and Cancel controls.**
+
+![Original 266-position order with separate search, paging, Save order and Cancel controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-original.png)
+
+**Unsaved move of Over De Muur from position 3 to position 1 with three changed positions.**
+
+![Unsaved move of Over De Muur from position 3 to position 1 with three changed positions](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-moved.png)
+
+**Playlist order save during the iBroadcast checking phase with editing controls disabled.**
+
+![Playlist order save during the iBroadcast checking phase with editing controls disabled](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-checking.png)
+
+**Playlist details after reordering with Over De Muur shown first.**
+
+![Playlist details after reordering with Over De Muur shown first](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-result.png)
+
 </details>
 
 <details>
@@ -233,7 +273,7 @@ the contributor's Overview account-field redaction is retained.
 <details>
 <summary><b>Public Deezer import and pause</b></summary>
 
-This sequence stops at a saved checkpoint. It does not show final creation or a completed resume, and does not establish a successful ListenBrainz fetch.
+This sequence includes a saved checkpoint and a resumed Deezer import retaining a manual choice. It does not show final creation or establish a successful ListenBrainz fetch.
 
 **Public Deezer playlist URL before the explicit fetch.**
 
@@ -258,6 +298,10 @@ This sequence stops at a saved checkpoint. It does not show final creation or a 
 **Saved Deezer and CSV checkpoints with explicit Refresh library and resume controls.**
 
 ![Saved Deezer and CSV checkpoints with explicit Refresh library and resume controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/paused-imports.png)
+
+**Resumed Deezer import with one retained manual choice, two automatic matches and 47 unresolved records.**
+
+![Resumed Deezer import with one retained manual choice, two automatic matches and 47 unresolved records](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-resumed.png)
 
 </details>
 
