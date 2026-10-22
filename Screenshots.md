@@ -2,6 +2,29 @@
 
 [Documentation home](Home)
 
+## Unreleased album lyrics import — 22 October 2026
+
+Four contributor-supplied originals show the LRC/TXT album import in a local test
+build. The **0.75.0** badge is preserved; this feature is not in the published
+0.75.0 downloads. See [the import instructions](Upcoming-changes#import-album-lyrics-from-lrc-or-txt-files)
+and the [original-file inventory with SHA-256 hashes](https://github.com/cyberdeliaAI/tagcast/tree/main/docs/screenshots/2026-10-22-lyrics-import).
+
+**Open Import lyrics from the album More menu.**
+
+![Open Import lyrics from the album More menu](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22-lyrics-import/lyrics-import-menu.png)
+
+**Album tracks on the left and LRC/TXT files on the right, with ten links and one track without an import.**
+
+![Album tracks on the left and LRC/TXT files on the right, with ten links and one track without an import](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22-lyrics-import/lyrics-import-matching.png)
+
+**Review ready before saving, with Before / After disclosures and the explicit Save reviewed lyrics button.**
+
+![Review ready before saving, with Before / After disclosures and the explicit Save reviewed lyrics button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22-lyrics-import/lyrics-import-review.png)
+
+**Save in progress: the first track is confirmed, the second is being checked and later tracks have not been sent.**
+
+![Save in progress: the first track is confirmed, the second is being checked and later tracks have not been sent](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22-lyrics-import/lyrics-import-saving.png)
+
 ## Development captures — 22 October 2026
 
 62 original screenshots supplied by the contributor, including a seven-image public

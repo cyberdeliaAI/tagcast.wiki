@@ -120,6 +120,8 @@ fields and existing save scope.
 
 ## Track lyrics
 
+In development: [import album lyrics from LRC/TXT files](Upcoming-changes#import-album-lyrics-from-lrc-or-txt-files). This is not yet in the 0.75.0 downloads.
+
 **Now playing** shows ordinary lyrics from the selected track's native iBroadcast
 lyrics field, with its line breaks. A visited/current track reuses saved text or
 reads that track's native lyrics lazily. Checking a complete album is a separate

@@ -3,9 +3,30 @@
 [Documentation home](Home)
 
 The latest release is **[Tagcast 0.75.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.75.0)**.
-All changes previously described here are now released. No further unreleased
-features are listed. Direct native AirPlay playback is not included; the macOS
+The album lyrics file import below is under development and is not in those downloads.
+Earlier features linked farther down this page are already released. Direct native AirPlay playback is not included; the macOS
 app continues to use system output.
+
+## Import album lyrics from LRC or TXT files
+
+On an album, **⋯ → Import lyrics…** shows tracks on the left and selected or dropped
+LRC/TXT files on the right. Unique track-number/title combinations link automatically;
+ambiguous matches remain manual. Select a track and file to adjust a link, unlink
+tracks or remove files. Version text is retained and optional disc prefixes distinguish
+multi-disc positions.
+
+**Review linked lyrics…** checks fresh native lyrics for linked tracks only. Compare
+Before/After; existing text is kept unless you explicitly choose replacement for that
+track. Save reviewed lyrics requires Premium, preserves other userdata and confirms
+each individual write before proceeding. Stop, conflicts and unconfirmed results leave
+remaining changes unsent, without automatic retries. File selection and matching do
+not change playback or make LRCLIB requests. LRC timing markers are removed; this
+imports ordinary lyrics text.
+
+Supports up to 100 tracks/files, 5 MB total, 500 KB per file and 50,000 text characters.
+Files remain in browser memory only; local music files are unchanged. See the
+[development guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/lyrics-import.md)
+with the [four original test captures](Screenshots#unreleased-album-lyrics-import--22-october-2026).
 
 The headings below preserve existing bookmarks and point to the current guide.
 
