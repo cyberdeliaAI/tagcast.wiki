@@ -2,9 +2,9 @@
 
 [Documentation home](Home)
 
-Current source builds on `main` include [public playlist URL import](Upcoming-changes#public-playlist-urls), [CSV matching-copy preferences](Upcoming-changes#choose-between-matching-csv-copies), [paused CSV imports](Upcoming-changes#pause-and-resume-csv-imports), [CSV import close confirmation](Upcoming-changes#protect-csv-import-progress), [playlist list view and text-only edits](Upcoming-changes#playlist-list-view-and-text-only-edits), [playlist duration and image controls](Upcoming-changes#playlist-duration-and-image-controls), plus [track lyrics](Upcoming-changes#track-lyrics) and playlist-card durations. These are ahead of the downloadable desktop release. See [Upcoming changes](Upcoming-changes) for details; the guide below describes the released interface.
-
-Current source builds on `main` also add [playlist reordering](Upcoming-changes#playlist-order), with dragging, Move to position and separate Save order/Cancel controls. They also include [playlist and order-editor search, plus reviewed removal of one playlist occurrence](Upcoming-changes#search-and-remove-playlist-positions).
+Tagcast 0.75.0 includes public playlist URL import, paused imports, copy preferences,
+playlist search and reordering, reviewed row removal and text-only playlist edits.
+See the workflow sections below and [track lyrics](Editing-metadata-and-artwork#track-lyrics).
 
 ## Album hearts and stars
 
@@ -141,7 +141,7 @@ playlists inside folders. Folder pages show up to 100 references at a time.
 - **Delete empty folder…** is available only after the folder is empty and has
   been removed from its parent folders. It never deletes member playlists or music.
 
-To change a playlist cover, open that playlist and choose **Change cover…**.
+To change a playlist cover, open that playlist and use the cover image control.
 Use an image file or image URL, compare **Now** and **New**, then choose **Save to
 iBroadcast**. The image uses the existing format/size validation. Only the playlist's
 artwork ID is changed; track/album artwork, track order, playback and metadata
@@ -239,8 +239,8 @@ The download uses UTF-8 with a BOM, commas and quoted multiline cells. A short T
 format line allows spreadsheet-safe text escaping to be reversed automatically during
 re-import; keep that line when editing the file. Re-import can accept these identified
 Tagcast exports up to 12 MB. Confirm column mappings, duration units and artist-name
-splitting as usual. Download before closing the import dialog: the draft is held only
-in memory, expires after one hour and is not retained for a restart.
+splitting as usual. Download before discarding the import dialog, or explicitly choose **Pause import**
+to keep a checkpoint across restarts. Ordinary unpaused drafts expire after one hour.
 
 Parsing, matching and manual search use only the loaded library on the local server.
 CSV cells remain text: URLs, Spotify links, ISRCs, artwork URLs and other unlinked
@@ -251,9 +251,10 @@ composer credits do not count as performing artists.
 Limits are 10,000 data records, 100 columns and 2,000 characters per cell. Quoted
 separators, accents, multiline cells, short rows with empty trailing cells and blank
 records are supported; malformed or oversized input is rejected visibly. The original
-CSV is never changed. Drafts stay in memory, expire after one hour and are cancelled
-when the dialog closes; selections are not saved for a restart. A library/account/
-connection change requires a new import. Available in Tagcast 0.70.0.
+CSV is never changed. Ordinary unpaused drafts stay in memory and expire after one
+hour; closing asks before discarding progress. Explicitly paused checkpoints persist
+across restarts and are revalidated on resume. Library/account/connection changes
+invalidate the active draft; paused imports remain bound to their original account.
 
 ### CSV import walkthrough
 
@@ -326,3 +327,211 @@ Numbering remains the position in the playlist, not the track number on its albu
 
 This uses the existing player and loaded row IDs, without extra library requests,
 metadata writes or replacing the queue when opening a list. Available in Tagcast 0.70.2.
+
+## Search and remove playlist positions
+
+A playlist's search field matches **title, artist or album** across every page,
+using the already-loaded library. Results retain their original playlist position
+numbers, including repeated track IDs. The full track count and duration remain
+visible. Clearing the search restores the complete list; it does not change
+playback or the saved playlist. An empty search field has space above the table.
+
+The cross beside a track's **+** menu opens a short removal review. Confirming
+removes only that stored occurrence, preserving other copies, unavailable positions,
+remaining order, playlist details and artwork. The track stays in your music
+library and current play queue. This action supports user playlists with up to
+10,000 saved positions; folders and system lists are excluded. A fresh check blocks
+changes made elsewhere, and read-back confirms the complete result. Uncertain
+writes are never automatically repeated. Search and paging remain after success.
+
+**Reorder tracks** has its own search field. It searches title, artist and album
+across the complete draft, retaining any unsaved moves. Result numbers, drag,
+Up/Down and **Move to position** refer to that full draft, including hidden rows.
+Clear the search to see every position again. **Save order** still saves the full
+permutation; **Cancel** discards the local moves, independently of the search.
+
+Capture examples: [search at original position 33](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-search-results.png)
+and [single-occurrence removal review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-remove-review.png).
+
+## Playlist order
+
+Open a playlist and choose **Reorder tracks…**. Drag a handle to the insertion line
+for a small move, or choose **Move to position…** and enter a number for a larger
+jump, including another page. A focused handle also supports Up/Down. The editor
+shows 100 positions per page and reveals the moved position. Touch users can use
+Move to position. Repeated tracks and unavailable positions stay separate and are
+retained; this does not remove, add or deduplicate tracks.
+
+Changes stay local until **Save order**. **Cancel**, Close or Escape discards the
+unsaved draft. The playing queue stays as it was. Save order checks that the
+playlist has not changed elsewhere, sends only its new track order and verifies
+both that order and unchanged playlist details/cover. An uncertain save is never
+repeated automatically: close and reload the playlist before preparing another
+change. Reordering is available for user playlists with 2–10,000 saved positions;
+folders and iBroadcast-managed lists are excluded.
+
+The supplied follow-up sequence shows [original order](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-original.png),
+[an unsaved move](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-moved.png),
+[the checking phase](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-checking.png) and
+[the resulting playlist](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-result.png). The checking capture
+alone is not a success confirmation; the later detail view shows the new first track.
+
+## Public playlist URLs
+
+**Playlists → Playlist URL** accepts public Deezer playlists and public ListenBrainz
+playlists **as an experimental test source**. Paste a full playlist link and choose
+**Fetch playlist**. Deezer short links are also supported. No provider login or API key
+is required. Deezer must be enabled in Settings. Opening the dialog or Help does not
+contact either service; only Fetch requests playlist metadata, never audio or artwork.
+
+Fetched lists enter the existing column mapping, matching, copy preferences, manual
+choices and final private-playlist review. Title, performing artist and duration are
+mapped by default; Album stays available without making matching stricter unless
+selected. Artist credits are kept as supplied; collaborations may need manual choices.
+The playlist name is prefilled and editable. Order and repeated source positions are
+retained; repeated selected library IDs still collapse once at their first position.
+Missing source metadata remains visible for review rather than dropping the track.
+
+**Pause import** saves the fetched snapshot with the same ten-import/account limits.
+Resuming refreshes iBroadcast for matching, without fetching the provider again.
+Manual choices, skips, copy preference and source identity survive restart. A new final
+review is still required. Unresolved rows can also be exported as CSV.
+
+Only complete, nonempty playlists of up to 10,000 tracks are accepted. Requests have
+bounded duration, size and pagination; malformed, private, changed or incomplete lists
+produce an error without preparing a partial import. Browser checks and rate limits
+are reported with a CSV fallback. ListenBrainz returned a browser check during our
+earlier live test: its adapter is covered against the official JSPF schema and
+mocks, but a live successful fetch is not confirmed here. Deezer was verified against
+a complete public 60-track playlist. There is no Spotify, Apple Music or TIDAL URL input.
+CSV cells containing links remain plain text and are never fetched.
+
+### Public Deezer import screenshots
+
+These original 22 October development captures show **Cinematic Classical** from
+URL input through a locally paused checkpoint. Automatic match counts reflect
+this contributor's library, not a provider-wide success rate. Review alternatives
+before choosing: a similar title may have a different performer, version or duration.
+
+**Public Deezer playlist URL before the explicit fetch.**
+
+![Public Deezer playlist URL before the explicit fetch](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-url.png)
+
+**Fetched 50-track Deezer snapshot with title, artist and duration mapped and Album left optional.**
+
+![Fetched 50-track Deezer snapshot with title, artist and duration mapped and Album left optional](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-columns.png)
+
+**Copy preferences, duration units and preview of fetched Deezer records.**
+
+![Copy preferences, duration units and preview of fetched Deezer records](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-options.png)
+
+**Two automatic matches and 48 unresolved source records with match explanations.**
+
+![Two automatic matches and 48 unresolved source records with match explanations](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-matches.png)
+
+**Manual library-track comparison with title, performer and duration differences.**
+
+![Manual library-track comparison with title, performer and duration differences](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-choose-track.png)
+
+**Saved Deezer and CSV checkpoints with explicit Refresh library and resume controls.**
+
+![Saved Deezer and CSV checkpoints with explicit Refresh library and resume controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/paused-imports.png)
+
+## Choose between matching CSV copies
+
+In **Link columns**, **When multiple tracks match** defaults to **Choose manually**.
+You can instead choose **Prefer FLAC**, **Prefer oldest year**, **Choose first match**,
+or **FLAC first, then oldest year**. These options select only among active tracks
+that already match every mapped field, including title/version, performing artist
+and any mapped album, year, track number or duration (within three seconds).
+Invalid CSV fields and different versions still require attention.
+
+FLAC is preferred when available. Oldest year uses the stored track year, falling
+back to album year, with unknown years last; this may be a compilation or reissue
+year. First match and remaining ties use the lowest native track ID for a stable
+choice. The explanation identifies preference selections and **Change match** lets
+you choose another copy. The final review and explicit creation remain required.
+Paused imports retain the preference and reapply it on resume; older saved imports
+keep manual selection. Changing the preference and matching again resets choices.
+
+The Album title field now explains that mapping it makes matching stricter: a
+nonempty album value must match for automatic selection. Choose **do not use** to
+allow matching copies on other albums or compilations.
+
+## Pause and resume CSV imports
+
+After reading a CSV, choose **Pause import** in its heading to save your work locally
+for the current account. **Playlists → Paused imports** keeps up to **10 imports /
+64 MB per account**, including after restarting Tagcast. No playlist is created by
+pausing, listing or resuming. Saved copies do not expire after one hour; ordinary
+unsaved active drafts still do.
+
+Upload missing tracks to iBroadcast, then choose **Refresh library & resume**.
+Tagcast refreshes the shared library and matches the original CSV again. Unchanged
+manual choices and skipped records are retained, along with the playlist name,
+description, filter and matching page. If a chosen track changed or disappeared,
+its row returns to unresolved with an explanation. New or ambiguous copies use the
+same conservative matching rules. Changing column mappings resets previous choices.
+
+Resuming returns to matching (or unfinished column mapping), requiring a new final
+review before creation. Closing a resumed draft leaves its last saved checkpoint;
+choose Pause again to replace that checkpoint with your latest choices. **Remove…**
+separately reviews deletion of the local saved copy, without changing existing
+playlists or music. Full storage and write errors leave the open draft intact.
+
+Creation consumes a saved import before its request is sent. A confirmed read-back
+removes its checkpoint. An uncertain request remains visible for checking Playlists
+and cannot be resumed or sent again, including after restart.
+
+A [resumed Deezer import](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-resumed.png) shows the resume
+notice and one retained manual choice, alongside two automatic matches and
+47 unresolved records. This is matching progress, not a created playlist.
+
+## Protect CSV import progress
+
+Local HTML, JavaScript and CSS are now served fresh rather than reused from the
+browser cache. This prevents an updated Close button from calling older import
+code. If a tab was already open during a source update, restart the source server
+and hard-reload that tab once (Command–Shift–R on macOS). Reloading discards its
+current temporary import. Library/reference-data caching and music files are unchanged.
+
+After choosing/pasting CSV input or starting a draft, Close, Cancel and Escape ask
+before discarding the import. Choose **Keep importing**, close that confirmation,
+or press Escape in it to continue with the same column mapping, matches, manual
+choices, text, filter, page and scroll position. **Discard import** closes the draft.
+While playlist creation is running, the confirmation explains that closing does
+not cancel the accepted request. Empty and finished imports close directly.
+Account/library replacement still clears an invalid draft automatically; successful
+creation and single-use save protection are unchanged.
+
+## Playlist list view and text-only edits
+
+The playlist catalogue and folders offer **Cards** and **List** view buttons.
+This browser remembers the choice independently of album layout. List rows show a
+small cover, name, active track count and total duration. Folder rows count playlist
+references instead of tracks. Unavailable tracks and missing duration are labelled.
+Switching uses the current page; the totals come from the already-loaded library.
+It adds no iBroadcast requests and preserves playback, search and pagination.
+
+Opening, searching and paging playlists or folders now use the loaded account
+library, without a remote status check on each visit. Destination choices share
+the same copy. **Reload library** retrieves changes made in another app; Tagcast's
+existing save read-backs also refresh this copy. An older cache without playlists
+is upgraded on first use. Write preconditions and verification still check fresh
+iBroadcast data, so caching does not bypass stale-review checks.
+
+When editing a playlist, leave all track choices checked to change only its name
+or description. The review shows **Before** and **After** for changed text only.
+Saving sends only those fields, without a track list; repeated, missing or trashed
+stored positions and the cover remain intact. Empty descriptions are supported.
+No changes means no write. Returning to Edit review preserves typed text and choices.
+
+Unchecking a track still prepares the existing full replacement, with its ordered
+track review and 10,000-track limit. Both routes check the current playlist first
+and read back afterwards. Name and description are verified explicitly; uncertain
+writes are not automatically repeated. This does not establish a cause for the
+separately reported iBroadcast artwork/sharing errors.
+
+The supplied [266-track replacement review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-replacement-review.png)
+illustrates the membership replacement route. It is not an example of a text-only
+name or description review.

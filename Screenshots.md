@@ -5,11 +5,11 @@
 ## Development captures — 22 October 2026
 
 62 original screenshots supplied by the contributor, including a seven-image public
-Deezer import, pause and resume sequence. These show a development/test build; some
-controls are ahead of the published **0.70.2** desktop release even though its
-version number appears in the sidebar. See [Upcoming changes](Upcoming-changes)
-for feature availability. Source PNGs are preserved without resizing or edits;
-the contributor's Overview account-field redaction is retained.
+Deezer import, pause and resume sequence. These show a development/test build made
+before 0.75.0 and retain the earlier **0.70.2** badge. The displayed playlist,
+import, editor and lyrics additions are included in 0.75.0. Source PNGs are
+preserved without resizing or edits; the contributor's Overview account-field
+redaction is retained.
 
 The capture round is complete; secondary dialogs remain documented in text.
 

@@ -2,7 +2,8 @@
 
 [Documentation home](Home)
 
-Current source builds on `main` add [Edit album / Edit tracks tabs](Upcoming-changes#album-and-track-editor-tabs) and [track lyrics](Upcoming-changes#track-lyrics). These are not yet in the downloadable desktop release; see the availability note on Upcoming changes.
+Tagcast 0.75.0 includes [Edit album / Edit tracks tabs](#album-and-track-editor-tabs)
+and [track lyrics](#track-lyrics), with a separate lyrics review.
 
 1. Open an album and choose **Edit**. Edit its title, album artist, release year or disc number, and genres or composers for its tracks. Individual tracks can also have their own title, artist, year, track number, genres and composers.
 2. Use the online suggestions beside the form if helpful. Click a year or genre to fill the form, Shift-click a genre to add it, or choose **Use all** for the suggested genres. Suggestions do not save anything by themselves.
@@ -67,7 +68,7 @@ Each credited album artist has the album in their own artist view, with their ow
 native stars, local favourite heart and artist image. Album pages and the player
 show the additional names as links.
 
-Use **Edit** beside an individual track to open **Additional artists and credits**.
+Choose **Edit tracks**, select a track and open **Additional artists and credits**.
 Add one person or band per row, choose a role and optionally enter a credit phrase.
 The available track roles are Artist, Band, Composer, Lyricist, Conductor, Publisher,
 Involved person, Original lyricist and Original artist. Existing unfamiliar roles
@@ -101,3 +102,88 @@ The editor, server and cleanup now use **200 characters per genre label** and
 Overlong input shows a message beside the field and stays editable; it is never
 silently shortened. Existing values can remain untouched while editing other fields.
 The same length check applies to legacy single-genre writes.
+
+## Album and track editor tabs
+
+Opening **Edit** keeps the existing album dialog, with **Edit album** and
+**Edit tracks** tabs styled like Favourites. The album tab contains shared fields
+and online suggestions. The tracks tab shows an independently scrolling track
+list beside the selected track’s details, credits and lyrics; narrow screens stack
+the list above the form. Multi-disc sets retain their disc headings.
+
+Switching tabs keeps typed values, credit choices and drafts. It does not fetch
+metadata, save, change playback or add browser history. Arrow keys, Home and End
+move between tabs. **Review draft** still includes metadata changes from both tabs;
+validation returns to the tab containing the invalid field. Lyrics keep their
+separate review/save. Editing several albums by one artist retains its shared
+fields and existing save scope.
+
+## Track lyrics
+
+**Now playing** shows ordinary lyrics from the selected track's native iBroadcast
+lyrics field, with its line breaks. A visited/current track reuses saved text or
+reads that track's native lyrics lazily. Checking a complete album is a separate
+explicit action below. Tagcast does not scan your library or read embedded tags
+from audio files.
+
+Once text is known from the current read or saved local cache, a small **Lyrics**
+label appears after
+the track title on its album page. Select it to read the text and its source in a
+separate window, without starting playback or requesting lyrics. Opening albums
+does not check every track. No label may mean that the track has not been checked
+yet; missing results and text from an older account/library are not marked.
+
+To check an album without starting playback, choose **… → Check album lyrics** on
+its album page. Tagcast checks the loaded album/disc set one track at a time and
+adds labels as text becomes available. Successful and empty native results are
+saved locally in `native-lyrics.sqlite3`, separately for each account and exact
+track/album identity. They survive restarts without a timed expiry. Opening an
+album restores known labels from this local cache, without iBroadcast requests.
+The cache keeps up to 5,000 tracks / 20 MiB of text plus SQLite overhead; older
+entries may be evicted when full. Use **Check iBroadcast again** on a track to
+explicitly refresh text changed elsewhere. Confirmed lyrics saves also refresh
+that track; uncertain saves invalidate its cached text. Checks cover up to 100
+distinct album tracks, within
+the existing bounded memory cache; larger albums can use individual track reads.
+**Stop checking** stops before the next request; the current read may finish.
+Navigation, library/account replacement or a request error also stop further reads.
+Already-read results remain available. This action makes no LRCLIB searches and is
+not offered for playlists. Opening an album or its menu does not start a check.
+
+When no native text is available, **Find lyrics on LRCLIB** explicitly sends the
+track's title, performing artist and known duration to the free public service.
+Full title/version and artist must match; known durations must be within two seconds.
+A missing result is kept visible, and instrumental recordings are labelled.
+LRCLIB can be disabled under **Settings → Online sources & keys**. Public results
+are cached separately on this computer in `lyrics.sqlite3`, up to 1,000 entries /
+10 MB. Found text lasts 30 days; missing results last one day. Native lyrics take
+priority over a public cached result. There is no synchronized scrolling yet.
+
+In the existing album editor, choose **Edit tracks** and select a track. A separate
+**Track lyrics in iBroadcast** field
+lets you enter text. For a public result, choose **Use these lyrics** to copy it
+into that field. **Review lyrics** shows Before and After; **Save lyrics to
+iBroadcast** requires Premium and affects only this track's lyrics. Empty After
+explicitly removes lyrics. Other additional metadata, including unknown custom
+fields, is preserved. This save is separate from the normal metadata draft and
+has no automatic Undo. **Check iBroadcast again** refreshes the native text while
+retaining your typed draft.
+
+Free accounts can read native lyrics and search/read LRCLIB results. The editable
+field, **Use these lyrics**, review and save controls appear only when saving is
+available. Settings also hides Premium streaming choices for known free accounts
+and shows their MP3 128 kbps playback quality.
+
+Before sending, Tagcast checks current track membership and the complete native
+userdata snapshot. It sends once and reads back both the lyrics and unchanged
+custom data. Changed userdata blocks the save; an uncertain request is not
+resent automatically. Check iBroadcast before preparing a new review. Native
+custom userdata and review tokens stay in memory, bound to the account and playback
+session. Only native lyrics text and empty results enter the separate private cache;
+they are not written into the public LRCLIB cache or original music files. Editing
+cached text first rereads the current lyrics; if they changed elsewhere, your typed
+draft is retained and you must review the refreshed text before continuing.
+
+Capture examples: [Check album lyrics in More](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-menu.png),
+[completed labels](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-checked.png) and
+[the native lyrics viewer](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/lyrics-viewer.png).

@@ -17,6 +17,14 @@ apply immediately and are remembered in the current browser. The title, album ar
 and album stay visible; track and album pages and fullscreen Now playing keep their
 information. Hiding the quality label does not change the streaming quality.
 
+## Community
+
+Join [r/Tagcast on Reddit](https://www.reddit.com/r/Tagcast/) for questions, ideas
+and discussions with other listeners. Report bugs through
+[GitHub Issues](https://github.com/cyberdeliaAI/tagcast/issues).
+The Reddit link is also available under **Settings → Community** in Tagcast 0.75.0.
+It opens externally without saving preferences or changing playback.
+
 ## Contextual help
 
 Choose **?** in the top bar to start help for the page you are viewing. Album
@@ -101,3 +109,20 @@ refresh without changing its draft, playback or queue.
 The separate **Artist biographies** and **Album information** switches control
 TheAudioDB background texts. Source switches apply to suggestions. No music
 metadata is changed. Available in Tagcast 0.70.2.
+
+## Interface refinements
+
+The sidebar's WORKSPACE caption is replaced by a subtle line aligned with the main
+header divider. Track disclosures in metadata review have more space above their
+separator. Library loading retains its clear heading and progress indicator, with
+one of eight approved playful messages per load; messages cycle without repeating
+until all eight have appeared. These changes add no iBroadcast requests.
+
+## Consistent dialog controls
+
+Playlist-cover Help sits beside Close in the top-right action group. Playlist
+reviews and Devices use the same heading and circular Close control as other
+dialogs. Close crosses are drawn with centered strokes rather than a font glyph,
+so their alignment is independent of the browser's font rendering. Long headings
+can wrap while Help and Close stay together. Keyboard labels and dismissal remain
+unchanged.

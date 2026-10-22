@@ -2,8 +2,6 @@
 
 [Documentation home](Home)
 
-Source/test builds also include [playlist duration and image controls](Upcoming-changes#playlist-duration-and-image-controls), ahead of the next desktop release.
-
 Tagcast starts on **Album artists**. Choose an artist to see their albums, or use **Albums** to browse the whole collection. Search, filter, sort, and switch between covers and a compact list. Choose **24, 50, 100 or 200 items per page**; Tracks and Favourites offer 50, 100 or 200.
 
 | Page | What you can do |
@@ -227,3 +225,30 @@ The button disappears when the field is empty or unavailable and follows restore
 Back/Forward search state. Playback and the queue stay intact. Clearing makes no
 metadata writes; live searches reuse their usual local filtering or bounded search
 request. Available in Tagcast 0.70.2.
+
+## Playlist duration and image controls
+
+Playlist overview cards also show total time after the track count, for example
+**267 tracks / 18:42:37**, including cards inside folders. Missing durations remain
+labelled; these totals reuse the loaded library without extra requests. Cards and
+list rows count active positions, including repeats, and show unavailable positions
+separately so the count and total time describe the same playable selection.
+
+Playlist details show the duration of the whole active playlist beside its track
+count, including repeated positions and tracks on other pages. The total uses the
+already-loaded library and adds no iBroadcast requests. Missing durations are
+reported separately; a partial known time is labelled **known**.
+
+Hover the playlist cover or focus it with the keyboard to choose **Change cover**.
+This replaces the separate toolbar button and opens the same comparison and
+explicit save. The action remains visible on touch devices, including when there
+is no cover yet. Playlist folders keep their existing folder display.
+
+Album artist cards and the artist-page photo now use squares with slightly rounded
+corners. Overview cards retain their size and spacing and only open the artist's
+albums; they have no image-editing overlay. The artist-page photo is larger
+(160 pixels on desktop, 96 on narrow screens). Hover/focus that photo to choose
+**Change image** or **Add image**; touch devices show the action persistently.
+The repeated album/track counts beside the photo have been removed; the album
+count stays above the album list. The same artwork comparison still explains
+that an artist image changes everywhere in iBroadcast; nothing saves just by hovering.
