@@ -4,12 +4,14 @@
 
 ## Development captures — 22 October 2026
 
-61 original screenshots supplied by the contributor, including a seven-image public
+62 original screenshots supplied by the contributor, including a seven-image public
 Deezer import, pause and resume sequence. These show a development/test build; some
 controls are ahead of the published **0.70.2** desktop release even though its
 version number appears in the sidebar. See [Upcoming changes](Upcoming-changes)
 for feature availability. Source PNGs are preserved without resizing or edits;
 the contributor's Overview account-field redaction is retained.
+
+The capture round is complete; secondary dialogs remain documented in text.
 
 [Original-file inventory and SHA-256 manifest](https://github.com/cyberdeliaAI/tagcast/tree/main/docs/screenshots/2026-10-22)
 · [Capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshot-checklist.md)
@@ -208,6 +210,10 @@ the contributor's Overview account-field redaction is retained.
 **Playlist details after reordering with Over De Muur shown first.**
 
 ![Playlist details after reordering with Over De Muur shown first](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-result.png)
+
+**Playlist artist search for electr with two Electric Light Orchestra matches at original positions 155 and 508.**
+
+![Playlist artist search for electr with two Electric Light Orchestra matches at original positions 155 and 508](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-search-artist-results.png)
 
 </details>
 
