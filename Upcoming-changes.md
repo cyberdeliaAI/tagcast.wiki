@@ -7,10 +7,61 @@ This page covers changes ahead of the next desktop release. The latest published
 
 Public playlist URLs, CSV copy preferences, paused imports, close confirmation,
 playlist caching/list view/text-only edits, image controls, queue removal, editor
-tabs, lyrics, playlist-card durations and playlist reordering are available in the public source on
-`main`. They are not yet included in the downloadable desktop release. The guide
+tabs, lyrics, playlist-card durations, playlist reordering, playlist track search,
+reviewed row removal and order-editor search are available in the public source
+on `main`. They are not yet included in the downloadable desktop release. The guide
 pages retain the released interface below their availability notes. Earlier
 screenshots illustrate the version named in their captions.
+
+## 22 October development screenshots
+
+The refreshed [screenshot gallery](Screenshots#development-captures--22-october-2026)
+includes the album/track tabs, artist images, lyrics and a public Deezer import
+sequence through a paused checkpoint. The six import images demonstrate a fetched
+50-record Deezer list and shared matching; they do not show a completed resume or
+final creation, and do not establish ListenBrainz live success.
+
+The captured local test build also has **playlist track search**, a reviewed
+**remove-from-playlist cross per position**, and **search inside Reorder tracks**.
+These additions are now available in the public source on `main`, ahead of the
+desktop release.
+Track search covers every page, while a removed occurrence leaves the library
+track, other copies and the current play queue intact. Order search retains local
+moves and always uses positions in the complete draft, including hidden positions.
+Save order and Cancel retain their separate roles. The version badge in these
+screenshots does not mean the additions are in the 0.70.2 desktop download.
+
+## Search and remove playlist positions
+
+**Available in current source builds on `main`; not yet in the desktop release.**
+
+A playlist's search field matches **title, artist or album** across every page,
+using the already-loaded library. Results retain their original playlist position
+numbers, including repeated track IDs. The full track count and duration remain
+visible. Clearing the search restores the complete list; it does not change
+playback or the saved playlist. An empty search field has space above the table.
+
+The cross beside a track's **+** menu opens a short removal review. Confirming
+removes only that stored occurrence, preserving other copies, unavailable positions,
+remaining order, playlist details and artwork. The track stays in your music
+library and current play queue. This action supports user playlists with up to
+10,000 saved positions; folders and system lists are excluded. A fresh check blocks
+changes made elsewhere, and read-back confirms the complete result. Uncertain
+writes are never automatically repeated. Search and paging remain after success.
+
+**Reorder tracks** has its own search field. It searches title, artist and album
+across the complete draft, retaining any unsaved moves. Result numbers, drag,
+Up/Down and **Move to position** refer to that full draft, including hidden rows.
+Clear the search to see every position again. **Save order** still saves the full
+permutation; **Cancel** discards the local moves, independently of the search.
+
+## Interface refinements
+
+The sidebar's WORKSPACE caption is replaced by a subtle line aligned with the main
+header divider. Track disclosures in metadata review have more space above their
+separator. Library loading retains its clear heading and progress indicator, with
+one of eight approved playful messages per load; messages cycle without repeating
+until all eight have appeared. These changes add no iBroadcast requests.
 
 ## Playlist order
 
@@ -141,6 +192,37 @@ earlier live test: its adapter is covered against the official JSPF schema and
 mocks, but a live successful fetch is not confirmed here. Deezer was verified against
 a complete public 60-track playlist. There is no Spotify, Apple Music or TIDAL URL input.
 CSV cells containing links remain plain text and are never fetched.
+
+### Public Deezer import screenshots
+
+These original 22 October development captures show **Cinematic Classical** from
+URL input through a locally paused checkpoint. Automatic match counts reflect
+this contributor's library, not a provider-wide success rate. Review alternatives
+before choosing: a similar title may have a different performer, version or duration.
+
+**Public Deezer playlist URL before the explicit fetch.**
+
+![Public Deezer playlist URL before the explicit fetch](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-url.png)
+
+**Fetched 50-track Deezer snapshot with title, artist and duration mapped and Album left optional.**
+
+![Fetched 50-track Deezer snapshot with title, artist and duration mapped and Album left optional](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-columns.png)
+
+**Copy preferences, duration units and preview of fetched Deezer records.**
+
+![Copy preferences, duration units and preview of fetched Deezer records](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-options.png)
+
+**Two automatic matches and 48 unresolved source records with match explanations.**
+
+![Two automatic matches and 48 unresolved source records with match explanations](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-matches.png)
+
+**Manual library-track comparison with title, performer and duration differences.**
+
+![Manual library-track comparison with title, performer and duration differences](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-choose-track.png)
+
+**Saved Deezer and CSV checkpoints with explicit Refresh library and resume controls.**
+
+![Saved Deezer and CSV checkpoints with explicit Refresh library and resume controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/paused-imports.png)
 
 ## Choose between matching CSV copies
 

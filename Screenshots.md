@@ -2,16 +2,281 @@
 
 [Documentation home](Home)
 
+## Development captures — 22 October 2026
+
+50 original screenshots supplied by the contributor, including a six-image public
+Deezer import and pause sequence. These show a development/test build; some
+controls are ahead of the published **0.70.2** desktop release even though its
+version number appears in the sidebar. See [Upcoming changes](Upcoming-changes)
+for feature availability. Source PNGs are preserved without resizing or edits;
+the contributor's Overview account-field redaction is retained.
+
+[Original-file inventory and SHA-256 manifest](https://github.com/cyberdeliaAI/tagcast/tree/main/docs/screenshots/2026-10-22)
+· [Capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshot-checklist.md)
+
+<details open>
+<summary><b>Artists and albums</b></summary>
+
+**Album artist cards with rounded-square photos and the sidebar separator.**
+
+![Album artist cards with rounded-square photos and the sidebar separator](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-artists-forest.png)
+
+**Album collection with filters, sorting and compact playback controls.**
+
+![Album collection with filters, sorting and compact playback controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/albums-forest.png)
+
+**Album collection with random ordering.**
+
+![Album collection with random ordering](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/albums-random-forest.png)
+
+**Badbadnotgood artist page with a larger photo above its albums.**
+
+![Badbadnotgood artist page with a larger photo above its albums](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-albums-forest.png)
+
+**Expanded TheAudioDB artist biography in the iBroadcast-inspired palette.**
+
+![Expanded TheAudioDB artist biography in the iBroadcast-inspired palette](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-biography-ibroadcast.png)
+
+**Separate artist-image comparison with suggested replacements.**
+
+![Separate artist-image comparison with suggested replacements](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-image-compare.png)
+
+**Changed artist photo with the Checking saves indicator still active.**
+
+![Changed artist photo with the Checking saves indicator still active](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-image-checking.png)
+
+**Living In The Background album details, genres, ratings and track list.**
+
+![Living In The Background album details, genres, ratings and track list](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-details.png)
+
+**10cc artist biography with TheAudioDB attribution.**
+
+![10cc artist biography with TheAudioDB attribution](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-biography.png)
+
+</details>
+
+<details>
+<summary><b>Editing and lyrics</b></summary>
+
+**Edit album tab with metadata fields and online suggestions.**
+
+![Edit album tab with metadata fields and online suggestions](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/editor-album-tab.png)
+
+**Edit tracks tab with a scrollable track list, lyrics field and explicit LRCLIB result.**
+
+![Edit tracks tab with a scrollable track list, lyrics field and explicit LRCLIB result](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/editor-tracks-lyrics.png)
+
+**Separate track lyrics review before saving.**
+
+![Separate track lyrics review before saving](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/lyrics-review.png)
+
+**Native iBroadcast lyrics in Now playing and a known Lyrics label on the track.**
+
+![Native iBroadcast lyrics in Now playing and a known Lyrics label on the track](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/now-playing-lyrics.png)
+
+</details>
+
+<details>
+<summary><b>Browsing and discovery</b></summary>
+
+**Track artist overview with album totals.**
+
+![Track artist overview with album totals](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/track-artists.png)
+
+**Composer overview with compact album totals.**
+
+![Composer overview with compact album totals](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/composers.png)
+
+**Genre overview with album and track counts.**
+
+![Genre overview with album and track counts](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/genres-forest.png)
+
+**Albums in the African Music genre.**
+
+![Albums in the African Music genre](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/genre-albums-forest.png)
+
+**Native iBroadcast tags, separate from genres.**
+
+![Native iBroadcast tags, separate from genres](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/tags-forest.png)
+
+**Albums reached through the Emusic tag.**
+
+![Albums reached through the Emusic tag](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/tag-albums-forest.png)
+
+**Live Wire / Blues Power reached through a tag with the origin breadcrumb and tag chips.**
+
+![Live Wire / Blues Power reached through a tag with the origin breadcrumb and tag chips](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-tags.png)
+
+**Release-year overview in the Warm palette.**
+
+![Release-year overview in the Warm palette](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/release-years-warm.png)
+
+**Albums released in 2016.**
+
+![Albums released in 2016](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/year-albums-warm.png)
+
+**Decade overview in the Warm palette.**
+
+![Decade overview in the Warm palette](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/decades-warm.png)
+
+**1970s album discovery with its introduction and random selection.**
+
+![1970s album discovery with its introduction and random selection](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/decade-albums-ocean.png)
+
+</details>
+
+<details>
+<summary><b>Favourites and listening history</b></summary>
+
+**Track search with format, queue and rating controls.**
+
+![Track search with format, queue and rating controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/tracks-search.png)
+
+**Favourites hub with the Tracks tab selected.**
+
+![Favourites hub with the Tracks tab selected](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/favourites-tracks.png)
+
+**Favourites hub with the Albums tab selected.**
+
+![Favourites hub with the Albums tab selected](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/favourites-albums.png)
+
+**Favourites hub with the Album artists tab selected.**
+
+![Favourites hub with the Album artists tab selected](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/favourites-artists.png)
+
+**Recently played tracks with search and playback controls.**
+
+![Recently played tracks with search and playback controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/recently-played.png)
+
+</details>
+
+<details>
+<summary><b>Playlists and ordering</b></summary>
+
+**Playlist cards with track counts and total duration.**
+
+![Playlist cards with track counts and total duration](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlists.png)
+
+**Playlist details with search, duration, queue actions and row-removal crosses.**
+
+![Playlist details with search, duration, queue actions and row-removal crosses](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-details.png)
+
+**Playlist text and membership editor before review.**
+
+![Playlist text and membership editor before review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-edit.png)
+
+**Separate playlist order editor with search, drag handles, Move to position, Save order and Cancel.**
+
+![Separate playlist order editor with search, drag handles, Move to position, Save order and Cancel](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order.png)
+
+</details>
+
+<details>
+<summary><b>1001 Albums</b></summary>
+
+**1001 Albums reference list with matched library albums.**
+
+![1001 Albums reference list with matched library albums](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-guide-found.png)
+
+**1001 Albums reference list filtered to the 1970s.**
+
+![1001 Albums reference list filtered to the 1970s](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-guide-1970s.png)
+
+</details>
+
+<details>
+<summary><b>Overview and cleanup</b></summary>
+
+**Overview with collection totals, metadata health and contributor-redacted account fields.**
+
+![Overview with collection totals, metadata health and contributor-redacted account fields](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/overview.png)
+
+**Composer cleanup preview with no proposed changes.**
+
+![Composer cleanup preview with no proposed changes](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/cleanup-composers.png)
+
+**Album artist cleanup preview with no proposed changes.**
+
+![Album artist cleanup preview with no proposed changes](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/cleanup-album-artists.png)
+
+**Exact genre-label replacement form before preparing its preview.**
+
+![Exact genre-label replacement form before preparing its preview](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/cleanup-genre-labels.png)
+
+</details>
+
+<details>
+<summary><b>Settings</b></summary>
+
+**Light appearance with interface preferences and metadata export settings.**
+
+![Light appearance with interface preferences and metadata export settings](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/settings-interface-light.png)
+
+**Expanded sidebar shortcut visibility and ordering preferences.**
+
+![Expanded sidebar shortcut visibility and ordering preferences](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/settings-sidebar-light.png)
+
+**Metadata export and Change history settings.**
+
+![Metadata export and Change history settings](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/settings-export.png)
+
+**1001 Albums, artist biography and album information switches.**
+
+![1001 Albums, artist biography and album information switches](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/settings-discovery.png)
+
+**Online source switches including LRCLIB, with saved keys masked.**
+
+![Online source switches including LRCLIB, with saved keys masked](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/settings-sources.png)
+
+</details>
+
+<details>
+<summary><b>Public Deezer import and pause</b></summary>
+
+This sequence stops at a saved checkpoint. It does not show final creation or a completed resume, and does not establish a successful ListenBrainz fetch.
+
+**Public Deezer playlist URL before the explicit fetch.**
+
+![Public Deezer playlist URL before the explicit fetch](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-url.png)
+
+**Fetched 50-track Deezer snapshot with title, artist and duration mapped and Album left optional.**
+
+![Fetched 50-track Deezer snapshot with title, artist and duration mapped and Album left optional](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-columns.png)
+
+**Copy preferences, duration units and preview of fetched Deezer records.**
+
+![Copy preferences, duration units and preview of fetched Deezer records](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-options.png)
+
+**Two automatic matches and 48 unresolved source records with match explanations.**
+
+![Two automatic matches and 48 unresolved source records with match explanations](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-matches.png)
+
+**Manual library-track comparison with title, performer and duration differences.**
+
+![Manual library-track comparison with title, performer and duration differences](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-choose-track.png)
+
+**Saved Deezer and CSV checkpoints with explicit Refresh library and resume controls.**
+
+![Saved Deezer and CSV checkpoints with explicit Refresh library and resume controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/paused-imports.png)
+
+</details>
+
+## Earlier captures
+
+The following captures remain for the released interface and views absent from
+the new round, including fullscreen, Sound, mobile, metadata reviews and cleanup
+progress. Their original capture dates and captions remain applicable.
+
 Most screenshots were captured on 16 October 2026 while preparing 0.50.0, with the cassette logo,
 compact sidebar, album breadcrumbs, tags and Sound controls. Some captures still
 show the previous development version beside Settings. All supplied originals
 are indexed in the [capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshot-checklist.md), which also
 records the supplied views and accepted earlier-interface examples. The older
 sign-in illustration and linked cleanup examples retain their earlier styling.
-The album artist cleanup screenshot was supplied on 18 October 2026 and shows an
-the source build used to prepare 0.70.0; it is labelled below.
+The album artist cleanup screenshot was supplied on 18 October 2026 and shows the
+source build used to prepare 0.70.0; it is labelled below.
 
-<details open>
+<details>
 <summary><b>Artists, albums and reviewed album selection</b></summary>
 
 **Album artists:** searchable artist cards with the refreshed sidebar.

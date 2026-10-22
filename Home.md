@@ -26,7 +26,7 @@ and verification.
 | [1001 Albums](1001-Albums) | Optional library comparison, manual matches and offline background texts. |
 | [Settings and help](Settings-and-help) | Metadata exports, appearance, sidebar, playback settings and contextual tours. |
 | [Saving and history](Saving-and-history) | Read-back checks, Undo, multi-disc sets and large libraries. |
-| [Screenshots](Screenshots) | A gallery of the main workflows. |
+| [Screenshots](Screenshots) | 22 October development captures and labelled earlier workflow examples. |
 | [Development](Development) | Shared architecture, tests, native builds and API notes. |
 
 ## Tagcast 0.70.2
