@@ -4,7 +4,10 @@
 
 ## Interface and playback settings
 
-In development: [Now playing view and desktop Help links](Upcoming-changes#now-playing-view-and-desktop-help-links). These additions are not in the 0.75.0 downloads.
+**Settings → Interface → Now playing view** chooses **Fullscreen** or **In app
+window**. Fullscreen is the default. The choice is remembered in this browser or
+desktop profile and applies the next time you open the expanded player. Both
+views keep the same audio and queue. See [Now playing](Playback-and-queue#fullscreen-now-playing).
 
 **Settings** in the sidebar contains playback recording, online sources and keys,
 automatic lookups and Tagcast update checks. Use the **×** at the right of the
@@ -90,7 +93,9 @@ downloads the same browser-local JSON history and is disabled when there are no
 entries. Exporting does not submit Settings or change iBroadcast. The export
 action in Change history remains available.
 
-In the Electron app, **Help → Tagcast Help** opens this Wiki.
+In the Electron app, **Help → Tagcast Help** opens this Wiki. **Tagcast on Reddit**
+and **Tagcast on GitHub** open the community and project home in your system browser,
+without changing playback or saving preferences.
 
 ## Choose online sources
 

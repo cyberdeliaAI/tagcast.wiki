@@ -2,12 +2,11 @@
 
 Tagcast is a local metadata editor and music player for iBroadcast. Use the Electron desktop app on macOS, Windows or Linux, or keep using Python and your browser. Both share the same editor and player. Your local music files are never changed.
 
-[Download Tagcast 0.75.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.75.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Download Tagcast 0.80.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.80.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
-**New in 0.75.0:** public Deezer import and experimental ListenBrainz playlists,
-persistent paused imports, playlist search and reordering, reviewed track removal,
-separate album/track editor tabs, persistent lyrics and a
-[Reddit community](https://www.reddit.com/r/Tagcast/).
+**New in 0.80.0:** import album lyrics from LRC/TXT files with matching and review,
+choose fullscreen or in-window Now playing, and use clearer library overviews,
+editor labels, keyboard focus and narrow-window playback controls.
 
 ## Start here
 
@@ -30,11 +29,14 @@ separate album/track editor tabs, persistent lyrics and a
 | [Screenshots](Screenshots) | 22 October development captures and labelled earlier workflow examples. |
 | [Development](Development) | Shared architecture, tests, native builds and API notes. |
 
-## Tagcast 0.75.0
+## Tagcast 0.80.0
 
-This release brings the playlist import, organisation, editing and lyrics features
-previously documented under Upcoming changes into the desktop downloads. Python/browser
-use remains available. See the [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.75.0).
-Direct native AirPlay is not included; the macOS app retains system audio output.
+This release adds [album lyrics file import](Editing-metadata-and-artwork#import-album-lyrics-from-lrc-or-txt-files)
+and a [choice of Now playing view](Playback-and-queue#fullscreen-now-playing),
+with focused improvements to browsing, editing and keyboard access. See the
+[release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.80.0)
+and [current screenshots](Screenshots#tagcast-0800--23-october-2026).
+Python/browser use remains available. Direct native AirPlay is not included;
+the macOS app continues to use system audio output.
 
 Tagcast is an independent project, not made or endorsed by iBroadcast. [Media kit](https://github.com/cyberdeliaAI/tagcast/tree/main/media) · [MIT license](https://github.com/cyberdeliaAI/tagcast/blob/main/LICENSE).

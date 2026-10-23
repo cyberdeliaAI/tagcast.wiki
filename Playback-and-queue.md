@@ -81,6 +81,12 @@ actions. Cleanup mode retains upload advice, individual format labels and checkb
 
 ## Fullscreen Now playing
 
+Choose **Settings → Interface → Now playing view → Fullscreen** or **In app
+window**. Fullscreen remains the default. In app window fills the current window
+without requesting operating-system fullscreen. The preference is remembered in
+this browser or desktop profile and applies the next time you open the view.
+The desktop **View → Toggle Full Screen** command remains independent.
+
 The fullscreen icon in the player opens a focused view of the current album cover,
 track title, album artist and album. A different track artist appears underneath.
 The same player controls remain available, so playback and the queue continue

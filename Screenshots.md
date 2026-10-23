@@ -2,11 +2,30 @@
 
 [Documentation home](Home)
 
-## Unreleased album lyrics import — 22 October 2026
+## Tagcast 0.80.0 — 23 October 2026
+
+These current captures use a separate sample library, not a personal iBroadcast
+account. They show the 0.80.0 interface; no music metadata was saved for the captures.
+
+![Metadata editor album tab and online-source search fields](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-album.jpg)
+
+![Track editor with its own track list and selected track form](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-tracks.jpg)
+
+![Tracks with a long title and all compact player controls at a narrow desktop width](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/tracks-compact-player.jpg)
+
+![Genres and readable secondary text in Forest Light](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/genres-forest-light.jpg)
+
+![Album lyrics import with tracks and matched LRC files](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/lyrics-import.jpg)
+
+[Capture inventory and SHA-256 hashes](https://github.com/cyberdeliaAI/tagcast/tree/main/docs/screenshots/2026-10-23).
+
+<a id="unreleased-album-lyrics-import--22-october-2026"></a>
+
+## Album lyrics import test captures — 22 October 2026
 
 Four contributor-supplied originals show the LRC/TXT album import in a local test
-build. The **0.75.0** badge is preserved; this feature is not in the published
-0.75.0 downloads. See [the import instructions](Upcoming-changes#import-album-lyrics-from-lrc-or-txt-files)
+build. They retain their **0.75.0** badge; the feature first ships in **0.80.0**.
+See [the import instructions](Editing-metadata-and-artwork#import-album-lyrics-from-lrc-or-txt-files)
 and the [original-file inventory with SHA-256 hashes](https://github.com/cyberdeliaAI/tagcast/tree/main/docs/screenshots/2026-10-22-lyrics-import).
 
 **Open Import lyrics from the album More menu.**

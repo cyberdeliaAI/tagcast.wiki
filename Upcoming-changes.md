@@ -2,44 +2,19 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 0.75.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.75.0)**.
-The album lyrics import and player/menu additions below are in development and are not in those downloads.
-Earlier features linked farther down this page are already released. Direct native AirPlay playback is not included; the macOS
-app continues to use system output.
+The latest release is **[Tagcast 0.80.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.80.0)**.
+The lyrics import, player view preference and interface refinements are now documented
+in the released guides. No additional unreleased features are documented here.
+Direct native AirPlay playback is not included; the macOS app uses system output.
 
 ## Now playing view and desktop Help links
 
-**Settings → Interface → Now playing view** offers **Fullscreen** or **In app
-window**. Fullscreen remains the default. The choice is remembered in the current
-browser or desktop profile and applies the next time you open the expanded player.
-In app window fills the current window without requesting native fullscreen.
-Both views reuse the same audio and queue; Escape or Close returns to the library.
-The desktop window’s separate View → Toggle Full Screen command is unchanged.
-
-Electron’s **Help** menu also contains **Tagcast on Reddit** and **Tagcast on GitHub**,
-alongside **Tagcast Help** (the Wiki). Links open in the system browser without
-changing playback or saving preferences.
+See [Now playing view](Playback-and-queue#fullscreen-now-playing) and
+[desktop Help links](Settings-and-help#settings-and-help).
 
 ## Import album lyrics from LRC or TXT files
 
-On an album, **⋯ → Import lyrics…** shows tracks on the left and selected or dropped
-LRC/TXT files on the right. Unique track-number/title combinations link automatically;
-ambiguous matches remain manual. Select a track and file to adjust a link, unlink
-tracks or remove files. Version text is retained and optional disc prefixes distinguish
-multi-disc positions.
-
-**Review linked lyrics…** checks fresh native lyrics for linked tracks only. Compare
-Before/After; existing text is kept unless you explicitly choose replacement for that
-track. Save reviewed lyrics requires Premium, preserves other userdata and confirms
-each individual write before proceeding. Stop, conflicts and unconfirmed results leave
-remaining changes unsent, without automatic retries. File selection and matching do
-not change playback or make LRCLIB requests. LRC timing markers are removed; this
-imports ordinary lyrics text.
-
-Supports up to 100 tracks/files, 5 MB total, 500 KB per file and 50,000 text characters.
-Files remain in browser memory only; local music files are unchanged. See the
-[development guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/lyrics-import.md)
-with the [four original test captures](Screenshots#unreleased-album-lyrics-import--22-october-2026).
+See [Import album lyrics from LRC or TXT files](Editing-metadata-and-artwork#import-album-lyrics-from-lrc-or-txt-files).
 
 The headings below preserve existing bookmarks and point to the current guide.
 

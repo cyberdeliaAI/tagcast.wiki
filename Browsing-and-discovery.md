@@ -41,6 +41,16 @@ Tracks, Albums and Album artists tabs.
 The cassette-in-sleeve sidebar icon follows the chosen colour palette. The standalone
 app icon uses the primary blue and cream design.
 
+In narrow windows, the **Tracks** search table scrolls horizontally so titles and
+controls remain readable. Use Tab to focus **Track search results**, then Left/Right
+to scroll; focusing a row control brings it into view. Wider windows do not add
+this extra Tab stop. Search, filtering and pagination keep their existing behaviour.
+
+Library overviews use more compact heading spacing. Genres, Tags and Release year
+cards show their labels and album/track totals without image-card whitespace;
+artist photos and Decades retain their own presentation. Search fields have visible
+keyboard focus in Light and Dark, and Forest Light secondary text is clearer.
+
 ## Album pages
 
 Album pages keep the cover aligned with the title and group genres and tags in one
