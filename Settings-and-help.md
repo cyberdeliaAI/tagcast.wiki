@@ -4,6 +4,8 @@
 
 ## Interface and playback settings
 
+In development: [Now playing view and desktop Help links](Upcoming-changes#now-playing-view-and-desktop-help-links). These additions are not in the 0.75.0 downloads.
+
 **Settings** in the sidebar contains playback recording, online sources and keys,
 automatic lookups and Tagcast update checks. Use the **×** at the right of the
 library information banner to hide it. This preference is remembered in the

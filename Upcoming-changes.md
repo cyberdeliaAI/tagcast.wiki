@@ -3,9 +3,22 @@
 [Documentation home](Home)
 
 The latest release is **[Tagcast 0.75.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.75.0)**.
-The album lyrics file import below is under development and is not in those downloads.
+The album lyrics import and player/menu additions below are in development and are not in those downloads.
 Earlier features linked farther down this page are already released. Direct native AirPlay playback is not included; the macOS
 app continues to use system output.
+
+## Now playing view and desktop Help links
+
+**Settings → Interface → Now playing view** offers **Fullscreen** or **In app
+window**. Fullscreen remains the default. The choice is remembered in the current
+browser or desktop profile and applies the next time you open the expanded player.
+In app window fills the current window without requesting native fullscreen.
+Both views reuse the same audio and queue; Escape or Close returns to the library.
+The desktop window’s separate View → Toggle Full Screen command is unchanged.
+
+Electron’s **Help** menu also contains **Tagcast on Reddit** and **Tagcast on GitHub**,
+alongside **Tagcast Help** (the Wiki). Links open in the system browser without
+changing playback or saving preferences.
 
 ## Import album lyrics from LRC or TXT files
 
