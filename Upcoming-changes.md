@@ -3,173 +3,172 @@
 [Documentation home](Home)
 
 The latest release is **[Tagcast 0.80.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.80.0)**.
-The lyrics import, player view preference and interface refinements are now documented
-in the released guides. No additional unreleased features are documented here.
+No confirmed unreleased changes are documented here. The section links below lead to features already covered in the 0.80.0 guides. This page is kept for older bookmarks and is shown in the sidebar only while it has current unreleased content.
 Direct native AirPlay playback is not included; the macOS app uses system output.
 
-## Now playing view and desktop Help links
+<a id="now-playing-view-and-desktop-help-links"></a>
 
 See [Now playing view](Playback-and-queue#fullscreen-now-playing) and
 [desktop Help links](Settings-and-help#settings-and-help).
 
-## Import album lyrics from LRC or TXT files
+<a id="import-album-lyrics-from-lrc-or-txt-files"></a>
 
 See [Import album lyrics from LRC or TXT files](Importing-lyrics#import-album-lyrics-from-lrc-or-txt-files).
 
-The headings below preserve existing bookmarks and point to the current guide.
+These retained section addresses point to the current guide.
 
-## 22 October development screenshots
+<a id="22-october-development-screenshots"></a>
 
 See the [screenshot gallery](Screenshots#development-captures--22-october-2026).
 These captures predate 0.75.0 and retain the earlier 0.70.2 badge; their displayed
-playlist, import, editor and lyrics features are now released.
+playlist, import, editor and lyrics features are included in the released guides.
 
-## Search and remove playlist positions
+<a id="search-and-remove-playlist-positions"></a>
 
 See [Search and remove playlist positions](Playlists#search-and-remove-playlist-positions).
 
-## Interface refinements
+<a id="interface-refinements"></a>
 
 See [Interface refinements](Settings-and-help#interface-refinements).
 
-## Playlist order
+<a id="playlist-order"></a>
 
 See [Playlist order](Playlists#playlist-order).
 
-## Album and track editor tabs
+<a id="album-and-track-editor-tabs"></a>
 
 See [Album and track editor tabs](Editing-metadata#album-and-track-editor-tabs).
 
-## Track lyrics
+<a id="track-lyrics"></a>
 
 See [Track lyrics](Lyrics#track-lyrics).
 
-## Public playlist URLs
+<a id="public-playlist-urls"></a>
 
 See [Public playlist URLs](Importing-public-playlists#public-playlist-urls).
 
-## Choose between matching CSV copies
+<a id="choose-between-matching-csv-copies"></a>
 
 See [Choose between matching CSV copies](Importing-playlists#choose-between-matching-csv-copies).
 
-## Pause and resume CSV imports
+<a id="pause-and-resume-csv-imports"></a>
 
 See [Pause and resume CSV imports](Importing-playlists#pause-and-resume-csv-imports).
 
-## Protect CSV import progress
+<a id="protect-csv-import-progress"></a>
 
 See [Protect CSV import progress](Importing-playlists#protect-csv-import-progress).
 
-## Playlist list view and text-only edits
+<a id="playlist-list-view-and-text-only-edits"></a>
 
 See [Playlist list view and text-only edits](Playlists#playlist-list-view-and-text-only-edits).
 
-## Playlist duration and image controls
+<a id="playlist-duration-and-image-controls"></a>
 
 See [Playlist duration and image controls](Playlists#playlist-duration-and-image-controls).
 
-## Consistent dialog controls
+<a id="consistent-dialog-controls"></a>
 
 See [Consistent dialog controls](Settings-and-help#consistent-dialog-controls).
 
-## Remove individual play queue entries
+<a id="remove-individual-play-queue-entries"></a>
 
 See [Remove individual play queue entries](Playback-and-queue#remove-individual-play-queue-entries).
 
-## Subtle activity feedback
+<a id="subtle-activity-feedback"></a>
 
 See [Subtle activity feedback](Saving-and-history#subtle-activity-feedback).
 
-## Choose online sources
+<a id="choose-online-sources"></a>
 
 See [Choose online sources](Online-sources#choose-online-sources).
 
 <a id="clear-album-artist-search"></a>
 
-## Clear search fields
+<a id="clear-search-fields"></a>
 
 See [Clear search fields](Browsing-and-discovery#clear-search-fields).
 
-## Shuffle playlist
+<a id="shuffle-playlist"></a>
 
 See [Shuffle playlist](Playlists#shuffle-playlist).
 
-## Playlist playback marker
+<a id="playlist-playback-marker"></a>
 
 See [Playlist playback marker](Playlists#playlist-playback-marker).
 
-## Connection reliability
+<a id="connection-reliability"></a>
 
 See [Connection reliability](Connecting-to-iBroadcast#connection-reliability).
 
-## Complete library metadata exports
+<a id="complete-library-metadata-exports"></a>
 
 See [Complete library metadata exports](Exporting-library-metadata#complete-library-metadata-exports).
 
-## Library loading feedback
+<a id="library-loading-feedback"></a>
 
 See [Library loading feedback](Connecting-to-iBroadcast#library-loading-feedback).
 
-## Import playlists from CSV
+<a id="import-playlists-from-csv"></a>
 
 See [Import playlists from CSV](Importing-playlists#import-playlists-from-csv).
 
-## Playlist covers and folders
+<a id="playlist-covers-and-folders"></a>
 
 See [Playlist covers and folders](Playlists#playlist-covers-and-folders).
 
-## Choose existing artists while editing
+<a id="choose-existing-artists-while-editing"></a>
 
 See [Choose existing artists while editing](Editing-metadata#choose-existing-artists-while-editing).
 
-## Artist favourites
+<a id="artist-favourites"></a>
 
 See [Artist favourites](Ratings-and-favourites#artist-favourites).
 
-## One Favourites page
+<a id="one-favourites-page"></a>
 
 See [One Favourites page](Ratings-and-favourites#one-favourites-page).
 
-## Artist stars and sorting
+<a id="artist-stars-and-sorting"></a>
 
 See [Artist stars and sorting](Ratings-and-favourites#artist-stars-and-sorting).
 
-## Optional album information
+<a id="optional-album-information"></a>
 
 See [Optional album information](Album-details#optional-album-information).
 
-## Optional artist biographies
+<a id="optional-artist-biographies"></a>
 
 See [Optional artist biographies](Artist-profiles#optional-artist-biographies).
 
-## Multiple album artists and track credits
+<a id="multiple-album-artists-and-track-credits"></a>
 
 See [Multiple album artists and track credits](Artists-and-credits#multiple-album-artists-and-track-credits).
 
-## Split combined album artists in Cleanup
+<a id="split-combined-album-artists-in-cleanup"></a>
 
 See [Split combined album artists in Cleanup](Metadata-cleanup#split-combined-album-artists-in-cleanup).
 
-## Track thumbs-down
+<a id="track-thumbs-down"></a>
 
 See [Track thumbs-down](Ratings-and-favourites#track-thumbs-down).
 
-## Genre validation
+<a id="genre-validation"></a>
 
 See [Genre validation](Editing-metadata#genre-validation).
 
-## Large playlists
+<a id="large-playlists"></a>
 
 See [Large playlists](Playlists#large-playlists).
 
-## Settings and Help
+<a id="settings-and-help"></a>
 
 See [Settings and Help](Settings-and-help#settings-and-help).
 
-## Combined browse menus
+<a id="combined-browse-menus"></a>
 
 See [Combined browse menus](Browsing-and-discovery#combined-browse-menus).
 
-## Appearance refinements
+<a id="appearance-refinements"></a>
 
 See [Appearance refinements](Browsing-and-discovery#appearance-refinements).

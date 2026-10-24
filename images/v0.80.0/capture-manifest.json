@@ -1,0 +1,26 @@
+{
+  "release": "v0.80.0",
+  "source_commit": "cfb6ed95594f6cb13566c920f963ae09acedf8ce",
+  "captured": "2026-10-24",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "data": "Fictional sample library; no personal account or credentials. Provider lookups, play reporting and remote writes disabled by the test fixture.",
+  "images": [
+    {
+      "file": "now-playing-queue.png",
+      "width": 65536,
+      "height": 4292542531,
+      "bytes": 90067,
+      "sha256": "359cebbeb30af311934f53ab974562c5214a8eea22972b7552b7041b380329fc"
+    },
+    {
+      "file": "now-playing-window.png",
+      "width": 65536,
+      "height": 4292542531,
+      "bytes": 21573,
+      "sha256": "36ccad5b5a2cbb53f1e415c9242c33182d3f8dbe84241f1166ae2680a8285834"
+    }
+  ]
+}

@@ -4,11 +4,11 @@
 
 The application uses a Python server and plain JavaScript. Standalone packaging and release checks are described in [native builds](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/native-builds.md).
 
-Tagcast 0.70.0 includes [artist profiles](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/artist-profiles.md):
+Tagcast includes [artist profiles](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/artist-profiles.md):
 local account-specific favourites, native artist ratings and optional, lazily cached
 TheAudioDB biographies. These use the same server and frontend, with Python's
 standard-library SQLite and no new runtime dependency. See
-[ratings and favourites](Ratings-favourites-and-playlists) and
+[ratings and favourites](Ratings-and-favourites) and
 [background texts](Artist-profiles#optional-artist-biographies) for user instructions.
 The Electron shell shares those files unchanged; its lifecycle and navigation tests
 run with `node --test electron/tests/*.test.cjs`. Node.js is only needed to develop
@@ -48,6 +48,14 @@ but optional; Tagcast's play reporting remains off by default.
 
 Automated write tests use [the mock iBroadcast server](https://github.com/cyberdeliaAI/tagcast/blob/main/tests/mock_ibroadcast.py), which lets the save, read-back, trash, rating and artwork flows run without a real account. Passing mock tests does not establish compatibility with every live-service response. Audio streaming follows iBroadcast's web-player format, with the token kept in the local server.
 
+## External integration validation
+
+Queue synchronisation is covered by mock API/WebSocket tests and browser interaction checks. The bridge keeps one-use queue tokens and OAuth credentials server-side, preserves the regular queue and Up next, and paces reconnects. These checks do not certify every live iBroadcast player.
+
+ListenBrainz playlist parsing follows the JSPF shape and has mock coverage, but the documented live attempt met a browser check. Keep its public status experimental until a successful live fetch is demonstrated. Public Deezer fetching has been exercised with complete public lists; availability can still change.
+
+Concurrent API, artwork and stream requests share the connection's token-refresh gate. Delayed results cannot restore a disconnected session. These are implementation safeguards, not a promise that a rejected/expired sign-in never needs reconnection.
+
 ## Documentation maintenance
 
 The Wiki has its own versioned Git repository:
@@ -56,7 +64,16 @@ The Wiki has its own versioned Git repository:
 git clone https://github.com/cyberdeliaAI/tagcast.wiki.git
 ```
 
-Edit the relevant page, check relative Wiki links and use repository/raw URLs for images and source documents. Keep the repository README concise. The full pre-Wiki guide remains in the [0.60.0 README](https://github.com/cyberdeliaAI/tagcast/blob/v0.60.0/README.md).
+Edit the relevant page, check relative Wiki links and use repository/raw URLs for source documents and existing screenshots. Wiki-owned capture assets may live in the Wiki repository. Keep the repository README concise.
+
+- Guides describe current operation in the present tense. Keep release history in release notes; retain version labels when they explain a real compatibility difference or an older screenshot.
+- Use **Upcoming changes (unreleased)** only for confirmed user-facing changes on `main` that are not in the latest release. Preserve its address, but omit it from primary navigation while empty. Local experimental branches are not released functionality.
+- Keep one canonical explanation for save/retry/recovery rules, and link from each affected action. Preserve operation-specific exceptions and limits.
+- Keep Home and `_Sidebar.md` aligned; preserve old page URLs and heading anchors when moving or renaming sections. Check all pages, fragments, assets and external links after editing.
+- For screenshots, label the interface version/capture context, use useful alt text and preserve licence attribution. Use one stable snapshot for a before/after demonstration; otherwise identify unrelated count changes. Never recapture personal account details just for documentation.
+- At release time, recheck all download tables, OS/CPU requirements, Premium-dependent controls, Settings labels, empty Upcoming links and old "this update" wording. Screenshot changes should teach a task rather than document every control.
+
+The [0.80.0 repository maintenance policy](https://github.com/cyberdeliaAI/tagcast/blob/v0.80.0/docs/documentation.md) remains the source/project convention. This review changes only the Wiki. The full pre-Wiki guide remains in the [0.60.0 README](https://github.com/cyberdeliaAI/tagcast/blob/v0.60.0/README.md).
 
 ## Media and press
 
@@ -71,3 +88,7 @@ Developed by Cyberdelia, with AI-assisted development using Claude (Anthropic) a
 ## License
 
 [MIT](https://github.com/cyberdeliaAI/tagcast/blob/main/LICENSE) for Tagcast code. The official Powered by iBroadcast logos belong to iBroadcast and are displayed unchanged under its [branding guidelines](https://help.ibroadcast.com/en/developer/branding). Tagcast is an independent project and not affiliated with iBroadcast.
+
+### Existing bookmarks
+
+The former combined guides remain as navigation pages so older links still work: [Editing metadata and artwork](Editing-metadata-and-artwork), [Ratings, favourites and playlists](Ratings-favourites-and-playlists), and [Cleanup and duplicates](Cleanup-and-duplicates). The [former Upcoming changes page](Upcoming-changes) retains its historical section links; it does not announce an unreleased feature.

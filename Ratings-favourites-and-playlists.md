@@ -2,7 +2,7 @@
 
 [Documentation home](Home)
 
-These subjects now have separate guides:
+Choose a guide:
 
 - [Hearts, stars and Favourites](Ratings-and-favourites)
 - [Playlists and folders](Playlists)
@@ -11,82 +11,82 @@ These subjects now have separate guides:
 
 The old section links below are retained.
 
-## Album hearts and stars
+<a id="album-hearts-and-stars"></a>
 
 See [Album hearts and stars](Ratings-and-favourites#album-hearts-and-stars).
 
-## Track favourites
+<a id="track-favourites"></a>
 
 See [Track favourites](Ratings-and-favourites#track-favourites).
 
-## Artist favourites
+<a id="artist-favourites"></a>
 
 See [Artist favourites](Ratings-and-favourites#artist-favourites).
 
-## One Favourites page
+<a id="one-favourites-page"></a>
 
 See [One Favourites page](Ratings-and-favourites#one-favourites-page).
 
-## Artist stars and sorting
+<a id="artist-stars-and-sorting"></a>
 
 See [Artist stars and sorting](Ratings-and-favourites#artist-stars-and-sorting).
 
-## Track thumbs-down
+<a id="track-thumbs-down"></a>
 
 See [Track thumbs-down](Ratings-and-favourites#track-thumbs-down).
 
-## Playlist covers and folders
+<a id="playlist-covers-and-folders"></a>
 
 See [Playlist covers and folders](Playlists#playlist-covers-and-folders).
 
-## Large playlists
+<a id="large-playlists"></a>
 
 See [Large playlists](Playlists#large-playlists).
 
-## Import playlists from CSV
+<a id="import-playlists-from-csv"></a>
 
 See [Import playlists from CSV](Importing-playlists#import-playlists-from-csv).
 
-### CSV import walkthrough
+<a id="csv-import-walkthrough"></a>
 
 See [CSV import walkthrough](Importing-playlists#csv-import-walkthrough).
 
-## Shuffle playlist
+<a id="shuffle-playlist"></a>
 
 See [Shuffle playlist](Playlists#shuffle-playlist).
 
-## Playlist playback marker
+<a id="playlist-playback-marker"></a>
 
 See [Playlist playback marker](Playlists#playlist-playback-marker).
 
-## Search and remove playlist positions
+<a id="search-and-remove-playlist-positions"></a>
 
 See [Search and remove playlist positions](Playlists#search-and-remove-playlist-positions).
 
-## Playlist order
+<a id="playlist-order"></a>
 
 See [Playlist order](Playlists#playlist-order).
 
-## Public playlist URLs
+<a id="public-playlist-urls"></a>
 
 See [Public playlist URLs](Importing-public-playlists#public-playlist-urls).
 
-### Public Deezer import screenshots
+<a id="public-deezer-import-screenshots"></a>
 
 See [Public Deezer import screenshots](Importing-public-playlists#public-deezer-import-screenshots).
 
-## Choose between matching CSV copies
+<a id="choose-between-matching-csv-copies"></a>
 
 See [Choose between matching CSV copies](Importing-playlists#choose-between-matching-csv-copies).
 
-## Pause and resume CSV imports
+<a id="pause-and-resume-csv-imports"></a>
 
 See [Pause and resume CSV imports](Importing-playlists#pause-and-resume-csv-imports).
 
-## Protect CSV import progress
+<a id="protect-csv-import-progress"></a>
 
 See [Protect CSV import progress](Importing-playlists#protect-csv-import-progress).
 
-## Playlist list view and text-only edits
+<a id="playlist-list-view-and-text-only-edits"></a>
 
 See [Playlist list view and text-only edits](Playlists#playlist-list-view-and-text-only-edits).

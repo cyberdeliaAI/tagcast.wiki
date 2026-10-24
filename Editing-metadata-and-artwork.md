@@ -2,7 +2,7 @@
 
 [Documentation home](Home)
 
-Choose the task you want to perform. Each guide now has its own page. Existing section links below continue to work.
+Choose the task you want to perform. Detailed tasks have their own guides. Existing section links below continue to work.
 
 - [Edit album or track metadata](Editing-metadata)
 - [Convert a compilation to Various Artists](Various-Artists)
@@ -12,30 +12,30 @@ Choose the task you want to perform. Each guide now has its own page. Existing s
 - [Read and edit lyrics](Lyrics)
 - [Import LRC/TXT files](Importing-lyrics)
 
-## Online sources and keys
+<a id="online-sources-and-keys"></a>
 
 See [Online sources and keys](Online-sources#online-sources-and-keys).
 
-## Choose existing artists while editing
+<a id="choose-existing-artists-while-editing"></a>
 
 See [Choose existing artists while editing](Editing-metadata#choose-existing-artists-while-editing).
 
-## Multiple album artists and track credits
+<a id="multiple-album-artists-and-track-credits"></a>
 
 See [Multiple album artists and track credits](Artists-and-credits#multiple-album-artists-and-track-credits).
 
-## Genre validation
+<a id="genre-validation"></a>
 
 See [Genre validation](Editing-metadata#genre-validation).
 
-## Album and track editor tabs
+<a id="album-and-track-editor-tabs"></a>
 
 See [Album and track editor tabs](Editing-metadata#album-and-track-editor-tabs).
 
-## Import album lyrics from LRC or TXT files
+<a id="import-album-lyrics-from-lrc-or-txt-files"></a>
 
 See [Import album lyrics from LRC or TXT files](Importing-lyrics#import-album-lyrics-from-lrc-or-txt-files).
 
-## Track lyrics
+<a id="track-lyrics"></a>
 
 See [Track lyrics](Lyrics#track-lyrics).
