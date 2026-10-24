@@ -60,6 +60,10 @@ optional play-reporting setting; starting a random album does not change metadat
 
 Cleanup/edition filters and active album selections hide random playback.
 
+**Unreleased development update:** Albums gains a stable **Random album order**
+sort, and the shared menu places Sort/Show side by side on desktop. These additions
+are not in the official 0.80.0 downloads. See [the preview and instructions](Upcoming-changes#random-album-order-and-a-shorter-browse-menu).
+
 ## Combined browse menus
 
 **Album artists** and **Albums** each have a **Filter and sort** menu. The button shows the current filter and sorting order.

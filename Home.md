@@ -34,6 +34,14 @@ Find your task below.
 | Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
 | See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
 
+## Upcoming development changes
+
+[Preview changes after 0.80.0](Upcoming-changes): tags for selected albums,
+automatic deselection after confirmed assignments, Shuffle album, stable random
+album browsing, a shorter Filter and sort menu, and clearer Various Artists
+editing. These additions are available in development/test builds, not the
+current official downloads. No new release has been published.
+
 ## Tagcast 0.80.0
 
 This release adds [album lyrics file import](Importing-lyrics#import-album-lyrics-from-lrc-or-txt-files)

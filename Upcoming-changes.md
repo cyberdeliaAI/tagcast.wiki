@@ -3,8 +3,97 @@
 [Documentation home](Home)
 
 The latest release is **[Tagcast 0.80.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.80.0)**.
-No confirmed unreleased changes are documented here. The section links below lead to features already covered in the 0.80.0 guides. This page is kept for older bookmarks and is shown in the sidebar only while it has current unreleased content.
-Direct native AirPlay playback is not included; the macOS app uses system output.
+The additions below are on `main` for development and test builds **after 0.80.0**.
+They are **not included in the official 0.80.0 downloads**. No new release or tag
+has been published. Development screenshots retain the 0.80.0 baseline badge;
+they use a fictional sample library. Existing released-version guides remain valid.
+
+## Tag several albums together
+
+In **Albums** or an album artist's collection, tick the albums you want to organise
+and choose **Tag…** in the selection bar. Selections on other pages or outside the
+current search/filter are included; the manager lists every selected album before
+review. All discs of a displayed set stay together.
+
+For an existing native tag, choose **Add to all tracks** or **Remove from all tracks**.
+**Keep as is** preserves partial assignments. To create a label, choose **New tag…**,
+review the empty tag's creation, then **Return to selected album tags** and assign it.
+Creating the label and assigning music have separate confirmations.
+
+Choose **Review tag changes →**, check the album list and actions, and confirm
+**Save tag changes**. Once every assignment is saved and confirmed, the reviewed
+albums are automatically deselected. Cancelled, failed or unconfirmed operations
+retain the selection; creating an empty tag alone also retains it. Playback,
+the queue and browsing choices stay intact.
+
+One review supports up to **20 displayed albums / 100 native discs / 500 active
+tracks / 20 tag operations**. Use smaller selections when needed. Archived tags
+cannot be added here. Tag writes check current membership and assignments, preserve
+outside albums, read back the results and stop on conflicts or uncertain saves.
+They have no automatic retry or metadata Undo. See [Tags](Tags) and
+[save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
+
+[![Unreleased tag manager listing three selected sample albums, assignment counts and Keep as is choices](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/selected-album-tags.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/selected-album-tags.jpg)
+
+*Development example: check the full album list before choosing tag actions.
+This image shows existing assignments, with no pending save selected.*
+
+## Shuffle the tracks of one album
+
+Album details now place **Shuffle album** beside **Play album**, with the same text
+button style as playlist actions. Play album keeps disc/track order; Shuffle album
+queues the complete album or displayed multi-disc set in a newly shuffled order
+and starts the first queued track. Both replace the current queue. Shuffle leaves
+the stored album order and metadata unchanged; it is separate from **Play random
+album**, which chooses which complete album to play.
+
+[![Unreleased album page with Shuffle album beside Play album and an active compact player](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/shuffle-album.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/shuffle-album.jpg)
+
+*Development example: Shuffle album changes the play queue; the album tracklist
+continues to show its stored order.*
+
+## Random album order and a shorter browse menu
+
+Choose **Albums → Filter and sort → Sort → Random album order** to shuffle the
+album cards or list. It uses the complete matching collection across every page,
+with each displayed multi-disc set counted once. The same order remains while
+searching, filtering, paging or visiting an album and going Back/Forward.
+Choose another sort and then Random album order again to reshuffle. Reloading or
+replacing the loaded library starts a fresh order; metadata read-backs keep the
+remaining albums in place and append newly appearing albums.
+
+Random browsing does not start playback or change the queue. Use **Play random
+album** to play a randomly chosen album, or **Shuffle album** to randomise its tracks.
+
+The shared **Filter and sort** menu now places **Sort** and **Show** side by side
+above 760px, and stacks them at 760px and below. Both groups retain their independent
+checkmarks, filters, keyboard controls and focus return. Long narrow menus scroll
+with the title and close button kept visible. The same layout applies to **Album
+artists**, retaining its existing Random artist order.
+
+[![Unreleased two-column Filter and sort menu with Random album order checked, alongside preserved album selection and playback](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/random-album-order.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/random-album-order.jpg)
+
+*Development example in Ocean Dark: Sort is on the left and Show on the right.
+The selected album and compact player remain intact.*
+
+## Clearer Various Artists editing
+
+When you explicitly select **Various Artists** in the album editor, additional
+album-artist fields are now hidden and an explanation says they will be cleared
+when the reviewed draft is saved. Unticking restores the draft fields. Track
+artists and track credits stay unchanged. The usual before/after review and save
+confirmation remain required; ticking the box itself writes nothing.
+
+This clarifies the existing clearing rule. In the official 0.80.0 interface,
+additional album-artist rows can remain visible after ticking the checkbox.
+The [illustrated walkthrough](Various-Artists#3-select-various-artists) retains
+its labelled earlier-interface examples.
+
+---
+
+The section addresses below are retained for older bookmarks and point to features
+already included in the released guides. Direct native AirPlay playback remains
+outside this update; the macOS app uses system output.
 
 <a id="now-playing-view-and-desktop-help-links"></a>
 

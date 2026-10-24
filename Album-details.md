@@ -21,6 +21,10 @@ order, page and scroll position; direct album links fall back to **Albums**.
 
 ## Playing an album
 
+**Unreleased development update:** [Shuffle album](Upcoming-changes#shuffle-the-tracks-of-one-album)
+adds a separate button beside Play album, queuing this album's tracks in random
+order. It is not included in the official 0.80.0 downloads.
+
 Album cards and list rows have a small **Play** button beside the compact **+**
 menu. Play starts the complete album/set and replaces the queue without opening
 another page. The + menu keeps its queue actions. **Play random album** remains

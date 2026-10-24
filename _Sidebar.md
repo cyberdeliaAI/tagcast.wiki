@@ -41,5 +41,6 @@
 - [Screenshots](Screenshots)
 
 **Developers**
+- [Upcoming changes (unreleased)](Upcoming-changes)
 - [Development and documentation](Development)
 - [Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)
