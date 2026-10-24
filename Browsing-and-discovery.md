@@ -53,35 +53,15 @@ keyboard focus in Light and Dark, and Forest Light secondary text is clearer.
 
 ## Album pages
 
-Album pages keep the cover aligned with the title and group genres and tags in one
-compact row. Click the release year to browse that year in your collection.
-**+ Tag** opens tag management; partial and archived assignments remain
-visible. Unset hearts/stars stay neutral, and **Clear** appears only when rated.
-Use **⋯ → Move to trash…** for the existing track selection and review.
-The clickable breadcrumb follows where you opened the album, such as
-**Workspace / Tags / Emusic / album**. Return to that context with its filters,
-order, page and scroll position; direct album links fall back to **Albums**.
+See [Album pages](Album-details#album-pages).
 
 ## Compact album tracklists
 
-Ordinary tracks stay on one line. Extra performer or composer credits, tags and format differences appear only when present. The album artist is not repeated. On mobile, the cover fills the available width above the title and details.
+See [Compact album tracklists](Album-details#compact-album-tracklists).
 
 ## Enlarging covers
 
-Open an album, then double-click its cover to open a lightbox, or focus the cover
-button and press Enter. Close with **Escape**, the **×**, or a click outside the
-image view. Covers in grids and lists open their album immediately. The compact
-player's cover opens Now playing immediately.
-
-Album cards and list rows have a small **Play** button beside the compact **+**
-menu. Play starts the complete album/set and replaces the queue without opening
-another page. The + menu keeps its queue actions. **Play random album** remains
-available in All albums and discovery groups; cleanup filters and manual album
-selections hide it.
-
-The viewer contains the full image without cropping. Larger iBroadcast artwork
-loads only when you open it; if unavailable, Tagcast falls back to the existing
-cover. Playback, the queue and browser history stay unchanged.
+See [Enlarging covers](Album-details#enlarging-covers).
 
 ## Random album playback
 
@@ -124,82 +104,11 @@ a browser history entry. Back restores the filter and sort together.
 
 ## Optional artist biographies
 
-1. Open **Settings → Artist biographies**.
-2. Enable **Show artist biographies from TheAudioDB**, then save Settings.
-3. Open an album artist. If a matching English text is available, expand
-   **About this artist** to read it and follow the source link.
-
-This option is **off by default**. Enabling it alone does not scan the library or
-fetch biographies. Visiting an artist reads the local cache first; missing or
-outdated text is fetched in the background while the albums remain usable.
-Only that artist's name is sent to TheAudioDB. No account credentials or track
-lists are sent, and no iBroadcast metadata is changed.
-
-Public English text is held separately in `artist-biographies.sqlite3` in the
-Tagcast settings folder. Available texts are reused for 30 days before checking
-again; missing or ambiguous matches are remembered for one day. Existing cached
-text stays available during a refresh. The cache is limited to 5,000 records and
-20 MiB of stored content, plus SQLite overhead. Turning the feature off stops
-future lookups and keeps the existing cache.
-
-After a temporary provider failure, **Try again at …** shows when another attempt
-is available. The button becomes usable at that time without fetching automatically;
-click it to retry. Cached text stays visible and the biography stays open during
-the retry. Artists without a stored name are not looked up using the **Unknown
-artist** display placeholder; the page explains that a name is needed.
-
-Exact artist names are matched; ambiguous results are left unresolved. A
-same-name result can still describe a different artist, so check the attribution
-link. Text may be missing or outdated. The feature uses TheAudioDB's free API;
-there is no bundled Premium key or Last.fm sign-in. Additional languages remain
-outside this update.
+See [Optional artist biographies](Artist-profiles#optional-artist-biographies).
 
 ## Optional album information
 
-1. Open **Settings → Album information**.
-2. Enable **Show album information from TheAudioDB**, then save Settings.
-3. Open an album and expand **About this album · TheAudioDB** to read the
-   available English background text and follow its source link.
-
-This option is **off by default** and independent of artist biographies and
-1001 Albums. Enabling it does not scan your collection or fetch any text by
-itself. Visiting an album first checks the local cache; only missing or expired
-information is fetched in the background. Only the stored primary album artist
-and full album title are sent to TheAudioDB, without credentials or track lists.
-Album controls and playback stay available while text loads or if a lookup fails.
-
-One exact artist/title match is required, allowing differences in case and spacing
-while preserving accents, punctuation, numbered volumes and edition/version text.
-Uncertain matches are left unresolved; some albums have no English description.
-Check the source link, since names alone cannot prove the identity of a release.
-**1001 Albums texts take priority even when Settings → Discovery → 1001 Albums
-is off.** The setting controls the discovery page/shortcut, not album background
-texts. Opening an album checks only its own identity against the local reference;
-a unique exact artist/title match or an active manual link can supply its text
-without any previous analysis. It does not scan the library, change counts or
-read/write the full analysis report. Tagcast shows only that local text, retaining its
-Wikipedia attribution and license links. It does not read or request TheAudioDB
-text for that album. Tagcast waits for the local identity/text check before choosing
-a source; it never starts a 1001 Albums analysis automatically. Albums without an
-available unambiguous reference text can still use TheAudioDB.
-
-If the album exists on TheAudioDB but has no English description, Tagcast now
-explains that the album was found and provides its source link. This is distinct
-from a missing match. For example, **Mambo!** by Yma Sumac is found with the
-exclamation mark, but the API currently has no English background text for it.
-
-Public text is stored in `album-information.sqlite3` in Tagcast's settings folder.
-Available text is reused for 30 days before checking again when the album is
-revisited. Missing or ambiguous results are remembered for one day. The cache
-holds at most 5,000 records / 20 MiB of content, plus SQLite overhead. Turning
-the option off stops lookups and retains the cache. A multi-disc album makes
-one lookup for its displayed identity.
-
-Cached text stays visible while refreshing. After a provider failure, **Try again
-at …** shows when a manual retry becomes available; Tagcast does not retry by
-itself. Expanding the text adds no history entry, and Back preserves the panel's
-open/closed state within the current page session. Nothing is written to
-iBroadcast. This uses the free API and does not add a Premium key.
+See [Optional album information](Album-details#optional-album-information).
 
 ## Appearance refinements
 
@@ -238,27 +147,4 @@ request. Available in Tagcast 0.70.2.
 
 ## Playlist duration and image controls
 
-Playlist overview cards also show total time after the track count, for example
-**267 tracks / 18:42:37**, including cards inside folders. Missing durations remain
-labelled; these totals reuse the loaded library without extra requests. Cards and
-list rows count active positions, including repeats, and show unavailable positions
-separately so the count and total time describe the same playable selection.
-
-Playlist details show the duration of the whole active playlist beside its track
-count, including repeated positions and tracks on other pages. The total uses the
-already-loaded library and adds no iBroadcast requests. Missing durations are
-reported separately; a partial known time is labelled **known**.
-
-Hover the playlist cover or focus it with the keyboard to choose **Change cover**.
-This replaces the separate toolbar button and opens the same comparison and
-explicit save. The action remains visible on touch devices, including when there
-is no cover yet. Playlist folders keep their existing folder display.
-
-Album artist cards and the artist-page photo now use squares with slightly rounded
-corners. Overview cards retain their size and spacing and only open the artist's
-albums; they have no image-editing overlay. The artist-page photo is larger
-(160 pixels on desktop, 96 on narrow screens). Hover/focus that photo to choose
-**Change image** or **Add image**; touch devices show the action persistently.
-The repeated album/track counts beside the photo have been removed; the album
-count stays above the album list. The same artwork comparison still explains
-that an artist image changes everywhere in iBroadcast; nothing saves just by hovering.
+See [Playlist duration and image controls](Playlists#playlist-duration-and-image-controls).

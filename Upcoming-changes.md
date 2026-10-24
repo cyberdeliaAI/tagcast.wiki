@@ -14,7 +14,7 @@ See [Now playing view](Playback-and-queue#fullscreen-now-playing) and
 
 ## Import album lyrics from LRC or TXT files
 
-See [Import album lyrics from LRC or TXT files](Editing-metadata-and-artwork#import-album-lyrics-from-lrc-or-txt-files).
+See [Import album lyrics from LRC or TXT files](Importing-lyrics#import-album-lyrics-from-lrc-or-txt-files).
 
 The headings below preserve existing bookmarks and point to the current guide.
 
@@ -26,7 +26,7 @@ playlist, import, editor and lyrics features are now released.
 
 ## Search and remove playlist positions
 
-See [Search and remove playlist positions](Ratings-favourites-and-playlists#search-and-remove-playlist-positions).
+See [Search and remove playlist positions](Playlists#search-and-remove-playlist-positions).
 
 ## Interface refinements
 
@@ -34,39 +34,39 @@ See [Interface refinements](Settings-and-help#interface-refinements).
 
 ## Playlist order
 
-See [Playlist order](Ratings-favourites-and-playlists#playlist-order).
+See [Playlist order](Playlists#playlist-order).
 
 ## Album and track editor tabs
 
-See [Album and track editor tabs](Editing-metadata-and-artwork#album-and-track-editor-tabs).
+See [Album and track editor tabs](Editing-metadata#album-and-track-editor-tabs).
 
 ## Track lyrics
 
-See [Track lyrics](Editing-metadata-and-artwork#track-lyrics).
+See [Track lyrics](Lyrics#track-lyrics).
 
 ## Public playlist URLs
 
-See [Public playlist URLs](Ratings-favourites-and-playlists#public-playlist-urls).
+See [Public playlist URLs](Importing-public-playlists#public-playlist-urls).
 
 ## Choose between matching CSV copies
 
-See [Choose between matching CSV copies](Ratings-favourites-and-playlists#choose-between-matching-csv-copies).
+See [Choose between matching CSV copies](Importing-playlists#choose-between-matching-csv-copies).
 
 ## Pause and resume CSV imports
 
-See [Pause and resume CSV imports](Ratings-favourites-and-playlists#pause-and-resume-csv-imports).
+See [Pause and resume CSV imports](Importing-playlists#pause-and-resume-csv-imports).
 
 ## Protect CSV import progress
 
-See [Protect CSV import progress](Ratings-favourites-and-playlists#protect-csv-import-progress).
+See [Protect CSV import progress](Importing-playlists#protect-csv-import-progress).
 
 ## Playlist list view and text-only edits
 
-See [Playlist list view and text-only edits](Ratings-favourites-and-playlists#playlist-list-view-and-text-only-edits).
+See [Playlist list view and text-only edits](Playlists#playlist-list-view-and-text-only-edits).
 
 ## Playlist duration and image controls
 
-See [Playlist duration and image controls](Browsing-and-discovery#playlist-duration-and-image-controls).
+See [Playlist duration and image controls](Playlists#playlist-duration-and-image-controls).
 
 ## Consistent dialog controls
 
@@ -82,7 +82,7 @@ See [Subtle activity feedback](Saving-and-history#subtle-activity-feedback).
 
 ## Choose online sources
 
-See [Choose online sources](Settings-and-help#choose-online-sources).
+See [Choose online sources](Online-sources#choose-online-sources).
 
 <a id="clear-album-artist-search"></a>
 
@@ -92,11 +92,11 @@ See [Clear search fields](Browsing-and-discovery#clear-search-fields).
 
 ## Shuffle playlist
 
-See [Shuffle playlist](Ratings-favourites-and-playlists#shuffle-playlist).
+See [Shuffle playlist](Playlists#shuffle-playlist).
 
 ## Playlist playback marker
 
-See [Playlist playback marker](Ratings-favourites-and-playlists#playlist-playback-marker).
+See [Playlist playback marker](Playlists#playlist-playback-marker).
 
 ## Connection reliability
 
@@ -104,7 +104,7 @@ See [Connection reliability](Connecting-to-iBroadcast#connection-reliability).
 
 ## Complete library metadata exports
 
-See [Complete library metadata exports](Settings-and-help#complete-library-metadata-exports).
+See [Complete library metadata exports](Exporting-library-metadata#complete-library-metadata-exports).
 
 ## Library loading feedback
 
@@ -112,55 +112,55 @@ See [Library loading feedback](Connecting-to-iBroadcast#library-loading-feedback
 
 ## Import playlists from CSV
 
-See [Import playlists from CSV](Ratings-favourites-and-playlists#import-playlists-from-csv).
+See [Import playlists from CSV](Importing-playlists#import-playlists-from-csv).
 
 ## Playlist covers and folders
 
-See [Playlist covers and folders](Ratings-favourites-and-playlists#playlist-covers-and-folders).
+See [Playlist covers and folders](Playlists#playlist-covers-and-folders).
 
 ## Choose existing artists while editing
 
-See [Choose existing artists while editing](Editing-metadata-and-artwork#choose-existing-artists-while-editing).
+See [Choose existing artists while editing](Editing-metadata#choose-existing-artists-while-editing).
 
 ## Artist favourites
 
-See [Artist favourites](Ratings-favourites-and-playlists#artist-favourites).
+See [Artist favourites](Ratings-and-favourites#artist-favourites).
 
 ## One Favourites page
 
-See [One Favourites page](Ratings-favourites-and-playlists#one-favourites-page).
+See [One Favourites page](Ratings-and-favourites#one-favourites-page).
 
 ## Artist stars and sorting
 
-See [Artist stars and sorting](Ratings-favourites-and-playlists#artist-stars-and-sorting).
+See [Artist stars and sorting](Ratings-and-favourites#artist-stars-and-sorting).
 
 ## Optional album information
 
-See [Optional album information](Browsing-and-discovery#optional-album-information).
+See [Optional album information](Album-details#optional-album-information).
 
 ## Optional artist biographies
 
-See [Optional artist biographies](Browsing-and-discovery#optional-artist-biographies).
+See [Optional artist biographies](Artist-profiles#optional-artist-biographies).
 
 ## Multiple album artists and track credits
 
-See [Multiple album artists and track credits](Editing-metadata-and-artwork#multiple-album-artists-and-track-credits).
+See [Multiple album artists and track credits](Artists-and-credits#multiple-album-artists-and-track-credits).
 
 ## Split combined album artists in Cleanup
 
-See [Split combined album artists in Cleanup](Cleanup-and-duplicates#split-combined-album-artists-in-cleanup).
+See [Split combined album artists in Cleanup](Metadata-cleanup#split-combined-album-artists-in-cleanup).
 
 ## Track thumbs-down
 
-See [Track thumbs-down](Ratings-favourites-and-playlists#track-thumbs-down).
+See [Track thumbs-down](Ratings-and-favourites#track-thumbs-down).
 
 ## Genre validation
 
-See [Genre validation](Editing-metadata-and-artwork#genre-validation).
+See [Genre validation](Editing-metadata#genre-validation).
 
 ## Large playlists
 
-See [Large playlists](Ratings-favourites-and-playlists#large-playlists).
+See [Large playlists](Playlists#large-playlists).
 
 ## Settings and Help
 

@@ -21,11 +21,40 @@ account. They show the 0.80.0 interface; no music metadata was saved for the cap
 
 <a id="unreleased-album-lyrics-import--22-october-2026"></a>
 
+## Various Artists walkthrough — 24 October 2026
+
+Author-supplied 0.80.0 examples. Follow the [complete Various Artists walkthrough](Various-Artists) for the difference between album artists and individual track performers. The final header was adjusted for this illustration.
+
+<details>
+<summary>Show all five compilation-editing screenshots</summary>
+
+**Before: multiple album artists**
+
+![Before: multiple album artists](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-various-artists/album-before.png)
+
+**Primary and additional album artists**
+
+![Primary and additional album artists](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-various-artists/editor-album-artists.png)
+
+**Various Artists selected**
+
+![Various Artists selected](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-various-artists/choose-various-artists.png)
+
+**Review every disc**
+
+![Review every disc](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-various-artists/review-all-discs.png)
+
+**Illustrative result**
+
+![Illustrative result](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-various-artists/album-after-example.png)
+
+</details>
+
 ## Album lyrics import test captures — 22 October 2026
 
 Four contributor-supplied originals show the LRC/TXT album import in a local test
 build. They retain their **0.75.0** badge; the feature first ships in **0.80.0**.
-See [the import instructions](Editing-metadata-and-artwork#import-album-lyrics-from-lrc-or-txt-files)
+See [the import instructions](Importing-lyrics#import-album-lyrics-from-lrc-or-txt-files)
 and the [original-file inventory with SHA-256 hashes](https://github.com/cyberdeliaAI/tagcast/tree/main/docs/screenshots/2026-10-22-lyrics-import).
 
 **Open Import lyrics from the album More menu.**
@@ -435,7 +464,7 @@ These earlier examples are retained; a new cleanup session is not needed for doc
 **Album artist cleanup:** an approved run splitting semicolon-separated
 names into a primary artist and additional album artists. This original capture
 from 18 October 2026 shows progress, not a completed job. Available in
-Tagcast 0.70.0; see [Cleanup](Cleanup-and-duplicates#split-combined-album-artists-in-cleanup).
+Tagcast 0.70.0; see [Cleanup](Metadata-cleanup#split-combined-album-artists-in-cleanup).
 
 ![Album artist cleanup in progress with primary and additional names, confirmed discs and pending read-back](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/cleanup-album-artists-running.png)
 

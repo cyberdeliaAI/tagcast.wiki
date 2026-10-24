@@ -9,7 +9,7 @@ local account-specific favourites, native artist ratings and optional, lazily ca
 TheAudioDB biographies. These use the same server and frontend, with Python's
 standard-library SQLite and no new runtime dependency. See
 [ratings and favourites](Ratings-favourites-and-playlists) and
-[background texts](Browsing-and-discovery#optional-artist-biographies) for user instructions.
+[background texts](Artist-profiles#optional-artist-biographies) for user instructions.
 The Electron shell shares those files unchanged; its lifecycle and navigation tests
 run with `node --test electron/tests/*.test.cjs`. Node.js is only needed to develop
 or build the desktop shell, not to use a packaged download or the Python/browser route.
