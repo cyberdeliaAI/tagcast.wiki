@@ -14,6 +14,14 @@ The counts show partial assignments. **Keep as is** preserves them; choose
 Search and paging retain your choices. **Review tag changes** lists the exact actions
 before you confirm. Assignments are limited to 500 tracks / 20 tags per review.
 
+![Album tag manager with per-tag assignment counts and Keep as is choices before review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-manager.png)
+
+*Earlier interface: Keep as is preserves current assignments. This chooser is for one album; no tag changes are selected in this example.*
+
+![Tag review listing Add Hoorspel on twelve tracks with Keep editing and Save tag changes buttons](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-review.png)
+
+*Earlier interface, separate example album: check the label, action and track count before Save tag changes. The review shown here is not a continuation of the chooser above.*
+
 **New tag…** creates an empty label after review; assign it to music afterwards.
 Inside a tag's overview, **Rename tag…** and **Delete tag…** review changes to that
 label throughout iBroadcast, including hidden and trashed memberships. Deleting a
@@ -24,4 +32,4 @@ Tags remain separate from genres. Writes are checked against current data and
 read back, without automatic retry. Tags have no Undo in Tagcast. See [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted) if a result is uncertain. Playback stays unchanged.
 Existing assignments on other albums and untouched labels are preserved.
 
-![Native Emusic tag on an album and its tracks, with genre chips, + Tag and the browsing breadcrumb](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/album-tags.png)
+[Album-page example: distinct genre chips, + Tag and native tag assignments](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/album-tags.png).

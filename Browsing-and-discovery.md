@@ -15,6 +15,10 @@ Tagcast starts on **Album artists**. Choose an artist to see their albums, or us
 | **Overview** | [Collection totals, account settings and Metadata health](#overview-and-metadata-health). This page reads information; editing a setting such as Combine Multi-Disc Album Sets happens in iBroadcast. |
 | **Tracks** | Search every track by title, artist, album or composer. Case and accents do not matter: `bjork` finds Björk. Searches return at most 1,000 results. Open a result's album or play from that track. |
 
+![Tagcast 0.80.0 Genres overview in Forest Light with a search field and cards showing album and track totals](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/genres-forest-light.jpg)
+
+*0.80.0 sample library: choose a genre card to open matching albums. This Forest Light example also shows the visible keyboard focus on search.*
+
 Track artist, composer, genre and year cards open **matching albums**, rather than a separate track list. One matching active track is enough to include an album. Multi-disc sets stay together and count as one album in these cards. Decades use the same year fallback and omit tracks with unknown years.
 
 Use the page that matches what you know: **Albums** searches album titles/artists/genres; **Album artists** searches artists; **Tracks** searches song metadata across the library. Track results are capped at 1,000 and are not a full-library export.

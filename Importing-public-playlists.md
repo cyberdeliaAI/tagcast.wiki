@@ -19,6 +19,10 @@ playlists **as an experimental test source**. Paste a full playlist link and cho
 is required. The Deezer prerequisite is shown above. Opening the dialog or Help does not
 contact either service; only Fetch requests playlist metadata, never audio or artwork.
 
+![Public playlist URL dialog with a Deezer playlist address and the explicit Fetch playlist button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-url.png)
+
+*Earlier development interface, 22 October (0.70.2): paste a public URL, then fetch explicitly. The example does not require a source login.*
+
 Fetched lists enter the existing column mapping, matching, copy preferences, manual
 choices and final private-playlist review. Title, performing artist and duration are
 mapped by default; Album stays available without making matching stricter unless
@@ -26,6 +30,10 @@ selected. Artist credits are kept as supplied; collaborations may need manual ch
 The playlist name is prefilled and editable. Order and repeated source positions are
 retained; repeated selected library IDs still collapse once at their first position.
 Missing source metadata remains visible for review rather than dropping the track.
+
+![Fetched fifty-track Deezer snapshot with Track title, Artist and Duration mapped while Album title is not used](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-columns.png)
+
+*Earlier development interface, 22 October (0.70.2): check the suggested column mapping. Leaving Album title unused avoids requiring a copy from that album.*
 
 **Pause import** saves the fetched snapshot with the same ten-import/account limits.
 Resuming refreshes iBroadcast for matching, without fetching the provider again.
@@ -44,10 +52,6 @@ These original 22 October development captures show **Cinematic Classical** from
 URL input through a locally paused checkpoint. Automatic match counts reflect
 one library, not a provider-wide success rate. Review alternatives
 before choosing: a similar title may have a different performer, version or duration.
-
-**Public Deezer playlist URL before the explicit fetch.**
-
-![Public Deezer playlist URL before the explicit fetch](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-url.png)
 
 The [earlier development screenshot archive](Screenshot-history#development-captures--22-october-2026) contains the rest of the 0.70.2-badged fetch, matching, manual choice, pause and resume sequence. It shows progress, not final creation or ListenBrainz success.
 

@@ -29,15 +29,15 @@ The compact player stays at the bottom of the window. Its cover/queue button ope
 
 *0.80.0 compact player, shown with a sample library.*
 
-![Now playing panel with the current track, lyrics actions and two separate queue positions](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-queue.png)
-
-*0.80.0 sample library; the right-hand panel is scrolled to the queue.*
-
 ## Keeping a queue
 
 **The ordinary queue is temporary.** Reloading the page or restarting Tagcast clears it and its playback position. To keep the track list, choose **Save as playlist…** and complete the separate playlist review. This does not make the current queue or position persistent.
 
 **Play next** puts new tracks or whole albums in **Up next**, ahead of the regular queue, in the order you added them. After these entries play, Tagcast returns to the regular queue. Optional [queue synchronisation](Queue-synchronisation) is a separate, opt-in mode.
+
+![Now playing panel with the current track, lyrics actions and two separate queue positions](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-queue.png)
+
+*0.80.0 sample library; the right-hand panel is scrolled to the queue.*
 
 ## Remove individual play queue entries
 

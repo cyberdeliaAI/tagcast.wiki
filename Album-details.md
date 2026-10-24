@@ -15,6 +15,10 @@ The clickable breadcrumb follows where you opened the album, such as
 **Workspace / Tags / Emusic / album**. Return to that context with its filters,
 order, page and scroll position; direct album links fall back to **Albums**.
 
+![Tagcast 0.80.0 album page with artwork, genre chips, favourite heart, star rating, album actions and the playing track](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23-album/album-details-ananda-shankar.png)
+
+*0.80.0 album page: genre chips and + Tag sit above the playback/editing actions. The highlighted row and speaker identify the playing track.*
+
 ## Playing an album
 
 Album cards and list rows have a small **Play** button beside the compact **+**

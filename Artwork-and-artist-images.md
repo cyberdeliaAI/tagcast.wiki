@@ -20,6 +20,10 @@ Images have their own comparison and explicit **Save to iBroadcast**, separate f
 
 *Earlier interface, retained to show the separate Now/New decision and save. Current metadata-editor tabs differ.*
 
+![Artist image chooser comparing Now and New photos of Badbadnotgood with source-labelled replacement suggestions](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-image-compare.png)
+
+*Earlier development interface, 22 October: Now is the existing artist photo and New is the selected suggestion. Compare the person/band and source; selection alone does not save an image.*
+
 ## Undo and uncertain results
 
 **Artwork Undo restores a previous image only when one is available.** Album covers and artist images can have an **Undo** action in this browser's Change history. For an album whose tracks had different covers, it restores the available prior artwork per track. Tracks with no previous cover keep the new one; an artist with no previous image cannot have the new image removed through Undo. It does not restore metadata, ratings, tags or trash moves.
