@@ -33,7 +33,7 @@ them. Existing IDs, order, roles and phrases are preserved until explicitly chan
   opt-in for selections or discs whose credits differ; review every affected album.
 - **Various Artists** keeps track artists and track credits, and explicitly clears
   additional **album** artists in the review.
-- **Combine Multi-Disc Album Sets** still blocks album metadata changes; track
+- [**Combine Multi-Disc Album Sets**](Saving-and-history#combine-multi-disc-album-sets) blocks album metadata changes; track
   credit changes can proceed. Different additional album artists keep discs in
   separate displayed sets.
 - All changes use the normal before/after review, current-value checks and read-back.

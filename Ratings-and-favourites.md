@@ -2,7 +2,7 @@
 
 [Documentation home](Home)
 
-Album and artist hearts are local favourites; stars and track hearts use the native ratings described below. Playlists have their [own guide](Playlists).
+**Saved in iBroadcast:** stars, track hearts and track thumbs-down. **Saved only in Tagcast on this computer:** album hearts and album-artist hearts. Local hearts do not appear as favourites in other iBroadcast apps or on another computer. See [what is saved where](Whats-saved-where) or the separate [playlist guide](Playlists).
 
 ## Album hearts and stars
 
@@ -31,7 +31,7 @@ Track hearts also show the requested choice while saving/checking.
 
 Click the **heart** on an album track, a track search result or the player to add or remove a favourite. **Favourites → Tracks** gives you a searchable, paginated list of your liked tracks; you can play them or add them to the queue.
 
-Favourites use **iBroadcast's native track ratings**: adding sets the rating to **5**, and removing clears it to **0**. Tracks rated 5 or higher are already included. Replacing a lower nonzero rating asks for confirmation first. These changes save directly, check the displayed rating against iBroadcast and read the result back. They are separate from metadata Change history and Undo.
+Favourites use **iBroadcast's native track ratings**: adding sets the rating to **5**, and removing clears it to **0**. Tracks rated 5 or higher are already included. Replacing a lower nonzero rating asks for confirmation first. These changes save directly, check the displayed rating against iBroadcast and read the result back. They are separate from metadata Change history and have no Undo in Tagcast.
 
 ## Artist favourites
 
@@ -62,8 +62,7 @@ The sidebar has one **Favourites** shortcut, with three tabs:
 
 Each tab keeps its own search and position when switching or returning from an
 album/artist. Use a mouse or touch; keyboard users can select tabs with Left/Right
-or Home/End. Existing track and album favourite addresses still work. The former
-separate Album favourites sidebar shortcut moves into this page.
+or Home/End. Each tab keeps the same native/local storage rules shown above.
 
 ## Artist stars and sorting
 
@@ -87,7 +86,7 @@ averaging ratings from that artist's albums.
   Names break ties. There is no upload-date sort for artists.
 
 Sorting reuses the loaded album summaries; it does not download track details.
-Stars remain separate from metadata Change history and Undo.
+Stars remain separate from metadata Change history and have no Undo in Tagcast. For uncertain results, use [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
 
 ## Track thumbs-down
 

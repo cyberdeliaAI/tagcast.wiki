@@ -1,21 +1,67 @@
-# Saving and history
+# Saving, history and recovery
+
+<a id="saving-and-history"></a>
 
 [Documentation home](Home)
 
+[Save checks](#how-saving-stays-safe) · [Automatic retries](#automatic-retries) · [Unconfirmed or interrupted saves](#if-a-save-is-unconfirmed-blocked-or-interrupted) · [Multi-disc albums](#combine-multi-disc-album-sets)
+
+See [what is saved where](Whats-saved-where) for iBroadcast changes, local favourites, temporary queues and browser history.
+
 ## Overview and Change history
 
-**Overview** shows library totals, collection size, playing time, formats, uploads per year and iBroadcast's existing play counts. **Metadata health** links to albums with missing metadata or artwork. Account and iBroadcast settings are shown here too; settings such as **Combine Multi-Disc Album Sets** are changed on the iBroadcast website.
+Open [Overview](Browsing-and-discovery#overview-and-metadata-health) for library totals, metadata health and account settings. Read-only totals are separate from this browser's Change history.
 
-**Change history** stores saves and their results in this browser. Export it as JSON with **Export changes**. **Clear change history** asks for confirmation and removes the local entries, including their artwork Undo information; it does not revert saved changes in iBroadcast. Clearing is available after ongoing saves and read-back checks finish. Change history belongs to this browser and local address, so another browser or port has its own history.
+**Change history** stores saves and their results in this browser. The newest **300 iBroadcast entries** are retained across reloads; older entries drop out of the saved history. Clearing site data or changing browser/desktop profile or local port can make this history unavailable. Export a copy before clearing or switching profiles. It is not a complete iBroadcast audit log. Export it as JSON with **Export changes**. **Clear change history** asks for confirmation and removes the local entries, including their artwork Undo information; it does not revert saved changes in iBroadcast. Clearing is available after ongoing saves and read-back checks finish. Change history belongs to this browser and local address, so another browser or port has its own history.
 
 ## How saving stays safe
 
 1. The server checks your library against iBroadcast and compares every **before** value. If something changed since you loaded it, the conflicting save is blocked and you are asked to reload. If iBroadcast reports no change, the in-memory copy is used; otherwise the library is downloaded first.
-2. Artist names match existing artists by exact name first, then case-insensitively. A new name is flagged in the review and created only when you save.
+2. Artist names match existing artists by exact name first. A case-insensitive match is reused only when it identifies one artist; otherwise a new name is flagged in the review and created only when you save. Check spelling and capitalisation to avoid unwanted near-duplicates.
 3. Only changed, supported fields are sent. Saves are **not transactional**: if a request fails, later metadata requests stop, but earlier accepted changes may already have been applied.
 4. A fresh library download verifies accepted writes. Change history distinguishes confirmed saves, sent but unconfirmed changes, failures, blocked changes and requests not sent. Read-back runs in the background, shown as **Checking…**.
 
-Temporary network errors, HTTP 429 and 5xx responses are retried twice, after 2 and 6 seconds. Creating an artist is never automatically retried. Refusals are shown in the results and Change history and logged in the terminal and `~/.tagcast/tagcast.log`.
+Refusals and errors are shown in the results and Change history and logged in the terminal and `~/.tagcast/tagcast.log`. A request error stops later metadata writes. See the retry and recovery rules below before repeating a change.
+
+## Automatic retries
+
+**A retry within a running request is different from repeating a finished save.** For selected operations, temporary network errors, HTTP 429 and 5xx responses trigger at most two further attempts, after **2 and 6 seconds**. Other operations send once because an ambiguous response could otherwise duplicate an action or overwrite a newer state.
+
+| Operation | Temporary-error retry behaviour in 0.80.0 |
+| --- | --- |
+| Normal album/track metadata edits, including reviewed metadata Cleanup | Up to two retries. Creating a missing artist name is a separate request and is **not** retried. |
+| Track hearts/dislikes and album stars | Up to two retries. **Artist stars are not retried.** Local album/artist hearts make no iBroadcast write. |
+| Applying/restoring album covers or artist images | The artwork-assignment request can retry. This does not promise that every image download or upload is repeated. |
+| Full playlist replacement after unticking tracks in **Edit playlist…** | Up to two retries. |
+| Playlist creation, append, deletion, name/description-only edits, cover changes, folder operations, reordering and removal of one position | No automatic temporary-error retry. |
+| Lyrics saves and lyrics-file import saves; tag operations; trash moves; play reporting | No automatic temporary-error retry. |
+
+After an operation finishes with an uncertain result, Tagcast does not schedule it to run again by itself. **Do not immediately repeat it manually.** Read the result and inspect the current library first. A new review is required for any further change. These transport rules are separate from refreshing an expired sign-in.
+
+## If a save is unconfirmed, blocked or interrupted
+
+Keep the result or export the available history/report. Already accepted changes are not rolled back when a later request fails.
+
+| Displayed result | What it means | Next safe action |
+| --- | --- | --- |
+| **Saved** / a workflow's confirmed result | The read-back matched the intended change. | Continue; remember that each entry in a multi-record job has its own result. |
+| **Checking…**, **Checking saves…**, or **Sent / checking** | A request was accepted and confirmation is still running. | Leave the check to finish. Do not start another copy of the action. Large-library checks can take time. |
+| **Not confirmed**, unconfirmed or sent-but-unverified | The returned library did not confirm every intended value, or the check was interrupted. | Inspect the current value in iBroadcast. Use **Reload library**; if it still looks stale, use **Download everything again** in the connected dialog. Reopen the album/playlist to compare what actually changed before preparing anything else. |
+| **Failed** | A request was refused or ended with an error. A network failure can still leave its effect uncertain. | Read the error and check current values before retrying. Earlier entries may already be saved; later metadata requests stop. |
+| **Not sent** or blocked by changed data | That entry was not sent. The earlier review may no longer match the library. | Reload, inspect the affected entries and prepare a fresh review of only what remains. |
+| **Not sent · setting** | The iBroadcast multi-disc setting blocked an album change. | Follow [Combine Multi-Disc Album Sets](#combine-multi-disc-album-sets), reload, then review the remaining album changes. Track changes may already have succeeded. |
+| Kept, skipped, unchanged or not selected | The workflow deliberately left that entry alone. | No recovery write is needed. |
+
+For normal metadata results, **Review the rest again →** includes failed, not-sent and setting-blocked records. It excludes confirmed and unconfirmed records. Inspect failed records first, then recheck the new before/after review; the save still validates current values. The button is not a general resume for lyrics, playlists, tags or trash.
+
+Workflow-specific recovery remains important:
+
+- [Metadata Cleanup](Metadata-cleanup) and [library-wide duplicate processing](Trash-and-duplicates#review-suggested-copies-across-the-library) keep account-specific reports. Resume explicitly; **Check outstanding and continue** checks interrupted intent before continuing. It does not automatically resend an uncertain request.
+- [Selected-album or track trash](Trash-and-duplicates) stops later batches on errors or close. Inspect Change history and iBroadcast's trash before selecting tracks again.
+- [Playlist creation and imports](Importing-playlists) must be checked in **Playlists** before recreating anything. An uncertain saved import checkpoint is retained for checking, not for resending.
+- [Lyrics file import](Importing-lyrics) keeps per-track results while open. Confirmed tracks stay changed; later tracks can be unsent. Reopen a fresh review only after checking the actual lyrics.
+- [Tags](Tags), [playlist edits](Playlists) and [artwork](Artwork-and-artist-images) have their own result checks. No global Undo reverses a partial job.
+
 
 Artwork has its own comparison and explicit save. The current artwork is checked before uploading and applying the new image, then read back. Album covers apply to active tracks; Undo retains previous artwork IDs per track and restores the available previous images.
 
@@ -37,7 +83,7 @@ Tagcast caches library metadata locally and sends compact album summaries to the
 
 Each library load checks iBroadcast's `lastmodified` value. If it matches, Tagcast uses memory or `~/.tagcast/library-cache.json.gz`; otherwise it downloads the library. The cache is tied to your account and the multi-disc setting, contains library metadata rather than account details, and is deleted on Disconnect.
 
-As an example, a tested library of roughly **286,000 tracks** required a full download of about **92 MB**, taking **20–30 seconds**, while a cached restart took about **2 seconds**. The browser received about **5 MB** of summaries for 18,000 albums. These are example measurements, not guaranteed timings; network, computer and library size affect them. Read-back after a save needs a full download, and the server held roughly **750 MB** in memory for this library.
+As an earlier example measurement (not a new 0.80.0 benchmark), a tested library of roughly **286,000 tracks** required a full download of about **92 MB**, taking **20–30 seconds**, while a cached restart took about **2 seconds**. The browser received about **5 MB** of summaries for 18,000 albums. These are example measurements, not guaranteed timings; network, computer and library size affect them. Read-back after a save needs a full download, and the server held roughly **750 MB** in memory for this library.
 
 ## Limits
 
@@ -47,7 +93,7 @@ An artist name change assigns an existing artist or creates a new one; it does n
 
 ## Subtle activity feedback
 
-Reviewed actions now show a small moving bar beside their status text while
+Reviewed actions show a small moving bar beside their status text while
 working. It is deliberately smaller than the library-loading banner. This includes
 selected-album trash, Cleanup and duplicate-copy processing, metadata and artwork
 saves, tag operations, CSV playlist import, and playlist/folder saves.
@@ -58,8 +104,4 @@ the current request and its read-back finish. After a metadata or image dialog
 closes, **Checking saves…** shows the same activity cue until background read-back
 finishes. Finished/error messages stay readable with the animation stopped.
 
-No percentage is invented and no extra requests or polling are introduced. Reduced
-motion preferences use a still indicator. Review, stop/resume, partial-result
-handling, playback and the queue keep their existing behavior.
-
-Available in Tagcast 0.70.2.
+Reduced-motion preferences use a still indicator. The status text remains available when the animation stops; the indicator is not a percentage or a completion confirmation.

@@ -4,7 +4,7 @@
 
 Use this when a compilation should appear under **Various Artists**, while its individual tracks keep their own performers. For an intentional collaboration between named album artists, keep the [separate artist credits](Artists-and-credits) instead.
 
-The screenshots below illustrate Tagcast 0.80.0. They were supplied by the project author; the final album-header total was adjusted for this example.
+These illustrative screenshots show Tagcast 0.80.0. Uploads were still completing during the original session, so library totals and the final image’s track-table total differ; its album-header total was adjusted for this example. Changing the album artist does not add or remove tracks. Check the artist fields in this walkthrough, not differences between the displayed counts.
 
 ## 1. Check the album and its discs
 
@@ -24,7 +24,7 @@ Choose **Edit** and stay on the **Edit album** tab. The primary **Album artist**
 
 Tick **Various Artists** beneath **Album artist**. Tagcast uses iBroadcast's native Various Artists identity, rather than creating an ordinary artist with that name.
 
-**This choice clears additional album artists in the before/after review. Individual track artists and track credits stay unchanged.** In 0.80.0, the additional album artist rows can still remain visible in the editor after ticking the box. You do not need to remove those rows manually: check the proposed **Empty** value in the next step. The annotated Remove button is not an extra required step.
+**This choice clears additional album artists in the before/after review. Individual track artists and track credits stay unchanged.** In 0.80.0, the additional album artist rows can still remain visible in the editor after ticking the box. You do not need to remove those rows manually: check the proposed **Empty** value in the next step. The lower red arrow points to **Remove**, which is **not needed for this procedure**. Leave those controls alone and continue to Review.
 
 Untick the checkbox to enter a named album artist again. When editing a selection within one album artist, enable **Change Album artist** first.
 
@@ -44,7 +44,7 @@ Return to the editor if the review contains an unexpected change. Nothing has be
 
 ## 5. Save and check the result
 
-Choose **Save to iBroadcast** and wait for the read-back result. Each disc is saved separately; check any partial, blocked or unconfirmed result before proceeding. Tagcast does not automatically retry an uncertain write.
+Choose **Save N records to iBroadcast** and wait for the read-back result; the number reflects the records in your review. Each disc is saved separately. Metadata requests can retry temporary errors while the save is running; this is different from repeating a finished, unconfirmed save. For partial, blocked or unconfirmed results, follow [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted) before doing anything again.
 
 The album heading now shows **Various Artists**. Individual performers remain on their tracks. This changes the iBroadcast library metadata; it does not edit your local MP3 or FLAC files.
 

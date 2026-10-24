@@ -4,6 +4,10 @@
 
 Use Cleanup for explicitly reviewed label changes across the library. It remains separate from normal one-album metadata editing.
 
+**Before album-artist cleanup:** turn off **Combine Multi-Disc Album Sets** in iBroadcast and reload Tagcast. [Why this matters](Saving-and-history#combine-multi-disc-album-sets). This restriction concerns album-artist writes; it is not a blanket ban on genre/track cleanup.
+
+A preview makes no changes. Review the selected albums and approve processing explicitly. Jobs are not transactional and have no automatic batch Undo. Export the report and read [recovery guidance](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted) before resuming an interrupted job.
+
 ## Batch metadata cleanup
 
 Open **Overview → Metadata health → Clean up metadata…**, or use the shortcut
@@ -14,9 +18,7 @@ its replacements, one per line, without guessing slash or comma separators.
 **Remove this label from matching tracks** explicitly removes only that label,
 preserving other genres or clearing the genre when it was the only one. Exclude
 albums, then approve and start. Changes are saved to iBroadcast in checked batches,
-with progress, stop/resume and a downloadable before/after report. Additional track
-artists are included in browsing, search and player links. Album cards use a compact
-queue `+` in their aligned information row.
+with progress, stop/resume and a downloadable before/after report.
 
 Semicolon cleanup splits only `;`; slashes, commas and ampersands are kept. Each
 batch contains at most **200 tracks from 20 displayed albums** and is read back
@@ -46,10 +48,7 @@ results. Stop/resume and JSON report export remain available; progress counts di
 records, while the selection shows affected tracks. No normal metadata History or
 automatic batch Undo is added.
 
-**Album artist cleanup in progress:** original screenshot supplied on 18 October
-2026, showing an approved run. Confirmed discs have been read back; **Sent / checking**
-discs are still awaiting confirmation. The capture shows the source build used
-to prepare 0.70.0.
+**Earlier-interface example (0.70.0 development build, 18 October 2026):** an approved album-artist cleanup run. Confirmed discs have been read back; **Sent / checking** discs are still awaiting confirmation.
 
 ![Album artist cleanup running with separate primary and additional names and checked disc progress](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/cleanup-album-artists-running.png)
 
@@ -57,10 +56,9 @@ The iBroadcast **Show Additional Artists and Composers** display option may rema
 off. It does not remove saved credits or gate Tagcast's native reads. New names
 split from the primary field use the **Artist** role, which iBroadcast treats as
 another main artist even with additional roles hidden. Other roles, such as
-Composer, may be hidden in iBroadcast while remaining available in Tagcast. See
-the [official explanation](https://news.ibroadcast.com/?page=1).
+Composer, may be hidden in iBroadcast while remaining available in Tagcast.
 
-**Combine Multi-Disc Album Sets must be disabled in iBroadcast.** Tagcast checks
+**For album-artist cleanup, Combine Multi-Disc Album Sets must be disabled in iBroadcast.** Tagcast checks
 this setting, complete active disc membership, album identity and artist names/IDs
 before writing. Batches affect at most **200 tracks / 20 displayed albums**; a
 native disc over 200 tracks must be edited individually. Invalid names, duplicate

@@ -6,7 +6,7 @@ Edit one album, all discs of one set, or a selection within one album artist. Su
 
 1. Open an album and choose **Edit**. Edit its title, album artist, release year or disc number, and genres or composers for its tracks. Individual tracks can also have their own title, artist, year, track number, genres and composers.
 2. Use the online suggestions beside the form if helpful. Click a year or genre to fill the form, Shift-click a genre to add it, or choose **Use all** for the suggested genres. Suggestions do not save anything by themselves.
-3. **Review** the before/after values, then choose **Save to iBroadcast**. Tagcast checks the existing values first and downloads the library again to confirm accepted writes. Change history shows the progress and result.
+3. Choose **Review draft →**, inspect the before/after values, then choose **Save N records to iBroadcast**. Tagcast checks the existing values first and downloads the library again to confirm accepted writes. Change history shows the progress and result.
 
 To edit several albums, open **one album artist**, tick their album cards and edit the selection. Only the fields you enable are changed. Album year changes leave track years alone unless you tick **Also apply the release year to tracks**; individual track edits take precedence over album-wide edits.
 
@@ -16,7 +16,7 @@ New album and track years must be **1800–2050**; use **0** or clear the field 
 
 Genres are separate labels: the first is the main genre, and the others become additional genres. **Split** or **Split combined genres** explicitly separates labels such as `Pop;Rock`. Composers are stored as composer credits; other credits, such as featured artists, are preserved.
 
-For a compilation, follow the illustrated [Various Artists walkthrough](Various-Artists). Choosing the native Various Artists album artist also clears additional **album** artists in the review. Individual track artists and track credits stay unchanged.
+Choosing **Various Artists** also clears additional **album** artists in the review, while keeping track artists and track credits. Follow the illustrated [walkthrough](Various-Artists). Before album edits, check [Combine Multi-Disc Album Sets](Saving-and-history#combine-multi-disc-album-sets). For an incomplete save, use [recovery guidance](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
 
 ## Album and track editor tabs
 
@@ -36,7 +36,7 @@ fields and existing save scope.
 ## Choose existing artists while editing
 
 The **Album artist**, individual **Track artist**, additional artist/credit name,
-**Genres** and **Composers** fields now offer searchable lists of existing library
+**Genres** and **Composers** fields offer searchable lists of existing library
 names. Click the arrow to browse, or type part of a name to filter. Choose with the
 mouse or Up/Down and Enter; Escape closes the list and Tab continues through the
 form. A new name can still be typed normally. Selection only changes the draft;
@@ -57,7 +57,7 @@ Credit phrases keep their existing free-text field.
 
 ## Genre validation
 
-The editor, server and cleanup now use **200 characters per genre label** and
+The editor, server and cleanup use **200 characters per genre label** and
 **20 labels per track**, including the main genre. These are Tagcast's limits.
 Overlong input shows a message beside the field and stays editable; it is never
 silently shortened. Existing values can remain untouched while editing other fields.
