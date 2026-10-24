@@ -39,12 +39,9 @@ album**. It then counts as found and is marked **Linked by you**. Manual links s
 local to your account and survive **Analyse again**. Use **Change link…** or **Undo
 link** to revise a choice; undo restores the automatic analysis result.
 
-The bundled selection contains the supplied 1,001 albums from 1955–2007, with repaired
-characters, titles, artist names, swapped columns and selected release years. The
-original entry order and manual links remain intact. After updating, restart Tagcast
-and choose **Analyse again** to use the revised reference. Matching allows recognised remaster/deluxe suffixes while
-retaining live/remix distinctions. A match does not confirm that every track is
-present. See [reference cleanup and matching details](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md).
+The bundled selection covers 1,001 reference albums from 1955–2007. Matching allows recognised remaster/deluxe suffixes while retaining live/remix distinctions. A match does not prove that every track is present. Choose 24, 48 or 96 items per page. See [reference and matching details](https://github.com/cyberdeliaAI/tagcast/blob/v0.80.0/docs/1001-albums.md) for provenance and reviewed variants.
+
+Local results/links and background-text behaviour are summarised in [What is saved where](Whats-saved-where). If a match looks wrong, use **Change link…** or **Undo link**, rather than editing your album merely to satisfy the reference.
 
 <details>
 <summary><b>1001 Albums: results and choosing your edition</b></summary>

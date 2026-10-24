@@ -2,16 +2,28 @@
 
 [Documentation home](Home)
 
-Cover changes and artist images use their own comparison and explicit save, separate from metadata drafts.
-
-For covers and artist images, choose an online suggestion, existing iBroadcast artwork, your own file, a pasted image or an image URL. Compare old and new, then explicitly save the artwork. JPEG, PNG, WebP and GIF are supported, up to **15 MB**. Image URLs pointing to this computer or the local network are refused.
-
-**Artwork Undo restores a previous image when one exists.** If an artist had no image before, Undo cannot remove the new image and explains that no previous image is available. Metadata edits, favourites and trash moves do not have automatic Undo. See [how saving stays safe](Saving-and-history#how-saving-stays-safe) and [multi-disc sets](Saving-and-history#combine-multi-disc-album-sets) below.
+Images have their own comparison and explicit **Save to iBroadcast**, separate from a metadata draft. Opening a chooser or hovering over an image saves nothing.
 
 ## Choose and compare an image
 
-1. Open an album and choose **Edit**, then its cover; use **Artist image** to change an album artist image.
-2. Choose a suggestion or supply your own image. Check the old and new images in the comparison.
-3. Confirm the artwork save explicitly and wait for its result. For a multi-disc set, check the result for each disc.
+| Image to change | Where to open the chooser | Scope |
+| --- | --- | --- |
+| Album cover | Open an album, choose **Edit**, then its cover; or choose a cover suggestion in the editor. | Active tracks of that album, or every disc when editing a complete set. |
+| Artist image | Hover/focus the photo on the artist page for **Change image** / **Add image**, or use **Artist image** in a single-album editor. | That artist throughout iBroadcast. A collage display preference in iBroadcast can affect where it appears there. |
+| Playlist cover | Hover/focus the cover on a playlist page and choose **Change cover**; the action is visible on touch devices too. | Only that playlist's cover; music artwork, order and text are unchanged. |
 
-See [online sources](Online-sources), [saving and history](Saving-and-history) and the [screenshot gallery](Screenshots).
+1. Choose a suggestion, an existing iBroadcast image, or **Your own image**. Album/artist choosers offer suggestions; playlist covers use a file, pasted image or image URL.
+2. Check **Now** and **New** in the comparison. To use an image address, enter it and choose **Use**. Supported inputs are **JPEG, PNG, WebP and GIF, up to 15 MB**. Local-computer/network image URLs are refused.
+3. Confirm **Save to iBroadcast** and wait for the result. For a multi-disc set, each disc is applied and checked in sequence. A large library's verification can take longer than the image upload.
+
+![Earlier-interface artwork comparison showing the existing album cover, selected replacement and explicit Save to iBroadcast](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/artwork-compare.png)
+
+*Earlier interface, retained to show the separate Now/New decision and save. Current metadata-editor tabs differ.*
+
+## Undo and uncertain results
+
+**Artwork Undo restores a previous image only when one is available.** Album covers and artist images can have an **Undo** action in this browser's Change history. For an album whose tracks had different covers, it restores the available prior artwork per track. Tracks with no previous cover keep the new one; an artist with no previous image cannot have the new image removed through Undo. It does not restore metadata, ratings, tags or trash moves.
+
+**Playlist cover changes have no Change history entry or artwork Undo.** Compare carefully before saving. Check the current playlist if a result is uncertain rather than immediately sending another cover update.
+
+Read [save checks, retries and recovery](Saving-and-history#how-saving-stays-safe), [multi-disc sets](Saving-and-history#combine-multi-disc-album-sets) and [What is saved where](Whats-saved-where). Source keys and automatic image/metadata suggestions are explained in [Online sources](Online-sources).

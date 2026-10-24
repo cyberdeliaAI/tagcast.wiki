@@ -2,9 +2,11 @@
 
 [Documentation home](Home)
 
-This opt-in feature is separate from ordinary playback on this computer. Keep it disabled if you only need a local player.
+**Experimental interoperability.** This opt-in bridge is covered by simulated-service tests; compatibility with a particular real iBroadcast player still requires a live check and extra queue permissions. Keep it disabled if you only need local playback. If your device fails, [report the device and exact message](Troubleshooting#reporting-a-problem).
 
-## Optional queue synchronisation and remote control
+<a id="optional-queue-synchronisation-and-remote-control-1"></a>
+
+## Connect or control a queue
 
 1. Enable **Settings → Devices & queue synchronisation → Enable queue
    synchronisation and remote control**, then save.
@@ -20,17 +22,6 @@ This opt-in feature is separate from ordinary playback on this computer. Keep it
    Disabling the option closes the connection. Only one browser tab owns a bridge;
    another tab can explicitly disconnect it before taking over.
 
-The server obtains a fresh one-use WebSocket token and keeps it and OAuth tokens
-out of the frontend. It restores native `tracks`/`play_next`, retains the base
-queue for Previous and repeat, and waits five seconds between reconnect attempts.
-Library-change notifications offer a manual reload so an edit is not interrupted.
-These flows are covered by mock API/WebSocket tests and browser interaction checks;
-compatibility with a particular real iBroadcast device still requires its live
-session and the additional OAuth consent. Queue synchronisation is independent
-of optional play reporting and is off by default.
+If the connection drops, the bridge waits five seconds between reconnect attempts. Library-change notifications offer a manual reload rather than interrupting an edit. Queue synchronisation is independent of optional play reporting.
 
-See [track thumbs-down](Ratings-and-favourites#track-thumbs-down) and
-[large playlists](Playlists#large-playlists) for native track
-ratings and playback from the current playlist page. The Sound icon is separate
-from the native player volume icon; the native panel follows the selected colour
-palette where the browser supports it.
+See [playback and queue](Playback-and-queue), [what is saved where](Whats-saved-where) and [integration test limitations](Development#external-integration-validation).

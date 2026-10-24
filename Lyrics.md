@@ -6,6 +6,10 @@ Read saved lyrics, explicitly look up a track on LRCLIB, or use the separate rev
 
 ## Track lyrics
 
+[Read known text](#read-known-lyrics) · [Check an album](#check-an-album) · [Find on LRCLIB](#find-on-lrclib) · [Edit and save](#edit-and-save-lyrics)
+
+### Read known lyrics
+
 Use [album lyrics file import](Importing-lyrics#import-album-lyrics-from-lrc-or-txt-files) to add your own LRC/TXT files.
 
 **Now playing** shows ordinary lyrics from the selected track's native iBroadcast
@@ -20,6 +24,8 @@ the track title on its album page. Select it to read the text and its source in 
 separate window, without starting playback or requesting lyrics. Opening albums
 does not check every track. No label may mean that the track has not been checked
 yet; missing results and text from an older account/library are not marked.
+
+### Check an album
 
 To check an album without starting playback, choose **… → Check album lyrics** on
 its album page. Tagcast checks the loaded album/disc set one track at a time and
@@ -38,6 +44,8 @@ Navigation, library/account replacement or a request error also stop further rea
 Already-read results remain available. This action makes no LRCLIB searches and is
 not offered for playlists. Opening an album or its menu does not start a check.
 
+### Find on LRCLIB
+
 When no native text is available, **Find lyrics on LRCLIB** explicitly sends the
 track's title, performing artist and known duration to the free public service.
 Full title/version and artist must match; known durations must be within two seconds.
@@ -45,12 +53,14 @@ A missing result is kept visible, and instrumental recordings are labelled.
 LRCLIB can be disabled under **Settings → Online sources & keys**. Public results
 are cached separately on this computer in `lyrics.sqlite3`, up to 1,000 entries /
 10 MB. Found text lasts 30 days; missing results last one day. Native lyrics take
-priority over a public cached result. There is no synchronized scrolling yet.
+priority over a public cached result. There is no synchronised scrolling.
 
-In the existing album editor, choose **Edit tracks** and select a track. A separate
+### Edit and save lyrics
+
+In the album editor, choose **Edit tracks** and select a track. A separate
 **Track lyrics in iBroadcast** field
 lets you enter text. For a public result, choose **Use these lyrics** to copy it
-into that field. **Review lyrics** shows Before and After; **Save lyrics to
+into that field. **Review lyrics…** shows Before and After; **Save lyrics to
 iBroadcast** requires Premium and affects only this track's lyrics. Empty After
 explicitly removes lyrics. Other additional metadata, including unknown custom
 fields, is preserved. This save is separate from the normal metadata draft and
@@ -75,3 +85,5 @@ draft is retained and you must review the refreshed text before continuing.
 Capture examples: [Check album lyrics in More](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-menu.png),
 [completed labels](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-checked.png) and
 [the native lyrics viewer](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/lyrics-viewer.png).
+
+For service errors, see [Troubleshooting](Troubleshooting#playback-and-lyrics). Uncertain lyrics saves follow [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted); their single-send rule differs from ordinary metadata edits.

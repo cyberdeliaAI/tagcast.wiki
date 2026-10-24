@@ -6,7 +6,7 @@ Create an explicitly requested, read-only metadata snapshot from the loaded libr
 
 ## Complete library metadata exports
 
-**Settings → Export library metadata** now offers **Prepare JSON export** and
+**Settings → Export library metadata** offers **Prepare JSON export** and
 **Prepare CSV ZIP**. When the file is ready, choose its separate **Download** button.
 No Save is needed. This exports the full loaded library, regardless of the current
 search, filter or selection. Open drafts and later iBroadcast changes are excluded;
@@ -42,3 +42,5 @@ This metadata archive has no restore function; CSV playlist import is a separate
 browser-local change-history download.
 
 See the [format and completeness guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/metadata-export.md).
+
+See [what is saved where](Whats-saved-where) for the difference between a snapshot, Change history and iBroadcast data.

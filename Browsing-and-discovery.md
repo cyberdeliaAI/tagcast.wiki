@@ -2,7 +2,7 @@
 
 [Documentation home](Home)
 
-Tagcast starts on **Album artists**. Choose an artist to see their albums, or use **Albums** to browse the whole collection. Search, filter, sort, and switch between covers and a compact list. Choose **24, 50, 100 or 200 items per page**; Tracks and Favourites offer 50, 100 or 200.
+Tagcast starts on **Album artists**. Choose an artist to see their albums, or use **Albums** to browse the whole collection. Search, filter, sort, and switch between covers and a compact list. Albums and Album artists offer **24, 50, 100 or 200 items per page**; Tracks, Favourites and Recently played offer 50, 100 or 200. 1001 Albums offers 24, 48 or 96.
 
 | Page | What you can do |
 |---|---|
@@ -12,44 +12,23 @@ Tagcast starts on **Album artists**. Choose an artist to see their albums, or us
 | **Tags** | Browse custom iBroadcast labels, including empty tags. Manage assignments on albums or individual tracks, or create, rename and delete labels after review. |
 | **Release year** | Browse albums by track year, falling back to album year. Tracks without either appear under **Unknown year**. |
 | **Decades** | Choose a period such as **1980s** for a random selection of albums. **Surprise me again** gives you another selection; use the page-size control to choose how many to show. |
+| **Overview** | [Collection totals, account settings and Metadata health](#overview-and-metadata-health). This page reads information; editing a setting such as Combine Multi-Disc Album Sets happens in iBroadcast. |
 | **Tracks** | Search every track by title, artist, album or composer. Case and accents do not matter: `bjork` finds Björk. Searches return at most 1,000 results. Open a result's album or play from that track. |
 
 Track artist, composer, genre and year cards open **matching albums**, rather than a separate track list. One matching active track is enough to include an album. Multi-disc sets stay together and count as one album in these cards. Decades use the same year fallback and omit tracks with unknown years.
 
-Album filters help you find missing years, genres, covers or composers; combined genres; artists without an image; albums with only 1–2 tracks; gaps in track numbering; repeated track numbers; and named editions. **Next album** lets you work through a filtered collection.
+Use the page that matches what you know: **Albums** searches album titles/artists/genres; **Album artists** searches artists; **Tracks** searches song metadata across the library. Track results are capped at 1,000 and are not a full-library export.
+
+In **Albums → Filter and sort → Show**, choose **Missing year**, **Missing genre**, **Artist without image**, **Missing cover**, **Combined genres**, **Missing composer**, **1–2 tracks**, **Possibly incomplete**, **Duplicate tracks** or **Named editions**. **Possibly incomplete** detects gaps in stored numbering; it does not prove missing audio. **Next album** in the editor follows the filtered collection.
 
 Browser **Back** and **Forward** restore the page you came from, including its search, filters and page. Back also preserves a decade's random selection. Collection and artist totals emphasize albums, with track counts below, using existing summaries. On a narrow screen, the hamburger menu keeps navigation, connection controls and source settings accessible.
 
-In **Settings → Sidebar → Choose shortcuts and order**, hide optional shortcuts or
-move items up and down. These changes apply immediately and are remembered in this
-browser. **Album artists**, **Albums**, **Change history**, Settings and connection
-controls remain available. **Restore default sidebar** resets the layout. Hiding a
-shortcut does not disable its feature; Recently played and 1001 Albums still require
-their separate opt-in settings.
-
-The **Theme** button opens one menu with **Appearance** (Auto, Light or Dark) and **Colour**: **Forest** (the original green), **Ocean**, **Warm** and **iBroadcast inspired**. Colour and light/dark appearance are independent and remembered in this browser. The palette also applies to the sidebar, player and fullscreen Now playing. Switching colours keeps playback running and makes no library requests.
-
-The sidebar header shows **Tagcast.**, with a dot in the palette's accent colour.
-**Metadata editor & player** sits directly below the name, alongside the icon.
-The version appears in one muted colour beside **Settings** in the footer,
-with a compact original Powered by iBroadcast logo on the right.
-The account status uses regular text weight.
-**Reload library** and **Disconnect** share a row. Album artists uses a microphone,
-Genres a label and Tags a hash icon. One **Favourites** shortcut opens
-Tracks, Albums and Album artists tabs.
-
-The cassette-in-sleeve sidebar icon follows the chosen colour palette. The standalone
-app icon uses the primary blue and cream design.
+For appearance and shortcut order, see [Settings and help](Settings-and-help#appearance). The version is shown beside **Settings** at the bottom of the sidebar.
 
 In narrow windows, the **Tracks** search table scrolls horizontally so titles and
 controls remain readable. Use Tab to focus **Track search results**, then Left/Right
 to scroll; focusing a row control brings it into view. Wider windows do not add
 this extra Tab stop. Search, filtering and pagination keep their existing behaviour.
-
-Library overviews use more compact heading spacing. Genres, Tags and Release year
-cards show their labels and album/track totals without image-card whitespace;
-artist photos and Decades retain their own presentation. Search fields have visible
-keyboard focus in Light and Dark, and Forest Light secondary text is clearer.
 
 ## Album pages
 
@@ -79,8 +58,7 @@ Cleanup/edition filters and active album selections hide random playback.
 
 ## Combined browse menus
 
-**Album artists** and **Albums** each have one **Filter and sort** menu instead
-of separate dropdowns. The button shows the current filter and sorting order.
+**Album artists** and **Albums** each have a **Filter and sort** menu. The button shows the current filter and sorting order.
 Inside, **Sort** and **Show** are independent choices, each with a checkmark:
 changing the order keeps the filter, and changing the filter keeps the order.
 Search, page-size and grid/list controls remain separate.
@@ -90,11 +68,6 @@ artist groups or merged albums within the current album artist, before text sear
 opening the menu does not download tracks. **All album artists** / **All albums**
 always remains available. If a previously selected filter becomes empty after a
 library change, it stays active until you choose another filter.
-
-The former album sorts **Most tracks without genre**, **Track count · fewest first**
-and **Track count · most first** have been removed. Use **Show** for metadata and
-track-count filters. Old history states for these sorts fall back to album artist
-order. Other sort choices, including rating and Date uploaded, remain available.
 
 Use a mouse/touch, or open with Enter/Space or an arrow key. Up/Down and Home/End
 move through the menu; Enter/Space chooses an option. Escape, the close button or
@@ -112,18 +85,7 @@ See [Optional album information](Album-details#optional-album-information).
 
 ## Appearance refinements
 
-- A speaker cabinet icon opens **Sound**, distinguishing it from the native
-  player's volume icon. The native player panel follows the palette where the
-  browser supports it, while keeping its standard controls.
-- The playing track has a quiet background and a left accent stripe, rounded on
-  the left and straight on the right. The `#` heading aligns with the centre of
-  the number/play/speaker control, including double-digit track numbers.
-- Breadcrumbs use consistent spacing around every `/`.
-- Artist hearts use the shared SVG design. Artist biographies and **About this
-  album** use a wider, limited reading measure instead of filling the full page.
-
-See [artist profile implementation notes](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/artist-profiles.md)
-for local storage, API validation and testing details.
+For themes, Light/Dark/Auto appearance and sidebar layout, see [appearance settings](Settings-and-help#appearance). The playing-row speaker and highlight identify the current track; hovering/focusing rows reveals available actions without starting them.
 
 ## Clear search fields
 
@@ -143,8 +105,16 @@ stay intact. Metadata editing fields are separate from these search queries.
 The button disappears when the field is empty or unavailable and follows restored
 Back/Forward search state. Playback and the queue stay intact. Clearing makes no
 metadata writes; live searches reuse their usual local filtering or bounded search
-request. Available in Tagcast 0.70.2.
+request.
 
 ## Playlist duration and image controls
 
 See [Playlist duration and image controls](Playlists#playlist-duration-and-image-controls).
+
+## Overview and Metadata health
+
+**Overview** shows library totals, collection size, playing time, formats, uploads per year and iBroadcast's existing play counts. **Metadata health** links to albums with missing metadata/artwork and to [reviewed Cleanup](Metadata-cleanup). Account and iBroadcast settings appear here too.
+
+Overview uses iBroadcast's album totals, while the sidebar/browser counts grouped displayed albums. [Multi-disc grouping](Saving-and-history#combine-multi-disc-album-sets) explains why those counts can differ. Overview does not start a Cleanup or modify metadata by itself.
+
+For failed loads or confusing results, see [Troubleshooting](Troubleshooting).

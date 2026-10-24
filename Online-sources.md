@@ -38,4 +38,4 @@ refresh without changing its draft, playback or queue.
 
 The separate **Artist biographies** and **Album information** switches control
 TheAudioDB background texts. Source switches apply to suggestions. No music
-metadata is changed. Available in Tagcast 0.70.2.
+metadata is changed.

@@ -2,48 +2,13 @@
 
 [Documentation home](Home)
 
-Trash operations require their own review. Metadata can suggest copies; it cannot establish audio identity or sound quality.
+Trash operations require their own review. Metadata can suggest copies; it cannot establish audio identity or sound quality. Tagcast moves music to iBroadcast's trash, never permanent deletion.
+
+[One album](#move-tracks-to-trash) · [Complete albums](#move-complete-albums-to-trash) · [Library-wide suggestions](#review-suggested-copies-across-the-library) · [Interrupted results](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted)
 
 ## Move tracks to trash
 
-In **Albums**, use any filter, such as **1–2 tracks**, then tick albums in the grid
-or list and choose **Move selected albums to trash…**. Albums by different artists
-can be selected together; the same action is available on an album artist's page.
-Selections survive paging and filter changes. The selection count flags albums
-outside the current results, and **Clear** clears the whole selection.
-The review lists every album and lets you expand its tracks. Confirm once; larger selections use
-batches of up to 20 displayed albums / 500 tracks, checking complete membership
-and reading back each batch before continuing. Stop or close the review to prevent
-later batches. Changed albums or unconfirmed results stop processing. Results go
-to Change history; restarting never resumes the operation automatically. A single
-album/set above 500 tracks requires smaller track selections from its album page.
-
-To find candidate albums, open **Albums** and choose the **Duplicate tracks**
-filter. Open an album to inspect its tracks.
-
-For many albums, choose **Review suggested copies across all albums…** on that
-page. **Analyse all albums** prepares a local draft using the same format/date
-rules as **Select suggested copies**, across the entire library regardless of
-search or pagination. Opening the dialog only reads its saved report.
-
-Expand an album to compare each proposed copy with the retained copies. Uncheck
-an album or an individual proposed track to keep it. Uncertain copies stay out
-of the selection; differing titles have an explicit comparison notice. After
-reviewing, tick the approval checkbox and choose **Move selected copies to trash**.
-Tagcast processes up to 200 tracks from 20 displayed albums per batch, checks
-current metadata and retained copies before writing, and reads the results back.
-**Stop after current request** prevents later batches. Drafts and results survive
-restarts on this computer and belong to the connected account. **Check outstanding
-and continue** checks interrupted requests first; an uncertain request is never
-automatically resent. Export the full report to keep a copy, and use **Refresh album
-list** afterwards to update the displayed counts. A new analysis replaces the old
-report. Batch results use this report separately from metadata Change history.
-
-Remove unwanted duplicate copies from an album in three reviewed steps:
-
-Use **Albums → Duplicate tracks** to find albums with repeated track numbers on
-one disc, for example `1, 1, 2, 3, 4, 4`. The filter includes different titles,
-such as a plain title and a copy with added soundtrack information.
+Open an album to remove selected tracks, including unwanted copies. To find candidates, use **Albums → Filter and sort → Show → Duplicate tracks**. It detects repeated positive track numbers on one disc, such as `1, 1, 2, 3, 4, 4`, even when titles differ. Then follow these three reviewed steps:
 
 1. **Open the album and choose ⋯ → Move to trash…** **Duplicated** appears on album
    cards, list rows and tracks with repeated positive track numbers on the same
@@ -113,8 +78,7 @@ rows below were chosen by the user, not by an automatic suggestion.
 **Move N tracks to the trash** sends the change; **Keep them** closes the review.
 
 **Automatic suggestions — earlier interface.** This retained BOF Anna example
-shows upload groups and four suggested copies selected for review. The contributor
-has already finished automatic duplicate cleanup, so the earlier capture is kept.
+shows upload groups and four suggested copies selected for review. The earlier interface is retained to illustrate the suggestion controls; it is not a new live run.
 
 ![Earlier-interface duplicate selection showing upload-date groups and Select suggested copies on BOF Anna](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/duplicate-tracks-upload-suggestions.png)
 
@@ -125,3 +89,43 @@ review and confirmation steps remain the same.
 ![Earlier-interface review of fourteen selected tracks with Keep them and the final Move tracks to trash button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/duplicate-tracks-review.png)
 
 </details>
+
+## Move complete albums to trash
+
+In **Albums**, use any filter, such as **1–2 tracks**, then tick albums in the grid
+or list and choose **Move selected albums to trash…**. Albums by different artists
+can be selected together; the same action is available on an album artist's page.
+Selections survive paging and filter changes. The selection count flags albums
+outside the current results, and **Clear** clears the whole selection.
+The review lists every album and lets you expand its tracks. Confirm once; larger selections use
+batches of up to 20 displayed albums / 500 tracks, checking complete membership
+and reading back each batch before continuing. Stop or close the review to prevent
+later batches. Changed albums or unconfirmed results stop processing. Results go
+to Change history; restarting never resumes the operation automatically. A single
+album/set above 500 tracks requires smaller track selections from its album page.
+
+
+## Review suggested copies across the library
+
+To find candidate albums, open **Albums** and choose the **Duplicate tracks**
+filter. Open an album to inspect its tracks.
+
+For many albums, choose **Review suggested copies across all albums…** on that
+page. **Analyse all albums** prepares a local draft using the same format/date
+rules as **Select suggested copies**, across the entire library regardless of
+search or pagination. Opening the dialog only reads its saved report.
+
+Expand an album to compare each proposed copy with the retained copies. Uncheck
+an album or an individual proposed track to keep it. Uncertain copies stay out
+of the selection; differing titles have an explicit comparison notice. After
+reviewing, tick the approval checkbox and choose **Move selected copies to trash**.
+Tagcast processes up to 200 tracks from 20 displayed albums per batch, checks
+current metadata and retained copies before writing, and reads the results back.
+**Stop after current request** prevents later batches. Drafts and results survive
+restarts on this computer and belong to the connected account. **Check outstanding
+and continue** checks interrupted requests first; an uncertain request is never
+automatically resent. Export the full report to keep a copy, and use **Refresh album
+list** afterwards to update the displayed counts. A new analysis replaces the old
+report. Batch results use this report separately from metadata Change history.
+
+For uncertain results, use [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted). Keep the workflow's report; it is not an automatic Undo or proof that an interrupted request failed.

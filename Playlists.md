@@ -2,7 +2,9 @@
 
 [Documentation home](Home)
 
-Play, organise and edit your iBroadcast playlists. For new imports, see [CSV files](Importing-playlists) or [public Deezer and ListenBrainz URLs](Importing-public-playlists).
+Play, organise and edit your iBroadcast playlists. For imports, see [CSV and matching](Importing-playlists) or [public Deezer/ListenBrainz URLs](Importing-public-playlists).
+
+[Browse](#playlist-list-view-and-text-only-edits) · [Play/shuffle](#shuffle-playlist) · [Edit tracks or text](#choose-the-right-edit) · [Remove one position](#search-and-remove-playlist-positions) · [Reorder](#playlist-order) · [Folders/covers](#playlist-covers-and-folders) · [Large playlists](#large-playlists)
 
 **Playlists** lists your editable iBroadcast playlists. Open one to play from its
 first track or any selected position, rename it or uncheck tracks in an edit.
@@ -23,16 +25,27 @@ in your library and the current play queue keeps running. System playlists and
 folders are protected; a changed name or track list requires a new review. Deletion
 is read back, cannot be undone in Tagcast and is never retried automatically.
 
+## Choose the right edit
+
+| Goal | Control | What is saved |
+| --- | --- | --- |
+| Change only name/description | **Edit playlist…**, leaving all tracks checked | Changed text fields only; every stored position and cover stays intact. |
+| Remove several chosen tracks | Untick tracks in **Edit playlist…**, then review | A full replacement list, preserving the order of retained choices. Up to 10,000 tracks. |
+| Remove one occurrence | The row's **×** beside its **+** menu | Only that stored position; repeated copies and unavailable positions elsewhere are retained. |
+| Change order without adding/removing | **Reorder tracks…** | The complete stored permutation, including repeated/unavailable positions. |
+
+All routes require review, current-data checks and read-back. Their [retry rules differ](Saving-and-history#automatic-retries): a full replacement can retry temporary errors; text-only, single-row and reorder writes do not. After any final uncertain result, inspect the current playlist before a new review.
+
 ## Playlist list view and text-only edits
 
-The playlist catalogue and folders offer **Cards** and **List** view buttons.
+The playlist catalogue and folders offer card/list icon buttons (accessible labels **Show playlist cards** and **Show playlist list**).
 This browser remembers the choice independently of album layout. List rows show a
 small cover, name, active track count and total duration. Folder rows count playlist
 references instead of tracks. Unavailable tracks and missing duration are labelled.
 Switching uses the current page; the totals come from the already-loaded library.
-It adds no iBroadcast requests and preserves playback, search and pagination.
+The view choice keeps search and pagination.
 
-Opening, searching and paging playlists or folders now use the loaded account
+Opening, searching and paging playlists or folders use the loaded account
 library, without a remote status check on each visit. Destination choices share
 the same copy. **Reload library** retrieves changes made in another app; Tagcast's
 existing save read-backs also refresh this copy. An older cache without playlists
@@ -48,68 +61,11 @@ No changes means no write. Returning to Edit review preserves typed text and cho
 Unchecking a track still prepares the existing full replacement, with its ordered
 track review and 10,000-track limit. Both routes check the current playlist first
 and read back afterwards. Name and description are verified explicitly; uncertain
-writes are not automatically repeated. This does not establish a cause for the
-separately reported iBroadcast artwork/sharing errors.
+results need inspection before a new review. Full-content replacement can retry temporary failures while its request runs; text-only writes do not. See [automatic retries and recovery](Saving-and-history#automatic-retries).
 
-The supplied [266-track replacement review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-replacement-review.png)
-illustrates the membership replacement route. It is not an example of a text-only
-name or description review.
+This earlier-interface [266-track replacement review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-replacement-review.png)
+shows the ordered review after unticking tracks, rather than a name/description-only review.
 
-## Playlist covers and folders
-
-**Playlists** now shows native covers and playlist folders. Open a folder to browse
-its contents; **← Playlists** returns to the root. Search from the root also finds
-playlists inside folders. Folder pages show up to 100 references at a time.
-
-- **Create folder…** asks for a name, then presents a review. Confirm explicitly
-  to create an empty folder in iBroadcast.
-- **Rename folder…** changes the name and optional description after review.
-- **Add playlists or folders…** offers searchable, paginated existing choices.
-  Select up to 100 references per review, including nested folders. A folder cannot
-  be placed inside itself or a parent folder.
-- **Remove from folder…** removes only that reference. The playlist and its music
-  remain available. Other folder references retain their order.
-- **Delete empty folder…** is available only after the folder is empty and has
-  been removed from its parent folders. It never deletes member playlists or music.
-
-To change a playlist cover, open that playlist and use the cover image control.
-Use an image file or image URL, compare **Now** and **New**, then choose **Save to
-iBroadcast**. The image uses the existing format/size validation. Only the playlist's
-artwork ID is changed; track/album artwork, track order, playback and metadata
-Change history are preserved. Covers appear on playlist cards and in their headers.
-
-Folder and cover writes check the reviewed account, session and current native
-playlist definition before sending, then read back the result. An uncertain
-mutation is never automatically repeated; check Playlists before trying again.
-System playlists remain protected, and folders are excluded from track destination
-choices. CSV playlist import is described below.
-
-Changing a cover sends one artwork-only playlist update, regardless of playlist
-length. The dialog then waits for verification through a fresh full-library download.
-For a large iBroadcast library, this check can take much longer than the image
-upload. It does not upload a cover for each playlist track. If the library changed
-elsewhere, a pre-save check can also need a full download. Tagcast 0.70.2
-shows [compact activity feedback](Saving-and-history#subtle-activity-feedback)
-while saving/checking; this does not shorten the verification itself.
-
-![Compare the current and new playlist cover](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-cover-compare.png)
-
-## Large playlists
-
-Existing playlists with **more than 10,000 tracks** can now be opened and browsed,
-**100 tracks per page**. Only the current page's details and track IDs are sent to
-the browser. The button says **Play this page**: it queues that page, or starts
-from the selected row within it, without loading the whole playlist.
-
-You can still append an album, individual tracks or the current queue after review,
-and delete the playlist definition after review. Tagcast checks the complete stored
-playlist against a compact snapshot before either action; changes made elsewhere
-require a new review. Deleting a playlist never deletes its music.
-
-Creating/appending a submitted list and full-content replacement remain limited to
-**10,000 tracks per operation**. Full-content editing is disabled for oversized
-playlists; use iBroadcast for that. This is a Tagcast write/UI boundary, not an
-inferred iBroadcast playlist-size limit.
 
 ## Shuffle playlist
 
@@ -129,11 +85,12 @@ Track metadata is read in the existing bounded batches. Stop, a newer Play or
 Shuffle choice, library replacement or a connection change cancels a pending
 load; failed loads retain the previous audio and queue. Remote controllers use
 the connected device controls. No native playlist definition or metadata is saved.
-Available in Tagcast 0.70.2.
+
+
 
 ## Playlist playback marker
 
-Tagcast 0.70.2 marks the playing track in playlist lists with the
+Tagcast marks the playing track in playlist lists with the
 same quiet background, left accent stripe and speaker icon as album tracks. The
 playlist position becomes Play on hover or keyboard focus, and the speaker while
 playing. The marker follows track changes, pause, resume and stopping, including
@@ -141,7 +98,8 @@ when returning to a playlist during playback or browsing a large playlist page.
 Numbering remains the position in the playlist, not the track number on its album.
 
 This uses the existing player and loaded row IDs, without extra library requests,
-metadata writes or replacing the queue when opening a list. Available in Tagcast 0.70.2.
+metadata writes or replacing the queue when opening a list.
+
 
 ## Search and remove playlist positions
 
@@ -168,6 +126,7 @@ permutation; **Cancel** discards the local moves, independently of the search.
 Capture examples: [search at original position 33](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-search-results.png)
 and [single-occurrence removal review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-remove-review.png).
 
+
 ## Playlist order
 
 Open a playlist and choose **Reorder tracks…**. Drag a handle to the insertion line
@@ -185,11 +144,69 @@ repeated automatically: close and reload the playlist before preparing another
 change. Reordering is available for user playlists with 2–10,000 saved positions;
 folders and iBroadcast-managed lists are excluded.
 
-The supplied follow-up sequence shows [original order](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-original.png),
+Earlier-interface examples show [original order](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-original.png),
 [an unsaved move](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-moved.png),
 [the checking phase](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-checking.png) and
 [the resulting playlist](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-result.png). The checking capture
 alone is not a success confirmation; the later detail view shows the new first track.
+
+
+## Playlist covers and folders
+
+**Playlists** shows native covers and playlist folders. Open a folder to browse
+its contents; **← Playlists** returns to the root. Search from the root also finds
+playlists inside folders. Folder pages show up to 100 references at a time.
+
+- **Create folder…** asks for a name, then presents a review. Confirm explicitly
+  to create an empty folder in iBroadcast.
+- **Rename folder…** changes the name and optional description after review.
+- **Add playlists or folders…** offers searchable, paginated existing choices.
+  Select up to 100 references per review, including nested folders. A folder cannot
+  be placed inside itself or a parent folder.
+- **Remove from folder…** removes only that reference. The playlist and its music
+  remain available. Other folder references retain their order.
+- **Delete empty folder…** is available only after the folder is empty and has
+  been removed from its parent folders. It never deletes member playlists or music.
+
+To change a playlist cover, open that playlist and use the cover image control.
+Use an image file or image URL, compare **Now** and **New**, then choose **Save to
+iBroadcast**. The image uses the existing format/size validation. Only the playlist's
+artwork ID is changed; track/album artwork, track order, playback and metadata
+Change history are preserved. Covers appear on playlist cards and in their headers.
+
+Folder and cover writes check the reviewed account, session and current native
+playlist definition before sending, then read back the result. An uncertain
+mutation is never automatically repeated; check Playlists before trying again.
+System playlists remain protected, and folders are excluded from track destination
+choices. See [CSV playlist import](Importing-playlists) for the separate importer.
+
+Changing a cover sends one artwork-only playlist update, regardless of playlist
+length. The dialog then waits for verification through a fresh full-library download.
+For a large iBroadcast library, this check can take much longer than the image
+upload. It does not upload a cover for each playlist track. If the library changed
+elsewhere, a pre-save check can also need a full download. The dialog shows [compact activity feedback](Saving-and-history#subtle-activity-feedback)
+while saving/checking; this does not shorten the verification itself.
+
+![Compare the current and new playlist cover](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-cover-compare.png)
+
+
+## Large playlists
+
+Existing playlists with **more than 10,000 tracks** can be opened and browsed,
+**100 tracks per page**. Only the current page's details and track IDs are sent to
+the browser. The button says **Play this page**: it queues that page, or starts
+from the selected row within it, without loading the whole playlist.
+
+You can still append an album, individual tracks or the current queue after review,
+and delete the playlist definition after review. Tagcast checks the complete stored
+playlist against a compact snapshot before either action; changes made elsewhere
+require a new review. Deleting a playlist never deletes its music.
+
+Creating/appending a submitted list and full-content replacement remain limited to
+**10,000 tracks per operation**. Full-content editing is disabled for oversized
+playlists; use iBroadcast for that. This is a Tagcast write/UI boundary, not an
+inferred iBroadcast playlist-size limit.
+
 
 ## Playlist duration and image controls
 
@@ -205,15 +222,7 @@ already-loaded library and adds no iBroadcast requests. Missing durations are
 reported separately; a partial known time is labelled **known**.
 
 Hover the playlist cover or focus it with the keyboard to choose **Change cover**.
-This replaces the separate toolbar button and opens the same comparison and
-explicit save. The action remains visible on touch devices, including when there
+This opens the cover comparison and explicit save. The action remains visible on touch devices, including when there
 is no cover yet. Playlist folders keep their existing folder display.
 
-Album artist cards and the artist-page photo now use squares with slightly rounded
-corners. Overview cards retain their size and spacing and only open the artist's
-albums; they have no image-editing overlay. The artist-page photo is larger
-(160 pixels on desktop, 96 on narrow screens). Hover/focus that photo to choose
-**Change image** or **Add image**; touch devices show the action persistently.
-The repeated album/track counts beside the photo have been removed; the album
-count stays above the album list. The same artwork comparison still explains
-that an artist image changes everywhere in iBroadcast; nothing saves just by hovering.
+For album/artist images and the difference in artwork Undo support, see [Artwork and artist images](Artwork-and-artist-images). Playlist cover changes have no Change history entry and no artwork Undo. For an incomplete result, see [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).

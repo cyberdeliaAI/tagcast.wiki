@@ -2,83 +2,108 @@
 
 [Documentation home](Home)
 
-## Interface and playback settings
+Open **Settings** at the bottom of the sidebar. On a narrow screen, open the navigation menu first. The table follows the dialog's order.
 
-**Settings → Interface → Now playing view** chooses **Fullscreen** or **In app
-window**. Fullscreen is the default. The choice is remembered in this browser or
-desktop profile and applies the next time you open the expanded player. Both
-views keep the same audio and queue. See [Now playing](Playback-and-queue#fullscreen-now-playing).
+| Section | Main controls | When changes apply |
+| --- | --- | --- |
+| [Interface](#interface) | Banner, compact-player information, Now playing view | Immediately; remembered in this browser/profile. View mode applies on next opening. |
+| [Sidebar](#sidebar) | Show/hide shortcuts and order | Immediately; remembered here. |
+| [Export library metadata](#export-library-metadata) | Prepare JSON or CSV ZIP, then Download | Explicit action; no Settings Save needed. |
+| [Change history](#change-history) | Export changes | Explicit download; no Settings Save needed. |
+| [Community](#community) | Reddit link | Opens externally. |
+| [Playback](#playback) | Quality and play reporting | **Save**; quality applies to the next track. |
+| [Devices & queue synchronisation](#devices--queue-synchronisation) | Enable remote control and Reconnect iBroadcast | **Save** the switch, then reconnect/approve separately. |
+| [Discovery](#discovery) | Enable 1001 Albums | **Save**, then start analysis explicitly. |
+| [Artist biographies](#artist-biographies) | Optional TheAudioDB artist text | **Save**. |
+| [Album information](#album-information) | Optional TheAudioDB album text | **Save**. |
+| [Online sources & keys](#online-sources--keys) | Source selection, keys, automatic editor lookup | **Save**. A key's **Remove** action also submits the form's current server settings. |
+| [Tagcast updates](#tagcast-updates) | Automatic checks, manual Check for updates | **Save** the automatic switch; manual check is explicit. |
 
-**Settings** in the sidebar contains playback recording, online sources and keys,
-automatic lookups and Tagcast update checks. Use the **×** at the right of the
-library information banner to hide it. This preference is remembered in the
-current browser. Restore it through **Settings → Interface → Show library information
-banner**. Hiding this banner does not hide save errors or review warnings, and
-changing these preferences does not restart the player.
+Playback and server-backed sections need the Tagcast server. **Cancel** does not undo Interface/Sidebar changes already applied immediately. These local display choices do not change playback quality or save music metadata. See [What is saved where](Whats-saved-where) for their storage scope.
 
-**Settings → Interface** also lets you show or hide **file format and stream quality**
-and **track artists** in the compact player. Both are shown by default. These choices
-apply immediately and are remembered in the current browser. The title, album artist
-and album stay visible; track and album pages and fullscreen Now playing keep their
-information. Hiding the quality label does not change the streaming quality.
+<a id="interface-and-playback-settings"></a>
+
+## Interface
+
+- Hide the library information banner with its **×**; restore it using **Show library information banner**. Save errors and review warnings remain visible.
+- **Show file format and stream quality in the compact player** and **Show track artists in the compact player** are enabled by default. Hiding a label does not change the stream or remove information from track/album pages or expanded Now playing.
+- **Now playing view → Fullscreen** (default) or **In app window** chooses how the expanded player opens next time. Both keep the same audio and queue. The desktop **View → Toggle Full Screen** command is independent. See [Now playing](Playback-and-queue#fullscreen-now-playing).
+
+<a id="appearance-and-sidebar"></a>
+
+## Sidebar
+
+Expand **Choose shortcuts and order** to hide optional shortcuts or move them up/down. **Album artists**, **Albums**, **Change history**, Settings and connection controls remain available. **Restore default sidebar** resets the arrangement. Hiding a shortcut does not disable its feature; Recently played and 1001 Albums also need their separate switches.
+
+## Appearance
+
+The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm** and **iBroadcast inspired** choose the palette. Opening the menu alone changes nothing; Escape or clicking outside closes it. These choices are remembered in this browser/profile and keep the current audio playing.
+
+<a id="complete-library-metadata-exports"></a>
+
+## Export library metadata
+
+Choose optional included data, then **Prepare JSON export** or **Prepare CSV ZIP**. When ready, choose **Download**. It exports the complete loaded library rather than filtered results, excludes audio/images and has no restore function. See [the export guide](Exporting-library-metadata).
+
+## Change history
+
+**Export changes ↓** downloads this browser's history as JSON and is disabled when empty. The same export is available inside Change history. It is separate from a library metadata export and does not change iBroadcast. Read [history limits and recovery](Saving-and-history#overview-and-change-history).
 
 ## Community
 
-Join [r/Tagcast on Reddit](https://www.reddit.com/r/Tagcast/) for questions, ideas
-and discussions with other listeners. Report bugs through
-[GitHub Issues](https://github.com/cyberdeliaAI/tagcast/issues).
-The Reddit link is also available under **Settings → Community** in Tagcast 0.75.0.
-It opens externally without saving preferences or changing playback.
+**Join r/Tagcast on Reddit ↗** opens [r/Tagcast](https://www.reddit.com/r/Tagcast/) for questions, ideas and discussion. Report reproducible problems through [GitHub Issues](https://github.com/cyberdeliaAI/tagcast/issues).
+
+## Playback
+
+**Streaming quality** offers MP3 bitrates or **Original file (Premium)**. Known free accounts see their MP3 128 kbps quality instead of Premium choices. A new quality applies to the next track; file format and streaming quality are separate.
+
+**Record played tracks in iBroadcast** is off by default. When enabled and saved, Tagcast reports a track after more than ten seconds of actual listening and shows **Recently played** in the sidebar. See [play reporting](Playback-and-queue#play-reporting) and [streaming quality](Playback-and-queue#streaming-quality-and-track-display).
+
+## Devices & queue synchronisation
+
+**Enable queue synchronisation and remote control** is off by default. Save first, then use **Reconnect iBroadcast** to approve queue permissions. **Devices** controls connection or remote-device choice; enabling the setting alone does not start local playback. Read the [experimental remote-control guide](Queue-synchronisation) before using it.
+
+## Discovery
+
+**Enable 1001 Albums** shows its optional sidebar page after Save. Use **Open 1001 Albums**, then **Analyse my library** when you choose. Saving this switch does not start an analysis. Bundled album background texts remain available even with the discovery page disabled. See [1001 Albums](1001-Albums).
+
+## Artist biographies
+
+**Show artist biographies from TheAudioDB** is off by default. After Save, visiting an artist can fetch missing/outdated English text. It sends that artist name, not a library scan. See [artist pages](Artist-profiles#optional-artist-biographies).
+
+## Album information
+
+**Show album information from TheAudioDB** is off by default. After Save, a visited album can use its artist/full title for a strict lookup. Available local 1001 Albums text takes priority without contacting TheAudioDB for that album. See [album information](Album-details#optional-album-information).
+
+<a id="choose-online-sources"></a>
+
+## Online sources & keys
+
+Select the providers used for metadata, image and lyrics suggestions. A selected source requiring a key stays unavailable until a key is provided. Disabling a source keeps its saved/environment key. **Remove** deletes a saved key separately from unchecking the source; because it submits the current server-settings form, review other pending preferences before using it. Environment-provided keys must be managed outside the dialog.
+
+**Look up an album in selected sources as soon as you open it** controls automatic editor lookups. Turning this off still permits explicit **Search** with selected sources. The biographies/album-information switches above are independent; LRCLIB is only contacted by explicit lyrics lookup. See [source details and keys](Online-sources).
+
+## Tagcast updates
+
+**Automatically check for new stable releases** enables public GitHub checks, at most once a day. **Check for updates** runs a manual check. **View release & downloads →** appears when an update is available. Updating is manual; no iBroadcast credentials or library data are sent. See [installation and updates](Getting-started#updating-tagcast).
+
+<a id="settings-and-help-1"></a>
+
+## Desktop Help menu
+
+In the desktop app, **Help → Tagcast Help**, **Tagcast on Reddit** and **Tagcast on GitHub** open the Wiki, community and project home in your system browser. They do not save settings or change playback.
 
 ## Contextual help
 
-Choose **?** in the top bar to start help for the page you are viewing. Album
-artists explains that artist list; 1001 Albums explains its analysis and matching.
-There is no topic chooser or unrelated tour. The **?** inside the album editor,
-draft review, Settings and album chooser explains that dialog specifically.
+Choose **?** in the top bar for help on the current page. The **?** in supported dialogs, including the metadata editor, draft review, Settings and album chooser, explains that dialog. Use **Previous**, **Next**, **Finish**, **×** or Escape. Tours explain/highlight the existing controls without starting playback, analysis or saves. Closing Help restores focus and scroll.
 
-Use **Previous**, **Next**, **Finish**, or **×** / Escape. Tours highlight controls
-within the current page or dialog. If content is not available yet, the explanation
-stays readable without opening another page. Tours never start playback, analysis
-or saves, change preferences, or add browser history. Open drafts stay intact;
-closing Help returns focus and the previous scroll position.
+<a id="interface-refinements"></a>
+<a id="consistent-dialog-controls"></a>
 
-## Appearance and sidebar
+## Keyboard and dialog controls
 
-See [Browsing and discovery](Browsing-and-discovery) for colour palettes, light/dark appearance and sidebar shortcuts. See [Playback and queue](Playback-and-queue) for stream quality and optional play reporting.
+Use Tab/Shift+Tab to move through controls; focused buttons show an outline. Arrow keys and Home/End operate supported tabs/menus, and Enter/Space choose. Escape dismisses menus or dialogs according to the current workflow; unsaved imports can ask whether to keep working. Playlist reorder handles also support Up/Down and **Move to position…**.
 
-## Complete library metadata exports
+When the narrow Tracks table needs horizontal scrolling, Tab reaches **Track search results**, then Left/Right scrolls it. On supported browsers/operating systems, media keys control playback; availability varies. Native audio controls keep their standard keyboard behaviour. These are contextual controls, not a separate global shortcut system.
 
-See [Complete library metadata exports](Exporting-library-metadata#complete-library-metadata-exports).
-
-## Settings and Help
-
-**Export changes** moves from the top bar to **Settings → Change history**. It
-downloads the same browser-local JSON history and is disabled when there are no
-entries. Exporting does not submit Settings or change iBroadcast. The export
-action in Change history remains available.
-
-In the Electron app, **Help → Tagcast Help** opens this Wiki. **Tagcast on Reddit**
-and **Tagcast on GitHub** open the community and project home in your system browser,
-without changing playback or saving preferences.
-
-## Choose online sources
-
-See [Choose online sources](Online-sources#choose-online-sources).
-
-## Interface refinements
-
-The sidebar's WORKSPACE caption is replaced by a subtle line aligned with the main
-header divider. Track disclosures in metadata review have more space above their
-separator. Library loading retains its clear heading and progress indicator, with
-one of eight approved playful messages per load; messages cycle without repeating
-until all eight have appeared. These changes add no iBroadcast requests.
-
-## Consistent dialog controls
-
-Playlist-cover Help sits beside Close in the top-right action group. Playlist
-reviews and Devices use the same heading and circular Close control as other
-dialogs. Close crosses are drawn with centered strokes rather than a font glyph,
-so their alignment is independent of the browser's font rendering. Long headings
-can wrap while Help and Close stay together. Keyboard labels and dismissal remain
-unchanged.
+See [Troubleshooting](Troubleshooting) for missing controls, an older interface or unexpected save results.

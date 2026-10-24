@@ -9,15 +9,37 @@ Open an album from your current browse view. Use the breadcrumb or Back to retur
 Album pages keep the cover aligned with the title and group genres and tags in one
 compact row. Click the release year to browse that year in your collection.
 **+ Tag** opens tag management; partial and archived assignments remain
-visible. Unset hearts/stars stay neutral, and **Clear** appears only when rated.
-Use **⋯ → Move to trash…** for the existing track selection and review.
+visible. Use stars to rate the album in iBroadcast and the heart for a local Tagcast favourite. **Clear** removes an existing star rating.
+Choose **⋯ → Move to trash…**, select tracks and review them before confirming. See [trash and duplicates](Trash-and-duplicates).
 The clickable breadcrumb follows where you opened the album, such as
 **Workspace / Tags / Emusic / album**. Return to that context with its filters,
 order, page and scroll position; direct album links fall back to **Albums**.
 
+## Playing an album
+
+Album cards and list rows have a small **Play** button beside the compact **+**
+menu. Play starts the complete album/set and replaces the queue without opening
+another page. The + menu keeps its queue actions. **Play random album** remains
+available in All albums and discovery groups; cleanup filters and manual album
+selections hide it.
+
 ## Compact album tracklists
 
-Ordinary tracks stay on one line. Extra performer or composer credits, tags and format differences appear only when present. The album artist is not repeated. On mobile, the cover fills the available width above the title and details.
+Album tracklists keep ordinary tracks on one line. A second line shows distinct
+performers, composer credits, assigned tags or a file-format exception; the album
+artist is not repeated as a track performer. The heading reports the track count,
+known duration and most common stored format. Different formats get an amber label;
+ties list all known formats, and incomplete format data is identified as known files.
+These labels describe stored metadata, not the stream's bitrate or audio quality.
+
+On mobile, the cover fills the available width, followed by the album title,
+album artist, metadata and controls. Desktop keeps the cover alongside this information.
+
+The playing row uses a speaker instead of its number and a subtle background.
+On a mouse, hovering or focusing a row reveals Play, track tags, queue and empty
+heart controls. A filled favourite heart stays visible. Touch devices always show
+actions. Cleanup mode retains upload advice, individual format labels and checkboxes.
+
 
 ## Enlarging covers
 
@@ -25,12 +47,6 @@ Open an album, then double-click its cover to open a lightbox, or focus the cove
 button and press Enter. Close with **Escape**, the **×**, or a click outside the
 image view. Covers in grids and lists open their album immediately. The compact
 player's cover opens Now playing immediately.
-
-Album cards and list rows have a small **Play** button beside the compact **+**
-menu. Play starts the complete album/set and replaces the queue without opening
-another page. The + menu keeps its queue actions. **Play random album** remains
-available in All albums and discovery groups; cleanup filters and manual album
-selections hide it.
 
 The viewer contains the full image without cropping. Larger iBroadcast artwork
 loads only when you open it; if unavailable, Tagcast falls back to the existing
@@ -65,10 +81,10 @@ text for that album. Tagcast waits for the local identity/text check before choo
 a source; it never starts a 1001 Albums analysis automatically. Albums without an
 available unambiguous reference text can still use TheAudioDB.
 
-If the album exists on TheAudioDB but has no English description, Tagcast now
+If the album exists on TheAudioDB but has no English description, Tagcast
 explains that the album was found and provides its source link. This is distinct
-from a missing match. For example, **Mambo!** by Yma Sumac is found with the
-exclamation mark, but the API currently has no English background text for it.
+from a missing match. A previous **Mambo!** by Yma Sumac lookup matched the title including its
+exclamation mark but returned no English background text. Provider content can change.
 
 Public text is stored in `album-information.sqlite3` in Tagcast's settings folder.
 Available text is reused for 30 days before checking again when the album is

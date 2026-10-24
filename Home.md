@@ -1,18 +1,23 @@
 # Tagcast documentation
 
-Tagcast is a local metadata editor and music player for iBroadcast. Use the Electron desktop app on macOS, Windows or Linux, or Python and your browser. Both share the same editor and player. Your local music files are never changed.
+Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your local music files stay unchanged. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
 [Download Tagcast 0.80.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.80.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
 ## Start here
 
-- [Install Tagcast and check for updates](Getting-started).
-- [Connect your iBroadcast account](Connecting-to-iBroadcast).
-- [Browse and discover](Browsing-and-discovery): artists, albums, tracks, filters, years and decades.
+You need an iBroadcast account to use your own library. You can browse the sample library and preview metadata drafts without connecting; sample edits are never sent to iBroadcast. [Lyrics saving and extra streaming qualities require Premium](Whats-saved-where#limits-to-know-before-editing).
+
+1. [Install the package for your computer](Getting-started), or choose the Python/browser route.
+2. [Connect iBroadcast with a sign-in code](Connecting-to-iBroadcast). Keep Tagcast open while you approve access on the iBroadcast website.
+3. Open **Album artists**, **Albums** or **Tracks** to find music, then choose **Play album** or ▶ beside a track. You can use Tagcast as a player without editing anything.
+4. To edit, open an album and choose **Edit → Review draft →**. Check the before/after values before confirming **Save N records to iBroadcast**. First check the [multi-disc setting](Saving-and-history#combine-multi-disc-album-sets).
+
+Not sure what changes where? Read [What is saved where](Whats-saved-where). If something goes wrong, start with [Troubleshooting](Troubleshooting) or [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
 
 ## User guide
 
-The guide is organised by task. Detailed workflows now have their own pages.
+Find your task below.
 
 | I want to… | Guide |
 | --- | --- |
@@ -25,7 +30,9 @@ The guide is organised by task. Detailed workflows now have their own pages.
 | Read or import lyrics | [Track and album lyrics](Lyrics) · [Import LRC/TXT files](Importing-lyrics) |
 | Clean up or remove copies | [Metadata cleanup](Metadata-cleanup) · [Trash and duplicates](Trash-and-duplicates) |
 | Check a save or export my metadata | [Saving and history](Saving-and-history) · [Metadata export](Exporting-library-metadata) |
-| Change settings or find help | [Settings and help](Settings-and-help) · [Screenshots](Screenshots) · [Development](Development) |
+| Change settings or use the keyboard | [Settings and help](Settings-and-help) |
+| Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
+| See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
 
 ## Tagcast 0.80.0
 

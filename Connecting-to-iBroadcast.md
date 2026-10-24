@@ -14,8 +14,7 @@ iBroadcast website; your password stays on iBroadcast.
 2. Click **Connect iBroadcast** near the bottom of the **left sidebar**. You can
    also click **Demo · Connect** at the **top right**. On a small screen, open the
    navigation menu to reach the sidebar controls.
-3. If **Use Tagcast sign-in** appears, select it to use Tagcast's built-in app
-   registration. Then choose **Sign in with a code**.
+3. Choose **Sign in with a code**. For an older custom registration, see [Existing custom app registrations](#existing-custom-app-registrations).
 4. Tagcast displays a short code. Click **Open iBroadcast sign-in** to open the
    iBroadcast website in your browser. Leave Tagcast open while you finish the
    next steps there.
@@ -26,8 +25,7 @@ iBroadcast website; your password stays on iBroadcast.
    to read and edit your music library and read your account information. Review
    the requested permissions, then click **Allow** to continue. Your password
    stays on the iBroadcast website.
-7. iBroadcast should display **“Tagcast has been successfully authorized. You may
-   now return to your device.”** Switch back to the **Tagcast window you started
+7. After the success message (for example, **“Tagcast has been successfully authorized. You may now return to your device.”**), switch back to the **Tagcast window you started
    from**. If you use the Python/browser version, return to its Tagcast browser
    tab. Here, “your device” means the computer running Tagcast; no second device
    or phone is required.
@@ -100,7 +98,7 @@ with your configured local port.
 Tokens, saved configuration and cache stay in `~/.tagcast/` (`.tagcast` in your user
 folder on Windows). Set `TAGCAST_HOME` to use another folder. Settings from the
 earlier `~/.library-studio/` folder are migrated on first start. **Disconnect**
-revokes the token and removes the local library cache. The bundled client ID is
+removes the local sign-in and library cache and attempts to revoke the token. If that remote revocation fails, Tagcast still forgets the local credentials. Saved changes in iBroadcast remain. The bundled client ID is
 public; access and refresh tokens are private and stay in the local server.
 
 iBroadcast Support confirmed that Tagcast may distribute its public client ID
@@ -109,19 +107,14 @@ Tagcast does not claim that listing or endorsement.
 
 ## Connection reliability
 
-Concurrent library/API requests, artwork uploads and audio streams now share one
-token refresh for their connection. A delayed rejection of an older token reuses
-the newer token instead of starting another refresh. Normal requests still run
-in parallel; waiting requests share the outcome if refreshing fails.
-
-New credentials stay on the local server and are saved only for the active
-connection. Delayed saves cannot overwrite newer credentials or bring back a
-disconnected account. The sign-in steps and stored settings are unchanged.
+Tagcast normally renews its sign-in in the background. If renewal fails or iBroadcast rejects the session, follow the displayed reconnect instruction. See [sign-in troubleshooting](Troubleshooting#sign-in-or-library-loading); do not assume that every library-loading error needs another authorisation.
 
 ## Library loading feedback
 
-Loading the library now shows a visible message and a moving progress bar beneath
-the header, on every page. This appears during startup and **Reload library**, even
-when the library information banner is hidden. It clears when loading finishes or
-fails. The bar is indeterminate: the current whole-response library request does
-not provide reliable intermediate percentages. An ordinary reload keeps audio playing.
+**Loading library…** and an indeterminate progress bar appear during startup and **Reload library**, even when the information banner is hidden. They clear on completion or error. A full-library response has no reliable intermediate percentage. Leave the app open while the download runs; an ordinary reload keeps audio playing.
+
+## Before your first album edit
+
+Check **Overview → iBroadcast settings → Combine Multi-Disc Album Sets**. If it is on, change it on the iBroadcast website and reload Tagcast before changing album metadata. Track changes have different restrictions; see [multi-disc albums](Saving-and-history#combine-multi-disc-album-sets).
+
+Next: [Browse and discover](Browsing-and-discovery), [play music](Playback-and-queue) or [edit an album](Editing-metadata). For local sign-in/cache locations, see [What is saved where](Whats-saved-where).

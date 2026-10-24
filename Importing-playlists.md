@@ -6,6 +6,8 @@ Import a track list by matching it to music already in your loaded iBroadcast li
 
 ## Import playlists from CSV
 
+The route is **read the file → link columns → resolve/check matches → review and create**. If you stop between these steps, use [Pause import](#pause-and-resume-csv-imports); for a result that may have been sent, use [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
+
 Open **Playlists → Import CSV…**. The import creates a **new private iBroadcast
 playlist** after review. It does not replace an existing playlist or change music
 metadata, artwork, favourites or the current play queue.
@@ -82,9 +84,7 @@ invalidate the active draft; paused imports remain bound to their original accou
 
 ### CSV import walkthrough
 
-These screenshots were supplied on 19 October 2026 and show the 0.70.0 interface.
-Tagcast 0.70.2 adds shuffle, playback markers and compact activity feedback;
-the import steps below remain the same.
+These **0.70.0** screenshots illustrate the same file/column/matching/review workflow used in **0.80.0**. Some styling and progress controls differ; use the current steps above for pause/resume and partial imports.
 
 **1. Choose the export.** Select the file, encoding, separator and header setting.
 
@@ -116,7 +116,7 @@ tracks. Create the playlist only after confirming the order and counts.
 ![Final ordered playlist review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-review.png)
 
 **7. Open the confirmed playlist.** The playlist appears after read-back. Use
-Change cover to open the separate image comparison shown above.
+**Change cover** for the [separate image comparison](Artwork-and-artist-images).
 
 ![Imported playlist in the library](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-created.png)
 
@@ -137,14 +137,14 @@ you choose another copy. The final review and explicit creation remain required.
 Paused imports retain the preference and reapply it on resume; older saved imports
 keep manual selection. Changing the preference and matching again resets choices.
 
-The Album title field now explains that mapping it makes matching stricter: a
+Mapping **Album title** makes matching stricter: a
 nonempty album value must match for automatic selection. Choose **do not use** to
 allow matching copies on other albums or compilations.
 
 ## Pause and resume CSV imports
 
 After reading a CSV, choose **Pause import** in its heading to save your work locally
-for the current account. **Playlists → Paused imports** keeps up to **10 imports /
+for the current account. **Playlists → Paused imports…** keeps up to **10 imports /
 64 MB per account**, including after restarting Tagcast. No playlist is created by
 pausing, listing or resuming. Saved copies do not expire after one hour; ordinary
 unsaved active drafts still do.
@@ -172,12 +172,6 @@ notice and one retained manual choice, alongside two automatic matches and
 
 ## Protect CSV import progress
 
-Local HTML, JavaScript and CSS are now served fresh rather than reused from the
-browser cache. This prevents an updated Close button from calling older import
-code. If a tab was already open during a source update, restart the source server
-and hard-reload that tab once (Command–Shift–R on macOS). Reloading discards its
-current temporary import. Library/reference-data caching and music files are unchanged.
-
 After choosing/pasting CSV input or starting a draft, Close, Cancel and Escape ask
 before discarding the import. Choose **Keep importing**, close that confirmation,
 or press Escape in it to continue with the same column mapping, matches, manual
@@ -186,3 +180,5 @@ While playlist creation is running, the confirmation explains that closing does
 not cancel the accepted request. Empty and finished imports close directly.
 Account/library replacement still clears an invalid draft automatically; successful
 creation and single-use save protection are unchanged.
+
+If you see an older interface after an update, use [the version checks](Troubleshooting#missing-local-data-or-an-older-interface) before reloading an unsaved draft.

@@ -1,21 +1,24 @@
 **[Tagcast documentation](Home)**
 
 **Start**
-- [Installation and updates](Getting-started)
+- [Install and update](Getting-started)
 - [Connect iBroadcast](Connecting-to-iBroadcast)
-- [Browse and discover](Browsing-and-discovery)
-  - [Album details](Album-details)
-  - [Artist profiles](Artist-profiles)
+- [What is saved where](Whats-saved-where)
 
-**Listen and organise**
+**Browse and listen**
+- [Browsing and discovery](Browsing-and-discovery)
+  - [Album pages](Album-details)
+  - [Artist pages](Artist-profiles)
+  - [1001 Albums](1001-Albums)
 - [Playback and queue](Playback-and-queue)
-  - [Optional remote control](Queue-synchronisation)
+  - [Remote control (experimental)](Queue-synchronisation)
+
+**Organise**
 - [Ratings and favourites](Ratings-and-favourites)
 - [Tags](Tags)
 - [Playlists and folders](Playlists)
   - [CSV import and matching](Importing-playlists)
   - [Public playlist URLs](Importing-public-playlists)
-- [1001 Albums](1001-Albums)
 
 **Edit**
 - [Metadata editor](Editing-metadata)
@@ -29,12 +32,14 @@
 **Maintain**
 - [Metadata cleanup](Metadata-cleanup)
 - [Trash and duplicate copies](Trash-and-duplicates)
-- [Saving and history](Saving-and-history)
+- [Saving, history and recovery](Saving-and-history)
 - [Export library metadata](Exporting-library-metadata)
-- [Settings and help](Settings-and-help)
 
-**More**
-- [Upcoming changes (unreleased)](Upcoming-changes)
+**Settings and help**
+- [Settings](Settings-and-help)
+- [Troubleshooting](Troubleshooting)
 - [Screenshots](Screenshots)
-- [Development](Development)
+
+**Developers**
+- [Development and documentation](Development)
 - [Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)

@@ -6,50 +6,47 @@
 
 Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the archive for your computer under **Assets**. These are the **0.80.0** packages:
 
-| System | Download | Start |
+| System / requirement | Download | Start |
 |---|---|---|
-| macOS, Apple Silicon | [tagcast-0.80.0-macos-arm64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.80.0/tagcast-0.80.0-macos-arm64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
-| macOS, Intel | [tagcast-0.80.0-macos-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.80.0/tagcast-0.80.0-macos-x64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
+| macOS 13 Ventura or newer, Apple Silicon | [tagcast-0.80.0-macos-arm64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.80.0/tagcast-0.80.0-macos-arm64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
+| macOS 13 Ventura or newer, Intel | [tagcast-0.80.0-macos-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.80.0/tagcast-0.80.0-macos-x64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
 | Windows, x64 | [tagcast-0.80.0-windows-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.80.0/tagcast-0.80.0-windows-x64.zip) | Extract the whole archive, then open `Tagcast.exe` in the extracted folder. |
-| Linux, x64 | [tagcast-0.80.0-linux-x64.tar.gz](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.80.0/tagcast-0.80.0-linux-x64.tar.gz) | Extract with `tar -xzf tagcast-0.80.0-linux-x64.tar.gz`, then run `./Tagcast` inside the extracted `Tagcast` folder. |
+| Linux x64, graphical desktop and glibc 2.35+ | [tagcast-0.80.0-linux-x64.tar.gz](https://github.com/cyberdeliaAI/tagcast/releases/download/v0.80.0/tagcast-0.80.0-linux-x64.tar.gz) | Extract with `tar -xzf tagcast-0.80.0-linux-x64.tar.gz`, then run `./Tagcast` inside the extracted `Tagcast` folder. |
 
 On a Mac, **About This Mac** tells you whether you have an Apple chip or an Intel processor. Linux needs a graphical desktop and glibc 2.35 or newer. Keep the complete extracted Windows/Linux package together; keep the macOS app's Contents intact.
 
-Tagcast opens in its own desktop window, with the same editor, player and queue
-as the Python/browser route. No separate browser, Python or Node.js installation
-is required. Closing the last window or choosing Quit stops the server it started,
-after accepted writes and read-back checks finish. An existing compatible server
-is reused and left running on Quit. **Stop older Tagcast versions before upgrading.**
+Tagcast opens in its own desktop window; no separate Python, Node.js or browser installation is needed. Quit the older Tagcast before upgrading. When you quit, the app waits for accepted saves and read-back checks before stopping the server it started. If another compatible Tagcast server was already running, the app leaves that server running.
 
-The downloads are not Developer ID signed/notarized on macOS or Authenticode signed on Windows. If your operating system blocks opening one, use **System Settings → Privacy & Security → Open Anyway** on macOS, or **More info → Run anyway** on Windows.
+Windows x64 packages are built and extraction-checked on Windows Server 2022. The release does not certify a minimum consumer Windows version or every audio-device combination. See the [build/test platform notes](https://github.com/cyberdeliaAI/tagcast/blob/v0.80.0/docs/native-builds.md) if compatibility is uncertain.
 
-Account settings, sign-in tokens, cache and local album favourites retain their
-normal `~/.tagcast/` folder. Electron has a separate Chromium profile: browser-local
-preferences and Change history are not automatically copied from Safari/Chrome/Brave.
-Audio outputs depend on Chromium and the operating system; Electron does not add
-Sonos or Safari's native AirPlay picker.
+## Verify and open the download
 
-Each archive has a separate `.sha256` checksum file under Assets. See the [standalone guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/native-builds.md) for checksum verification, the bundled browser CLI and platform requirements. GitHub's **Source code** archives are for the source installation below.
+1. Download only from the [official Tagcast release](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.80.0), including the archive's matching `.sha256` companion under **Assets**. GitHub's **Source code** archives are for the source-installation route below.
+2. Compare the downloaded archive's SHA-256 with that companion. A checksum detects a different/corrupt file; it does not independently authenticate an arbitrary download or replace a trusted source.
+3. Extract the complete package before opening it. Keep all files/symlinks together, and keep the macOS app's Contents intact.
+4. These builds are not Developer ID signed/notarized on macOS or Authenticode signed on Windows. After checking the official source and checksum, an unsigned-app warning may offer **System Settings → Privacy & Security → Open Anyway** on macOS, or **More info → Run anyway** on Windows. Exact screens and organisation policies vary; do not disable system-wide security protections.
+
+Checksum commands (compare the displayed value with the companion file):
+
+```sh
+# macOS
+shasum -a 256 tagcast-0.80.0-macos-arm64.zip
+# Linux
+sha256sum tagcast-0.80.0-linux-x64.tar.gz
+```
+
+```powershell
+# Windows PowerShell
+Get-FileHash .\tagcast-0.80.0-windows-x64.zip -Algorithm SHA256
+```
+
+The [standalone build guide](https://github.com/cyberdeliaAI/tagcast/blob/v0.80.0/docs/native-builds.md) also covers archive layout and the bundled browser CLI.
 
 ## Connect your iBroadcast account
 
-Tagcast initially shows a demo library. To load your own collection:
+The sample library appears before sign-in. Follow [Connecting to iBroadcast](Connecting-to-iBroadcast) to use **Connect iBroadcast → Sign in with a code** and approve access on the iBroadcast website. No client secret, user-created app or redirect-URL setup is needed for the default flow.
 
-1. Click **Connect iBroadcast** at the bottom of the left sidebar, or
-   **Demo · Connect** at the top right. On a small screen, open the navigation
-   menu to reach the sidebar controls.
-2. If **Use Tagcast sign-in** appears, select it first. Choose **Sign in with a
-   code**, then **Open iBroadcast sign-in**. Sign in on the iBroadcast website,
-   enter the code if asked, and click **Allow** to grant the requested access.
-3. After the authorization success message, return to the Tagcast window. The
-   website's “return to your device” means return to Tagcast on this computer.
-   Keep Tagcast open: it should show **Loading library…**, then **Live** and
-   replace the demo with your own artists and albums. The first download of a
-   large library can take a little while.
-
-No client ID, client secret or redirect-URL setup is needed for this sign-in.
-See [Connecting to iBroadcast](Connecting-to-iBroadcast) for the complete steps
-and [what to check if the demo remains](Connecting-to-iBroadcast#if-tagcast-still-shows-the-demo).
+After loading, open an album and play it, or follow [metadata editing](Editing-metadata). Check [Combine Multi-Disc Album Sets](Saving-and-history#combine-multi-disc-album-sets) before album edits.
 
 ## Homebrew on macOS
 
@@ -129,4 +126,17 @@ at the bottom of the sidebar tells you which version you are using.
 
 ## Desktop and browser use
 
-The Electron app requires macOS 13 Ventura or newer on Mac. Electron has its own Chromium profile, while server settings and local account favourites stay in the usual settings folder. See the [desktop guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/electron.md) for sign-in, profiles and local builds.
+Both routes use the same Python backend, editor, player and review safeguards.
+
+| Topic | Desktop app | Python/browser |
+| --- | --- | --- |
+| Installation | Bundled runtime; download for your OS/CPU. | Python 3.11+ or uv and the source/start script. |
+| Window and browser engine | Electron/Chromium window. | Your browser; media formats and outputs depend on it. |
+| Settings and local account data | Normal Tagcast settings folder. | Same folder when configured for the same Tagcast instance. |
+| Preferences and Change history | Electron's own browser profile. | That browser's profile and local address/port. Not automatically copied from Electron or another browser. |
+| Ordinary queue | Temporary until the page/app is reloaded or closed. | Temporary until that page is reloaded or closed. |
+| AirPlay on macOS | **System default**, then choose a speaker in macOS Sound controls. | Native AirPlay picker only where that browser supports it; otherwise system output. |
+| Help | In-app **?**, plus native Help links to Wiki, Reddit and GitHub. | In-app **?** and the Wiki in your browser. |
+| Updates | Notification and manual installation. | Notification and manual source update; restart the server and reload. |
+
+Account settings, tokens, library cache and local album **and artist** favourites normally stay in `~/.tagcast/`, or `TAGCAST_HOME`. See [What is saved where](Whats-saved-where) and [Troubleshooting](Troubleshooting) before clearing data. The [desktop implementation notes](https://github.com/cyberdeliaAI/tagcast/blob/v0.80.0/docs/electron.md) cover profiles, sign-in and local builds.

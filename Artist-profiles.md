@@ -1,8 +1,15 @@
-# Artist profiles and biographies
+# Artist pages and biographies
+
+<a id="artist-profiles-and-biographies"></a>
 
 [Documentation home](Home)
 
-Artist pages combine album browsing with optional background text. Local hearts and native stars are explained in [Ratings and favourites](Ratings-and-favourites).
+Open an album artist to browse their albums using the usual search, filters, sort and paging. The breadcrumb/Back returns to the collection you came from.
+
+- Use the **heart** for an account-specific favourite saved locally in Tagcast; use **iBroadcast rating** stars for that artist's rating in iBroadcast. See [ratings and favourites](Ratings-and-favourites).
+- Hover/focus the artist photo to choose **Change image** or **Add image**. It changes the image throughout iBroadcast after a separate comparison/save; see [artwork](Artwork-and-artist-images).
+- Select albums to edit shared fields within this artist, or review complete albums for trash. Editing still uses [metadata review](Editing-metadata); trash has a [separate confirmation](Trash-and-duplicates).
+- Optional biographies are described below. They do not replace album browsing or start collection-wide lookups.
 
 ## Optional artist biographies
 
@@ -33,5 +40,4 @@ artist** display placeholder; the page explains that a name is needed.
 Exact artist names are matched; ambiguous results are left unresolved. A
 same-name result can still describe a different artist, so check the attribution
 link. Text may be missing or outdated. The feature uses TheAudioDB's free API;
-there is no bundled Premium key or Last.fm sign-in. Additional languages remain
-outside this update.
+there is no bundled Premium key or Last.fm sign-in. The feature provides English text.
