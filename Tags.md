@@ -14,11 +14,11 @@ The counts show partial assignments. **Keep as is** preserves them; choose
 Search and paging retain your choices. **Review tag changes** lists the exact actions
 before you confirm. Assignments are limited to 500 tracks / 20 tags per review.
 
-![Album tag manager with per-tag assignment counts and Keep as is choices before review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-manager.png)
+[![Album tag manager with per-tag assignment counts and Keep as is choices before review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-manager.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-manager.png)
 
-*Earlier interface: Keep as is preserves current assignments. This chooser is for one album; no tag changes are selected in this example.*
+*Earlier interface: Keep as is preserves current assignments. This chooser is for one album; no tag changes are selected in this example. Select a screenshot to open the full-size image.*
 
-![Tag review listing Add Hoorspel on twelve tracks with Keep editing and Save tag changes buttons](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-review.png)
+[![Tag review listing Add Hoorspel on twelve tracks with Keep editing and Save tag changes buttons](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-review.png)
 
 *Earlier interface, separate example album: check the label, action and track count before Save tag changes. The review shown here is not a continuation of the chooser above.*
 

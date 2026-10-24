@@ -25,9 +25,9 @@ Use previous/next, seek and volume controls while browsing. The player's album a
 
 The compact player stays at the bottom of the window. Its cover/queue button opens the **Now playing** panel with the queue and lyrics. The expanded-view icon opens a different cover-focused view, either fullscreen or inside the window, as [described below](#fullscreen-now-playing).
 
-![Tagcast 0.80.0 track search with the compact player and its playback, output and queue controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/tracks-compact-player.jpg)
+[![Tagcast 0.80.0 track search with the compact player and its playback, output and queue controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/tracks-compact-player.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/tracks-compact-player.jpg)
 
-*0.80.0 compact player, shown with a sample library.*
+*0.80.0 compact player, shown with a sample library. Select a screenshot to open the full-size image.*
 
 ## Keeping a queue
 
@@ -35,7 +35,7 @@ The compact player stays at the bottom of the window. Its cover/queue button ope
 
 **Play next** puts new tracks or whole albums in **Up next**, ahead of the regular queue, in the order you added them. After these entries play, Tagcast returns to the regular queue. Optional [queue synchronisation](Queue-synchronisation) is a separate, opt-in mode.
 
-![Now playing panel with the current track, lyrics actions and two separate queue positions](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-queue.png)
+[![Now playing panel with the current track, lyrics actions and two separate queue positions](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-queue.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-queue.png)
 
 *0.80.0 sample library; the right-hand panel is scrolled to the queue.*
 
@@ -119,7 +119,7 @@ library. Where native browser fullscreen is unavailable, the view fills the brow
 window. No extra album or track details are downloaded for this view.
 
 
-![Expanded Now playing inside the existing window](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-window.png)
+[![Expanded Now playing inside the existing window](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-window.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-window.png)
 
 *0.80.0 sample library with placeholder artwork and In app window selected.*
 

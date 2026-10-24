@@ -117,9 +117,9 @@ library and current play queue. This action supports user playlists with up to
 changes made elsewhere, and read-back confirms the complete result. Uncertain
 writes are never automatically repeated. Search and paging remain after success.
 
-![Remove from playlist review naming one track, its album and original playlist position, with Keep track and Remove from playlist buttons](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-remove-review.png)
+[![Remove from playlist review naming one track, its album and original playlist position, with Keep track and Remove from playlist buttons](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-remove-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-remove-review.png)
 
-*Earlier development interface, 22 October (0.70.2): this review removes one occurrence at position 33. The library track and current play queue are retained.*
+*Earlier development interface, 22 October (0.70.2): this review removes one occurrence at position 33. The library track and current play queue are retained. Select a screenshot to open the full-size image.*
 
 **Reorder tracks** has its own search field. It searches title, artist and album
 across the complete draft, retaining any unsaved moves. Result numbers, drag,
@@ -148,7 +148,7 @@ repeated automatically: close and reload the playlist before preparing another
 change. Reordering is available for user playlists with 2–10,000 saved positions;
 folders and iBroadcast-managed lists are excluded.
 
-![Playlist order draft showing Over De Muur moved to position one, original-position labels, three changed positions and Save order](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-moved.png)
+[![Playlist order draft showing Over De Muur moved to position one, original-position labels, three changed positions and Save order](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-moved.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-moved.png)
 
 *Earlier development interface, 22 October (0.70.2): the move is still local. Was #3 and the changed-position count help check the new order before Save order.*
 
@@ -195,7 +195,7 @@ upload. It does not upload a cover for each playlist track. If the library chang
 elsewhere, a pre-save check can also need a full download. The dialog shows [compact activity feedback](Saving-and-history#subtle-activity-feedback)
 while saving/checking; this does not shorten the verification itself.
 
-![Playlist cover comparison with no current image, a selected new cover and the explicit Save to iBroadcast button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-cover-compare.png)
+[![Playlist cover comparison with no current image, a selected new cover and the explicit Save to iBroadcast button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-cover-compare.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-cover-compare.png)
 
 *Earlier interface: Now shows no existing cover; New is the selected replacement. Save changes only this playlist’s cover, not its tracks or their artwork.*
 

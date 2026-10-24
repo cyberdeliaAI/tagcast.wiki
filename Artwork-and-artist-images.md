@@ -16,11 +16,11 @@ Images have their own comparison and explicit **Save to iBroadcast**, separate f
 2. Check **Now** and **New** in the comparison. To use an image address, enter it and choose **Use**. Supported inputs are **JPEG, PNG, WebP and GIF, up to 15 MB**. Local-computer/network image URLs are refused.
 3. Confirm **Save to iBroadcast** and wait for the result. For a multi-disc set, each disc is applied and checked in sequence. A large library's verification can take longer than the image upload.
 
-![Earlier-interface artwork comparison showing the existing album cover, selected replacement and explicit Save to iBroadcast](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/artwork-compare.png)
+[![Earlier-interface artwork comparison showing the existing album cover, selected replacement and explicit Save to iBroadcast](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/artwork-compare.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/artwork-compare.png)
 
-*Earlier interface, retained to show the separate Now/New decision and save. Current metadata-editor tabs differ.*
+*Earlier interface, retained to show the separate Now/New decision and save. Current metadata-editor tabs differ. Select a screenshot to open the full-size image.*
 
-![Artist image chooser comparing Now and New photos of Badbadnotgood with source-labelled replacement suggestions](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-image-compare.png)
+[![Artist image chooser comparing Now and New photos of Badbadnotgood with source-labelled replacement suggestions](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-image-compare.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-image-compare.png)
 
 *Earlier development interface, 22 October: Now is the existing artist photo and New is the selected suggestion. Compare the person/band and source; selection alone does not save an image.*
 

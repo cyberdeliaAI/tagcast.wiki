@@ -19,9 +19,9 @@ playlists **as an experimental test source**. Paste a full playlist link and cho
 is required. The Deezer prerequisite is shown above. Opening the dialog or Help does not
 contact either service; only Fetch requests playlist metadata, never audio or artwork.
 
-![Public playlist URL dialog with a Deezer playlist address and the explicit Fetch playlist button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-url.png)
+[![Public playlist URL dialog with a Deezer playlist address and the explicit Fetch playlist button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-url.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-url.png)
 
-*Earlier development interface, 22 October (0.70.2): paste a public URL, then fetch explicitly. The example does not require a source login.*
+*Earlier development interface, 22 October (0.70.2): paste a public URL, then fetch explicitly. The example does not require a source login. Select a screenshot to open the full-size image.*
 
 Fetched lists enter the existing column mapping, matching, copy preferences, manual
 choices and final private-playlist review. Title, performing artist and duration are
@@ -31,7 +31,7 @@ The playlist name is prefilled and editable. Order and repeated source positions
 retained; repeated selected library IDs still collapse once at their first position.
 Missing source metadata remains visible for review rather than dropping the track.
 
-![Fetched fifty-track Deezer snapshot with Track title, Artist and Duration mapped while Album title is not used](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-columns.png)
+[![Fetched fifty-track Deezer snapshot with Track title, Artist and Duration mapped while Album title is not used](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-columns.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-columns.png)
 
 *Earlier development interface, 22 October (0.70.2): check the suggested column mapping. Leaving Album title unused avoids requiring a copy from that album.*
 

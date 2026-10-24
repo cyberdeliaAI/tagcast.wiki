@@ -20,16 +20,16 @@ markers are removed; this does not add synchronised lyrics playback. Supports
 up to 100 tracks/files, 5 MB together, 500 KB per file and 50,000 characters per
 text, with UTF-8 and BOM-marked UTF-16 decoding.
 
-    ![Tagcast 0.80.0 lyrics import with album tracks on the left, three linked LRC files on the right and a plain-text preview below](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/lyrics-import.jpg)
+    [![Tagcast 0.80.0 lyrics import with album tracks on the left, three linked LRC files on the right and a plain-text preview below](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/lyrics-import.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/lyrics-import.jpg)
 
-    *0.80.0 sample album: three files are linked and the selected file is previewed. Matching alone saves nothing.*
+    *0.80.0 sample album: three files are linked and the selected file is previewed. Matching alone saves nothing. Select a screenshot to open the full-size image.*
 
 3. **Review linked lyrics…** reads fresh native lyrics only for linked tracks.
 Check **Before / After**. Existing lyrics are kept by default; replacing them
 requires **Replace existing lyrics for this track** on that track. Unlinked tracks
 stay unchanged.
 
-    ![Album lyrics import review with per-track Before / After disclosures and the Save reviewed lyrics to iBroadcast button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22-lyrics-import/lyrics-import-review.png)
+    [![Album lyrics import review with per-track Before / After disclosures and the Save reviewed lyrics to iBroadcast button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22-lyrics-import/lyrics-import-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22-lyrics-import/lyrics-import-review.png)
 
     *Earlier test interface, captured 22 October with a 0.75.0 badge; this feature shipped in 0.80.0. The review is ready and nothing has been saved. This is a different album from the matching example above.*
 
@@ -38,7 +38,7 @@ a time, preserve other native userdata and confirm each write before continuing.
 **Stop after current request**, conflicts, request errors or unconfirmed results
 leave later tracks unsent. Uncertain saves are never automatically retried.
 
-    ![Lyrics import during saving with the first track Saved and confirmed, the second Saving / checking and later tracks Not sent](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22-lyrics-import/lyrics-import-saving.png)
+    [![Lyrics import during saving with the first track Saved and confirmed, the second Saving / checking and later tracks Not sent](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22-lyrics-import/lyrics-import-saving.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22-lyrics-import/lyrics-import-saving.png)
 
     *Earlier test interface, 22 October: one track is confirmed while the next is being checked. This is progress, not confirmation that the entire import finished.*
 

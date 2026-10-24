@@ -21,9 +21,9 @@ Open [Overview](Browsing-and-discovery#overview-and-metadata-health) for library
 3. Only changed, supported fields are sent. Saves are **not transactional**: if a request fails, later metadata requests stop, but earlier accepted changes may already have been applied.
 4. A fresh library download verifies accepted writes. Change history distinguishes confirmed saves, sent but unconfirmed changes, failures, blocked changes and requests not sent. Read-back runs in the background, shown as **Checking…**.
 
-![Metadata draft review comparing the previous genre with four proposed genres on 53 tracks before the explicit Save records button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/metadata-review.png)
+[![Metadata draft review comparing the previous genre with four proposed genres on 53 tracks before the explicit Save records button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/metadata-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/metadata-review.png)
 
-*Earlier interface: expand the affected tracks and check Before / After before saving. This screen is a review, not a saved or confirmed result.*
+*Earlier interface: expand the affected tracks and check Before / After before saving. This screen is a review, not a saved or confirmed result. Select a screenshot to open the full-size image.*
 
 Refusals and errors are shown in the results and Change history and logged in the terminal and `~/.tagcast/tagcast.log`. A request error stops later metadata writes. See the retry and recovery rules below before repeating a change.
 

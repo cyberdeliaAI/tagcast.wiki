@@ -21,9 +21,9 @@ remain available on their original rows. Editing a name assigns another artist;
 leaving it unchanged preserves its native artist ID. Changing a credit does not
 rename that artist throughout the library.
 
-![Track editor showing a separate primary Track artist field and an additional Composer credit with its own role and phrase](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-tracks.jpg)
+[![Track editor showing a separate primary Track artist field and an additional Composer credit with its own role and phrase](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-tracks.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-tracks.jpg)
 
-*0.80.0 sample track: the primary performer stays above Additional artists and credits; each added person or band has a separate role.*
+*0.80.0 sample track: the primary performer stays above Additional artists and credits; each added person or band has a separate role. Select a screenshot to open the full-size image.*
 
 There can be up to **100 additional credits per record**, with names and phrases
 up to **1,000 characters**. These are Tagcast safeguards, not confirmed iBroadcast

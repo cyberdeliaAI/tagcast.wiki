@@ -44,9 +44,9 @@ Navigation, library/account replacement or a request error also stop further rea
 Already-read results remain available. This action makes no LRCLIB searches and is
 not offered for playlists. Opening an album or its menu does not start a check.
 
-![Album track list after an explicit lyrics check, with Lyrics labels beside known tracks and a seven-track status message](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-checked.png)
+[![Album track list after an explicit lyrics check, with Lyrics labels beside known tracks and a seven-track status message](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-checked.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-checked.png)
 
-*Earlier development interface, 22 October (0.70.2): the check found text for seven tracks. A Lyrics label opens known text; these counts describe this example only.*
+*Earlier development interface, 22 October (0.70.2): the check found text for seven tracks. A Lyrics label opens known text; these counts describe this example only. Select a screenshot to open the full-size image.*
 
 ### Find on LRCLIB
 
@@ -71,7 +71,7 @@ fields, is preserved. This save is separate from the normal metadata draft and
 has no automatic Undo. **Check iBroadcast again** refreshes the native text while
 retaining your typed draft.
 
-![Separate track lyrics review with Before and After disclosures, Back to track and an explicit Save lyrics to iBroadcast button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/lyrics-review.png)
+[![Separate track lyrics review with Before and After disclosures, Back to track and an explicit Save lyrics to iBroadcast button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/lyrics-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/lyrics-review.png)
 
 *Earlier development interface, 22 October: review the text before choosing Save lyrics to iBroadcast. This review changes only this track’s lyrics and requires Premium.*
 
