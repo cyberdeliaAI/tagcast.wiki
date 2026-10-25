@@ -38,6 +38,8 @@ Find your task below.
 
 Restores the official iBroadcast Service Status panel in the standalone app, while retaining all 0.85.0 features and preferences. [Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.1).
 
+For additions prepared after this release, see [Upcoming changes](Upcoming-changes).
+
 ## Tagcast 0.85.0
 
 Enable optional [experimental gapless album playback](Gapless-playback), find preferences on the dedicated [Settings page](Settings-and-help), and see official [iBroadcast service health on Overview](Browsing-and-discovery#ibroadcast-service-status). This release also includes selected-album tags, confirmed-selection clearing, Shuffle album, stable random browsing and clearer Various Artists drafts. [Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.0).
