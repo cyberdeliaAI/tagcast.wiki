@@ -60,9 +60,7 @@ optional play-reporting setting; starting a random album does not change metadat
 
 Cleanup/edition filters and active album selections hide random playback.
 
-**Unreleased development update:** Albums gains a stable **Random album order**
-sort, and the shared menu places Sort/Show side by side on desktop. These additions
-are not in the official 0.80.0 downloads. See [the preview and instructions](Upcoming-changes#random-album-order-and-a-shorter-browse-menu).
+**Since 0.85.0:** Albums also offers a stable **Random album order** sort, and the shared menu places Sort/Show side by side on desktop. Random browsing changes the displayed order without starting playback. See [the detailed instructions](Upcoming-changes#random-album-order-and-a-shorter-browse-menu).
 
 ## Combined browse menus
 
@@ -126,3 +124,12 @@ See [Playlist duration and image controls](Playlists#playlist-duration-and-image
 Overview uses iBroadcast's album totals, while the sidebar/browser counts grouped displayed albums. [Multi-disc grouping](Saving-and-history#combine-multi-disc-album-sets) explains why those counts can differ. Overview does not start a Cleanup or modify metadata by itself.
 
 For failed loads or confusing results, see [Troubleshooting](Troubleshooting).
+
+
+### iBroadcast Service Status
+
+Overview includes public status for **Streaming**, **API Server**, **Play Queue**, **Artwork** and **Library Generation**, using the [official status feed](https://status.ibroadcast.com/status.json). Operational, Degraded performance, Service disruption and Unknown states have readable labels alongside their colour indicators. Open the service details to see individual statuses and any reported issues.
+
+The panel refreshes about every five minutes while Overview is visible. It shows the last successful retrieval, the provider report time when available, and stale/unavailable information. Missing or stale information is never shown as confirmed current Operational status. A failed status check does not itself mean iBroadcast is down.
+
+This is global service health, separate from your account connection or an individual track. It needs no account credentials and does not start a library reload, queue operation or playback request. Use the **Official status page** link for the provider's own report.

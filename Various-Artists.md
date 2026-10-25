@@ -26,11 +26,11 @@ Tick **Various Artists** beneath **Album artist**. Tagcast uses iBroadcast's nat
 
 **This choice clears additional album artists in the before/after review. Individual track artists and track credits stay unchanged.** In 0.80.0, the additional album artist rows can still remain visible in the editor after ticking the box. You do not need to remove those rows manually: check the proposed **Empty** value in the next step. The lower red arrow points to **Remove**, which is **not needed for this procedure**. Leave those controls alone and continue to Review.
 
-**Unreleased development update:** the additional album-artist fields are now
+**Since 0.85.0:** the additional album-artist fields are
 hidden when selecting Various Artists, with an explicit explanation of what will
 be cleared on saving. Unticking restores the draft fields. See [Clearer Various
 Artists editing](Upcoming-changes#clearer-various-artists-editing). The screenshot
-below retains the official 0.80.0 presentation.
+below retains the earlier 0.80.0 presentation.
 
 Untick the checkbox to enter a named album artist again. When editing a selection within one album artist, enable **Change Album artist** first.
 

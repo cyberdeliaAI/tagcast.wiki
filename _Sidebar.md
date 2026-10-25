@@ -11,6 +11,7 @@
   - [Artist pages](Artist-profiles)
   - [1001 Albums](1001-Albums)
 - [Playback and queue](Playback-and-queue)
+  - [Gapless album playback](Gapless-playback)
   - [Remote control (experimental)](Queue-synchronisation)
 
 **Organise**
@@ -41,6 +42,5 @@
 - [Screenshots](Screenshots)
 
 **Developers**
-- [Upcoming changes (unreleased)](Upcoming-changes)
 - [Development and documentation](Development)
 - [Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)

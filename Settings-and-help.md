@@ -2,38 +2,30 @@
 
 [Documentation home](Home)
 
-Open **Settings** at the bottom of the sidebar. On a narrow screen, open the navigation menu first. The table follows the dialog's order.
+Open **Settings** at the bottom of the sidebar. Since 0.85.0 it is a normal page inside the existing application layout. Category links work with Back/Forward and remain usable on narrow screens. Existing saved preferences are retained.
 
-| Section | Main controls | When changes apply |
+| Category | Main controls | When changes apply |
 | --- | --- | --- |
-| [Interface](#interface) | Banner, compact-player information, Now playing view | Immediately; remembered in this browser/profile. View mode applies on next opening. |
-| [Sidebar](#sidebar) | Show/hide shortcuts and order | Immediately; remembered here. |
-| [Export library metadata](#export-library-metadata) | Prepare JSON or CSV ZIP, then Download | Explicit action; no Settings Save needed. |
-| [Change history](#change-history) | Export changes | Explicit download; no Settings Save needed. |
-| [Community](#community) | Reddit link | Opens externally. |
-| [Playback](#playback) | Quality and play reporting | **Save**; quality applies to the next track. |
-| [Devices & queue synchronisation](#devices--queue-synchronisation) | Enable remote control and Reconnect iBroadcast | **Save** the switch, then reconnect/approve separately. |
-| [Discovery](#discovery) | Enable 1001 Albums | **Save**, then start analysis explicitly. |
-| [Artist biographies](#artist-biographies) | Optional TheAudioDB artist text | **Save**. |
-| [Album information](#album-information) | Optional TheAudioDB album text | **Save**. |
-| [Online sources & keys](#online-sources--keys) | Source selection, keys, automatic editor lookup | **Save**. A key's **Remove** action also submits the form's current server settings. |
-| [Tagcast updates](#tagcast-updates) | Automatic checks, manual Check for updates | **Save** the automatic switch; manual check is explicit. |
+| Interface | Library banner and directly visible sidebar shortcuts/order | Immediately; remembered in this browser/profile. |
+| Playback | Compact-player labels, Now playing view, experimental Gapless, streaming quality, play reporting and queue synchronisation | Display/Gapless choices apply immediately or on the next opening/track. Server preferences require **Save changes**. |
+| Discovery | 1001 Albums, artist biographies and album information | **Save changes**; analyses remain explicit. |
+| Sources & keys | Source selection, keys and automatic editor lookup | **Save changes**; key removal submits the current server settings. |
+| Data & exports | Library metadata export and Change history export | Explicit preparation/download actions. |
+| About & updates | Community and update controls | Links/manual checks are explicit; the automatic-update switch requires Save. |
 
-Playback and server-backed sections need the Tagcast server. **Cancel** does not undo Interface/Sidebar changes already applied immediately. These local display choices do not change playback quality or save music metadata. See [What is saved where](Whats-saved-where) for their storage scope.
+Gapless is off by default. Server-backed preferences need the Tagcast server. **Discard changes** only discards unsaved server preferences; it does not undo browser choices already applied immediately. Warnings and errors stay visible. See [What is saved where](Whats-saved-where).
 
 <a id="interface-and-playback-settings"></a>
 
 ## Interface
 
 - Hide the library information banner with its **×**; restore it using **Show library information banner**. Save errors and review warnings remain visible.
-- **Show file format and stream quality in the compact player** and **Show track artists in the compact player** are enabled by default. Hiding a label does not change the stream or remove information from track/album pages or expanded Now playing.
-- **Now playing view → Fullscreen** (default) or **In app window** chooses how the expanded player opens next time. Both keep the same audio and queue. The desktop **View → Toggle Full Screen** command is independent. See [Now playing](Playback-and-queue#fullscreen-now-playing).
 
 <a id="appearance-and-sidebar"></a>
 
 ## Sidebar
 
-Expand **Choose shortcuts and order** to hide optional shortcuts or move them up/down. **Album artists**, **Albums**, **Change history**, Settings and connection controls remain available. **Restore default sidebar** resets the arrangement. Hiding a shortcut does not disable its feature; Recently played and 1001 Albums also need their separate switches.
+Sidebar choices are directly visible under Interface. Hide optional shortcuts or move them up/down. **Album artists**, **Albums**, **Change history**, Settings and connection controls remain available. **Restore default sidebar** resets the arrangement. Hiding a shortcut does not disable its feature; Recently played and 1001 Albums also need their separate switches.
 
 ## Appearance
 
@@ -54,6 +46,11 @@ Choose optional included data, then **Prepare JSON export** or **Prepare CSV ZIP
 **Join r/Tagcast on Reddit ↗** opens [r/Tagcast](https://www.reddit.com/r/Tagcast/) for questions, ideas and discussion. Report reproducible problems through [GitHub Issues](https://github.com/cyberdeliaAI/tagcast/issues).
 
 ## Playback
+
+- **Show file format and stream quality in the compact player** and **Show track artists in the compact player** are enabled by default. Hiding a label does not change the stream or remove information from track/album pages or expanded Now playing.
+- **Now playing view → Fullscreen** (default) or **In app window** chooses how the expanded player opens next time. Both keep the same audio and queue. The desktop **View → Toggle Full Screen** command is independent. See [Now playing](Playback-and-queue#fullscreen-now-playing).
+
+Compact-player information and **Now playing view** are under Playback in 0.85.0; the earlier Interface section addresses remain for existing links. **Gapless playback for albums in order** is experimental and off by default. Its switch applies on the next track; use Original quality for the measured FLAC path. Starting can take longer, and unsupported transitions use standard playback. Expand **Supported audio and limitations** for details, or read the [Gapless guide](Gapless-playback).
 
 **Streaming quality** offers MP3 bitrates or **Original file (Premium)**. Known free accounts see their MP3 128 kbps quality instead of Premium choices. A new quality applies to the next track; file format and streaming quality are separate.
 
@@ -79,7 +76,7 @@ Choose optional included data, then **Prepare JSON export** or **Prepare CSV ZIP
 
 ## Online sources & keys
 
-Select the providers used for metadata, image and lyrics suggestions. A selected source requiring a key stays unavailable until a key is provided. Disabling a source keeps its saved/environment key. **Remove** deletes a saved key separately from unchecking the source; because it submits the current server-settings form, review other pending preferences before using it. Environment-provided keys must be managed outside the dialog.
+Select the providers used for metadata, image and lyrics suggestions. A selected source requiring a key stays unavailable until a key is provided. Disabling a source keeps its saved/environment key. **Remove** deletes a saved key separately from unchecking the source; because it submits the current server-settings form, review other pending preferences before using it. Environment-provided keys must be managed outside Tagcast.
 
 **Look up an album in selected sources as soon as you open it** controls automatic editor lookups. Turning this off still permits explicit **Search** with selected sources. The biographies/album-information switches above are independent; LRCLIB is only contacted by explicit lyrics lookup. See [source details and keys](Online-sources).
 
@@ -95,7 +92,7 @@ In the desktop app, **Help → Tagcast Help**, **Tagcast on Reddit** and **Tagca
 
 ## Contextual help
 
-Choose **?** in the top bar for help on the current page. The **?** in supported dialogs, including the metadata editor, draft review, Settings and album chooser, explains that dialog. Use **Previous**, **Next**, **Finish**, **×** or Escape. Tours explain/highlight the existing controls without starting playback, analysis or saves. Closing Help restores focus and scroll.
+Choose **?** in the top bar for help on the current page. The **?** in supported dialogs, including the metadata editor, draft review and album chooser, explains that dialog. Use **Previous**, **Next**, **Finish**, **×** or Escape. Tours explain/highlight the existing controls without starting playback, analysis or saves. Closing Help restores focus and scroll.
 
 <a id="interface-refinements"></a>
 <a id="consistent-dialog-controls"></a>

@@ -21,9 +21,9 @@ order, page and scroll position; direct album links fall back to **Albums**.
 
 ## Playing an album
 
-**Unreleased development update:** [Shuffle album](Upcoming-changes#shuffle-the-tracks-of-one-album)
+**Since 0.85.0:** [Shuffle album](Upcoming-changes#shuffle-the-tracks-of-one-album)
 adds a separate button beside Play album, queuing this album's tracks in random
-order. It is not included in the official 0.80.0 downloads.
+order. Both playback actions replace the current queue. Optional [Gapless playback](Gapless-playback) applies only to Play album in normal album order.
 
 Album cards and list rows have a small **Play** button beside the compact **+**
 menu. Play starts the complete album/set and replaces the queue without opening

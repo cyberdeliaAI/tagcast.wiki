@@ -103,9 +103,15 @@ the fallback. It does not infer bit depth, sample rate or audio identity.
 
 For stored format labels and row controls, see [album tracklists](Album-details#compact-album-tracklists).
 
+## Gapless album playback
+
+**Experimental and off by default, available since 0.85.0.** Select **Settings → Playback → Original file (Premium)** and Save changes, then enable **Gapless playback for albums in order** and start a fresh run with **Play album**. This keeps compatible consecutive FLAC album tracks on a continuous buffer while preserving a separate time bar for each track.
+
+Shuffle, Random Album, playlists and active queue synchronisation use standard playback. Starting and near-end seeking may wait for preparation; unsupported transitions fall back safely. See [Gapless playback](Gapless-playback) for formats, controls and limitations.
+
 ## Fullscreen Now playing
 
-Choose **Settings → Interface → Now playing view → Fullscreen** or **In app
+Choose **Settings → Playback → Now playing view → Fullscreen** or **In app
 window**. Fullscreen remains the default. In app window fills the current window
 without requesting operating-system fullscreen. The preference is remembered in
 this browser or desktop profile and applies the next time you open the view.

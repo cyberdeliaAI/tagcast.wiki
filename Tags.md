@@ -2,10 +2,7 @@
 
 [Documentation home](Home)
 
-**Unreleased development update:** [Tag several selected albums together](Upcoming-changes#tag-several-albums-together),
-including automatic deselection after fully confirmed assignments. This extension
-is not in the official 0.80.0 downloads; the single-album/track instructions below
-still apply to that release.
+**Since 0.85.0:** [Tag several selected albums together](Upcoming-changes#tag-several-albums-together), including automatic deselection after fully confirmed assignments. The single-album/track workflow below remains available.
 
 **Tags** in the sidebar shows your custom iBroadcast labels, including empty tags.
 Open one to browse albums containing at least one tagged track. Search, sort and

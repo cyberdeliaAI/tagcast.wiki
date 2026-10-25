@@ -2,7 +2,7 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your local music files stay unchanged. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
-[Download Tagcast 0.80.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.80.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Download Tagcast 0.85.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
 ## Start here
 
@@ -34,13 +34,9 @@ Find your task below.
 | Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
 | See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
 
-## Upcoming development changes
+## Tagcast 0.85.0
 
-[Preview changes after 0.80.0](Upcoming-changes): tags for selected albums,
-automatic deselection after confirmed assignments, Shuffle album, stable random
-album browsing, a shorter Filter and sort menu, and clearer Various Artists
-editing. These additions are available in development/test builds, not the
-current official downloads. No new release has been published.
+Enable optional [experimental gapless album playback](Gapless-playback), find preferences on the dedicated [Settings page](Settings-and-help), and see official [iBroadcast service health on Overview](Browsing-and-discovery#ibroadcast-service-status). This release also includes selected-album tags, confirmed-selection clearing, Shuffle album, stable random browsing and clearer Various Artists drafts. [Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.0).
 
 ## Tagcast 0.80.0
 

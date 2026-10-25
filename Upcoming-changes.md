@@ -2,11 +2,9 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 0.80.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.80.0)**.
-The additions below are on `main` for development and test builds **after 0.80.0**.
-They are **not included in the official 0.80.0 downloads**. No new release or tag
-has been published. Development screenshots retain the 0.80.0 baseline badge;
-they use a fictional sample library. Existing released-version guides remain valid.
+The latest release is **[Tagcast 0.85.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.0)**. There are no confirmed additional unreleased user-facing changes listed here.
+
+The sections below are **included in 0.85.0** and retained at their existing addresses for shared links. Development screenshots show the earlier 0.80.0 badge with fictional sample data. See the main guides for [Settings](Settings-and-help), [Gapless playback](Gapless-playback), [album playback](Album-details#playing-an-album), [tags](Tags) and [browsing](Browsing-and-discovery).
 
 ## Tag several albums together
 
@@ -33,7 +31,7 @@ outside albums, read back the results and stop on conflicts or uncertain saves.
 They have no automatic retry or metadata Undo. See [Tags](Tags) and
 [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
 
-[![Unreleased tag manager listing three selected sample albums, assignment counts and Keep as is choices](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/selected-album-tags.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/selected-album-tags.jpg)
+[![Selected-album tag manager listing three selected sample albums, assignment counts and Keep as is choices](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/selected-album-tags.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/selected-album-tags.jpg)
 
 *Development example: check the full album list before choosing tag actions.
 This image shows existing assignments, with no pending save selected.*
@@ -47,7 +45,7 @@ and starts the first queued track. Both replace the current queue. Shuffle leave
 the stored album order and metadata unchanged; it is separate from **Play random
 album**, which chooses which complete album to play.
 
-[![Unreleased album page with Shuffle album beside Play album and an active compact player](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/shuffle-album.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/shuffle-album.jpg)
+[![Album page with Shuffle album beside Play album and an active compact player](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/shuffle-album.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/shuffle-album.jpg)
 
 *Development example: Shuffle album changes the play queue; the album tracklist
 continues to show its stored order.*
@@ -71,7 +69,7 @@ checkmarks, filters, keyboard controls and focus return. Long narrow menus scrol
 with the title and close button kept visible. The same layout applies to **Album
 artists**, retaining its existing Random artist order.
 
-[![Unreleased two-column Filter and sort menu with Random album order checked, alongside preserved album selection and playback](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/random-album-order.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/random-album-order.jpg)
+[![Two-column Filter and sort menu with Random album order checked, alongside preserved album selection and playback](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/random-album-order.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-24-development/random-album-order.jpg)
 
 *Development example in Ocean Dark: Sort is on the left and Show on the right.
 The selected album and compact player remain intact.*
@@ -84,7 +82,7 @@ when the reviewed draft is saved. Unticking restores the draft fields. Track
 artists and track credits stay unchanged. The usual before/after review and save
 confirmation remain required; ticking the box itself writes nothing.
 
-This clarifies the existing clearing rule. In the official 0.80.0 interface,
+This clarifies the existing clearing rule. In the earlier 0.80.0 interface,
 additional album-artist rows can remain visible after ticking the checkbox.
 The [illustrated walkthrough](Various-Artists#3-select-various-artists) retains
 its labelled earlier-interface examples.
