@@ -132,4 +132,6 @@ Overview includes public status for **Streaming**, **API Server**, **Play Queue*
 
 The panel refreshes about every five minutes while Overview is visible. It shows the last successful retrieval, the provider report time when available, and stale/unavailable information. Missing or stale information is never shown as confirmed current Operational status. A failed status check does not itself mean iBroadcast is down.
 
+If the standalone app always reports unavailable in 0.85.0, upgrade to [0.85.1](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.1). That update fixes the status check’s HTTPS certificate configuration; no preference or account reset is needed.
+
 This is global service health, separate from your account connection or an individual track. It needs no account credentials and does not start a library reload, queue operation or playback request. Use the **Official status page** link for the provider's own report.
