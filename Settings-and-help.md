@@ -43,6 +43,8 @@ Choose optional included data, then **Prepare JSON export** or **Prepare CSV ZIP
 
 ## Community
 
+The project website is **[tagcast.app](https://tagcast.app/)**. Direct Settings and desktop Help shortcuts are [prepared for a future release](Upcoming-changes#tagcast-website-shortcuts).
+
 **Join r/Tagcast on Reddit ↗** opens [r/Tagcast](https://www.reddit.com/r/Tagcast/) for questions, ideas and discussion. Report reproducible problems through [GitHub Issues](https://github.com/cyberdeliaAI/tagcast/issues).
 
 ## Playback

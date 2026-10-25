@@ -2,9 +2,16 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 0.85.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.0)**. There are no confirmed additional unreleased user-facing changes listed here.
+The latest release is **[Tagcast 0.85.1](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.1)**.
 
-The sections below are **included in 0.85.0** and retained at their existing addresses for shared links. Development screenshots show the earlier 0.80.0 badge with fictional sample data. See the main guides for [Settings](Settings-and-help), [Gapless playback](Gapless-playback), [album playback](Album-details#playing-an-album), [tags](Tags) and [browsing](Browsing-and-discovery).
+## Tagcast website shortcuts
+
+Source builds after 0.85.1 add **Tagcast website ↗** under **Settings → About & updates → Community**, and **Tagcast Website** in the desktop **Help** menu. Both open [tagcast.app](https://tagcast.app/) in your browser without changing settings or playback. These app shortcuts are not included in the existing 0.85.1 downloads; they will be part of a future release.
+
+The website link is already available in the repository README and this Wiki.
+
+
+The earlier development sections below are **included in 0.85.0** and retained at their existing addresses for shared links. Development screenshots show the earlier 0.80.0 badge with fictional sample data. See the main guides for [Settings](Settings-and-help), [Gapless playback](Gapless-playback), [album playback](Album-details#playing-an-album), [tags](Tags) and [browsing](Browsing-and-discovery).
 
 ## Tag several albums together
 
