@@ -34,12 +34,12 @@ controls remain readable. Use Tab to focus **Track search results**, then Left/R
 to scroll; focusing a row control brings it into view. Wider windows do not add
 this extra Tab stop. Search, filtering and pagination keep their existing behaviour.
 
-**Unreleased source builds:** the [album-merge walkthrough](Merge-albums) shows page-wide selection and combining fragments into an existing album after review. These controls are not included in the released 0.85.1 downloads.
+**Since 1.0.0:** the [album-merge walkthrough](Merge-albums) shows page-wide selection and combining fragments into an existing album after review.
 
 ## Upload folders and Date uploaded
 
-**Availability:** included in unreleased source builds after 0.85.1. The existing
-0.85.1 standalone downloads do not contain these pages. See [Upcoming changes](Upcoming-changes#browse-upload-folders-and-dates).
+**Availability:** included since 1.0.0. These shortcuts remain hidden until enabled
+in Settings.
 
 Both shortcuts are **off by default**. Open **Settings → Interface → Sidebar**
 and tick **Upload folders** and/or **Date uploaded**. This applies immediately and
@@ -55,18 +55,18 @@ is remembered in this browser/profile. Restore default sidebar hides them again.
   under **Unknown**, after known groups. Dates/times are shown as stored without
   assuming a time zone or inventing missing clock precision.
 
-Opening a group shows **only its matching tracks**. If one album was uploaded
-from different paths or on different days, its other tracks are not added to the
-results. The list supports track/artist/album/composer search, album order or
-title sorting, and 24/50/100/200 results per page. Group totals count displayed
-multi-disc sets as one album, using their matching active tracks.
+Opening a group shows **album cards**. An album qualifies
+when at least one active track matches the stored folder/day and current search.
+If an album was uploaded across several folders or days, it can appear in each.
+A displayed multi-disc set is counted once, using the same grouping as Albums.
+The card describes the **complete album/set**, not just its matching upload tracks.
 
-The controls work like Tracks search: **▶** plays from the chosen track and
-continues in album order; **+** queues one track. Open a track/album name to visit
-its album, then use Back to restore the upload group, search and page. On narrow
-screens, Tab can focus **Upload group tracks** for Left/Right scrolling; focused
-row controls are brought into view. These pages do not offer bulk edits or trash
-actions and do not change playback simply by browsing.
+Search accepts track titles, artists, albums and composers within the upload group.
+Album sorting and 24/50/100/200 cards per page reuse the existing album controls.
+**▶** plays the whole album in order; **+ ▾** queues the whole album. Opening a card
+visits its complete album; Back restores the group, search, order and page.
+Browsing alone changes neither playback nor metadata. These pages do not add
+bulk edits, trash actions, uploads or filesystem access.
 
 Browsing uses only the already loaded account library. It does not request another
 library download or inspect local music files. Reload the library explicitly to

@@ -27,10 +27,9 @@ Gapless is off by default. Server-backed preferences need the Tagcast server. **
 
 Sidebar choices are directly visible under Interface. Hide optional shortcuts or move them up/down. **Album artists**, **Albums**, **Change history**, Settings and connection controls remain available. **Restore default sidebar** resets the arrangement. Hiding a shortcut does not disable its feature; Recently played and 1001 Albums also need their separate switches.
 
-**Unreleased source builds** also offer [Upload folders and Date uploaded](Browsing-and-discovery#upload-folders-and-date-uploaded).
+**Since 1.0.0**, Settings also offers [Upload folders and Date uploaded](Browsing-and-discovery#upload-folders-and-date-uploaded).
 These two shortcuts start hidden for both new and existing profiles. Tick either
-to show it; Restore default sidebar hides both again. They are not in the existing
-0.85.1 downloads.
+to show it; Restore default sidebar hides both again.
 
 ## Appearance
 
@@ -48,7 +47,7 @@ Choose optional included data, then **Prepare JSON export** or **Prepare CSV ZIP
 
 ## Community
 
-The project website is **[tagcast.app](https://tagcast.app/)**. Direct Settings and desktop Help shortcuts are [prepared for a future release](Upcoming-changes#tagcast-website-shortcuts).
+The project website is **[tagcast.app](https://tagcast.app/)**. In 1.0.0, open it from **About & updates → Community** or the desktop **Help** menu.
 
 **Join r/Tagcast on Reddit ↗** opens [r/Tagcast](https://www.reddit.com/r/Tagcast/) for questions, ideas and discussion. Report reproducible problems through [GitHub Issues](https://github.com/cyberdeliaAI/tagcast/issues).
 
@@ -62,6 +61,10 @@ Compact-player information and **Now playing view** are under Playback in 0.85.0
 **Streaming quality** offers MP3 bitrates or **Original file (Premium)**. Known free accounts see their MP3 128 kbps quality instead of Premium choices. A new quality applies to the next track; file format and streaming quality are separate.
 
 **Record played tracks in iBroadcast** is off by default. When enabled and saved, Tagcast reports a track after more than ten seconds of actual listening and shows **Recently played** in the sidebar. See [play reporting](Playback-and-queue#play-reporting) and [streaming quality](Playback-and-queue#streaming-quality-and-track-display).
+
+Tagcast 1.0.0 includes the desktop [Mini Player](Playback-and-queue#desktop-mini-player).
+Its Pin and window size are desktop-profile choices, separate from the expanded
+Now playing view. Opening it preserves the current audio and queue.
 
 ## Devices & queue synchronisation
 

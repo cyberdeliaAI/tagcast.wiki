@@ -7,7 +7,7 @@
 
 **Browse and listen**
 - [Browsing and discovery](Browsing-and-discovery)
-  - [Upload folders and dates (unreleased)](Browsing-and-discovery#upload-folders-and-date-uploaded)
+  - [Upload folders and dates](Browsing-and-discovery#upload-folders-and-date-uploaded)
   - [Album pages](Album-details)
   - [Artist pages](Artist-profiles)
   - [1001 Albums](1001-Albums)
@@ -18,7 +18,7 @@
 **Organise**
 - [Ratings and favourites](Ratings-and-favourites)
 - [Tags](Tags)
-- [Merge album fragments (unreleased)](Merge-albums)
+- [Merge album fragments](Merge-albums)
 - [Playlists and folders](Playlists)
   - [CSV import and matching](Importing-playlists)
   - [Public playlist URLs](Importing-public-playlists)

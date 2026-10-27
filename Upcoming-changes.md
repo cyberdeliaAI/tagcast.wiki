@@ -2,25 +2,47 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 0.85.1](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.1)**.
+The latest release is **[Tagcast 1.0.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.0.0)**.
+
+**No additional unreleased features are announced here.** The sections below are
+retained at their existing addresses for shared links. The first five sections
+shipped in 1.0.0; earlier sections identify their release. Use the main guides for
+current instructions.
 
 ## Browse upload folders and dates
 
-Unreleased source builds add optional **Upload folders** and **Date uploaded**
+Tagcast 1.0.0 includes optional **Upload folders** and **Date uploaded**
 pages. Both shortcuts are hidden by default, including for existing profiles.
 Enable them under **Settings → Interface → Sidebar**; the choice is remembered
 in this browser/profile.
 
-Find an original upload path or a stored upload day, then open it to see only
-its matching tracks. Search, sorting, pagination and the existing track controls
-remain available. Missing information appears under **Unknown**. These pages use
-the loaded library; they do not open local folders, scan files or convert assumed
-time zones. See [upload browsing](Browsing-and-discovery#upload-folders-and-date-uploaded).
-These shortcuts are not in the published 0.85.1 downloads.
+Find an original upload path or stored upload day, then open it to see **album
+cards**. At least one matching track qualifies the album; the same album may appear
+in several groups. Track/artist/album/composer search finds qualifying albums;
+sorting and pagination then operate on those album cards. Opening, playing or
+queueing a card uses its **complete album/set**, including tracks uploaded elsewhere.
+Missing information appears under **Unknown**. These pages use the loaded library;
+they do not open local folders, scan files or convert assumed time zones. See [upload browsing](Browsing-and-discovery#upload-folders-and-date-uploaded).
+Included in 1.0.0; older 0.85.1 downloads do not have these shortcuts.
+
+## Desktop Mini Player
+
+Use **View → Open Mini Player**, **Cmd/Ctrl+Shift+M**, or **Mini Player** in expanded
+Now playing. Only one Tagcast window is visible; returning to the main interface
+closes the compact window. The same audio element and queue keep playing. Pin,
+seeking and transport remain available. See [Mini Player](Playback-and-queue#desktop-mini-player).
+
+## More reliable interrupted saves
+
+Since 1.0.0, mutations are sent once. An interrupted reply never triggers a blind
+repeat of metadata, cleanup, ratings or artwork assignments. Tagcast stops later
+writes and uses read-back where supported, retaining uncertain and partial results.
+A new reviewed action still needs fresh conflict checks. Safe reads and explicit
+OAuth refresh retain their existing recovery paths. See [save recovery](Saving-and-history#automatic-retries).
 
 ## Merge album fragments
 
-Unreleased source builds add **Select all on this page**, an accessible **×** to
+Tagcast 1.0.0 includes **Select all on this page**, an accessible **×** to
 clear album selections, and **Merge albums…** beside Tag and Move to trash.
 Select complete fragments, explicitly choose which existing album to keep, review
 all tracks, then confirm. Track artists, credits and numbers remain unchanged;
@@ -31,11 +53,11 @@ One merge supports **2–20 complete single-disc entries / 500 active tracks**.
 This is a separate reviewed operation, with fresh membership checks, read-back
 and no automatic retry or Undo. It does not merge artist identities or create albums.
 See the [illustrated album-merge guide](Merge-albums) for the four-step example,
-requirements and recovery. These controls are not in the existing 0.85.1 downloads.
+requirements and recovery. These controls are included in 1.0.0.
 
 ## Tagcast website shortcuts
 
-Source builds after 0.85.1 add **Tagcast website ↗** under **Settings → About & updates → Community**, and **Tagcast Website** in the desktop **Help** menu. Both open [tagcast.app](https://tagcast.app/) in your browser without changing settings or playback. These app shortcuts are not included in the existing 0.85.1 downloads; they will be part of a future release.
+Tagcast 1.0.0 includes **Tagcast website ↗** under **Settings → About & updates → Community**, and **Tagcast Website** in the desktop **Help** menu. Both open [tagcast.app](https://tagcast.app/) in your browser without changing settings or playback. These app shortcuts are included in 1.0.0.
 
 The website link is already available in the repository README and this Wiki.
 

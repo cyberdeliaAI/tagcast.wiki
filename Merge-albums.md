@@ -2,11 +2,8 @@
 
 [Documentation home](Home) · [Album pages](Album-details) · [Saving and recovery](Saving-and-history)
 
-> **Unreleased — source builds only.** Album merging is available on Tagcast's
-> development `main` branch after 0.85.1. It is **not included in the published
-> 0.85.1 downloads**; no new application release has been published for this feature.
-> These screenshots show the local test build validated on 27 October 2026,
-> which may still display a 0.85.1 version badge.
+> **Included since Tagcast 1.0.0.** These screenshots show the local test build
+> validated on 27 October 2026, which may still display an earlier version badge.
 
 Use this action when one album has been split into several native iBroadcast album entries.
 It moves their existing tracks into **one of the selected albums**. It does not create

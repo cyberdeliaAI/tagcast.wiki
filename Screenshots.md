@@ -9,7 +9,8 @@ a successful contributor test: selecting four fragments, choosing the destinatio
 reviewing eight tracks and opening the merged album. The [four-image inventory](https://github.com/cyberdeliaAI/tagcast/tree/a02a5e905e8c76f191580e1f0a00e4adcb5a2b5b/docs/screenshots/2026-10-27-album-merge)
 records original filenames and checksums. Confirmation and checking are explained in text.
 
-These are **development test-build captures** of the unreleased album-merge feature, not released 0.85.1 functionality. The version
+These are **development test-build captures** of album merging, included in the
+standalone app since 1.0.0. The version
 badge may still read 0.85.1. The existing released gallery and historical archive follow below.
 
 ## Tagcast 0.80.0 — 23 October 2026

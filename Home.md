@@ -2,7 +2,11 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your local music files stay unchanged. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 0.85.1](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.1) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.0.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.0.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+
+**Tagcast 1.0.0** adds the desktop [Mini Player](Playback-and-queue#desktop-mini-player),
+[reviewed album merging](Merge-albums), album-oriented [upload groups](Browsing-and-discovery#upload-folders-and-date-uploaded)
+and [send-once mutation handling](Saving-and-history#automatic-retries).
 
 ## Start here
 
@@ -34,13 +38,15 @@ Find your task below.
 | Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
 | See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
 
+## Tagcast 1.0.0
+
+A compact Mini Player, reviewed album merging, optional upload-folder/day browsing
+with album cards, safer interrupted saves and the patched Electron 44.9.3 runtime.
+Gapless remains experimental and off by default. [Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.0.0).
+
 ## Tagcast 0.85.1
 
 Restores the official iBroadcast Service Status panel in the standalone app, while retaining all 0.85.0 features and preferences. [Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.1).
-
-For additions prepared after this release, see [Upcoming changes](Upcoming-changes).
-
-Source builds also include [reviewed album merging](Merge-albums), with an illustrated four-step walkthrough. This unreleased feature is not in the published 0.85.1 downloads.
 
 ## Tagcast 0.85.0
 

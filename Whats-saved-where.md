@@ -46,6 +46,16 @@ Native lyrics text and public provider text have separate bounded local caches. 
 - ListenBrainz playlist URLs and cross-device queue control have explicit experimental/interoperability caveats in their guides. A mock test is not proof that your device/provider will work.
 - Tagcast does not upload music, restore a metadata-export archive, send Last.fm scrobbles or install updates automatically. Operation-specific size and batch limits stay beside their instructions.
 
+### iBroadcast account and service limits
+
+iBroadcast determines storage, bandwidth, track visibility and streaming
+entitlements. Its [announced subscription changes](https://news.ibroadcast.com/an-important-update-on-ibroadcast-s-pricing)
+introduce different account limits; plan names alone do not establish a capability.
+Tagcast uses the account capabilities returned by iBroadcast and cannot remove
+provider limits or reveal unavailable tracks. Missing music is not automatically
+evidence that Tagcast removed it. Check iBroadcast's account and Track Dashboard
+when availability differs. Tagcast itself remains free and open source.
+
 ## Terms used in the guide
 
 | Term | Meaning |

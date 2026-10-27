@@ -29,6 +29,26 @@ The compact player stays at the bottom of the window. Its cover/queue button ope
 
 *0.80.0 compact player, shown with a sample library. Select a screenshot to open the full-size image.*
 
+## Desktop Mini Player
+
+**Included since 1.0.0.** Choose **View → Open Mini
+Player**, press **Cmd/Ctrl+Shift+M**, or choose **Mini Player** in expanded Now
+playing. Artwork and track information sit above transport and a track-relative
+seek bar. Pin keeps the window on top where supported; it is unavailable on
+Linux/Wayland. Window bounds and Pin are remembered in the desktop profile.
+
+Opening it hides the main window. **Open Tagcast**, closing the Mini Player or
+returning to the main window restores the full interface and closes the compact
+window. Playback continues through the same audio element and queue, including
+supported experimental Gapless playback. It does not create a second player.
+Normal Quit still stops the app; existing unsaved-change warnings apply.
+Python/browser use retains its existing player.
+
+[![Compact Tagcast desktop Mini Player with artwork, transport and track-relative seek bar](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-26-mini-player/mini-player.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-26-mini-player/mini-player.png)
+
+*Mini Player interface, captured on 26 October 2026, with fictional track
+information and test artwork.*
+
 ## Keeping a queue
 
 **The ordinary queue is temporary.** Reloading the page or restarting Tagcast clears it and its playback position. To keep the track list, choose **Save as playlist…** and complete the separate playlist review. This does not make the current queue or position persistent.
