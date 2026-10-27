@@ -2,8 +2,8 @@
 
 [Documentation home](Home) · [Album pages](Album-details) · [Saving and recovery](Saving-and-history)
 
-> **Unreleased development version.** The implementation and platform checks are
-> available in [pull request #7](https://github.com/cyberdeliaAI/tagcast/pull/7). It is **not included in the published
+> **Unreleased — source builds only.** Album merging is available on Tagcast's
+> development `main` branch after 0.85.1. It is **not included in the published
 > 0.85.1 downloads**; no new application release has been published for this feature.
 > These screenshots show the local test build validated on 27 October 2026,
 > which may still display a 0.85.1 version badge.
