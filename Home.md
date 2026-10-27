@@ -40,6 +40,8 @@ Restores the official iBroadcast Service Status panel in the standalone app, whi
 
 For additions prepared after this release, see [Upcoming changes](Upcoming-changes).
 
+The [album-merge test walkthrough](Merge-albums) illustrates the unreleased implementation in [PR #7](https://github.com/cyberdeliaAI/tagcast/pull/7). This unreleased feature is not in the published 0.85.1 downloads.
+
 ## Tagcast 0.85.0
 
 Enable optional [experimental gapless album playback](Gapless-playback), find preferences on the dedicated [Settings page](Settings-and-help), and see official [iBroadcast service health on Overview](Browsing-and-discovery#ibroadcast-service-status). This release also includes selected-album tags, confirmed-selection clearing, Shuffle album, stable random browsing and clearer Various Artists drafts. [Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.0).

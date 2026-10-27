@@ -2,6 +2,16 @@
 
 [Documentation home](Home) · [Earlier captures and original inventories](Screenshot-history)
 
+## Album merge — development captures, 27 October 2026
+
+The [illustrated album-merge walkthrough](Merge-albums) uses four key screenshots from
+a successful contributor test: selecting four fragments, choosing the destination,
+reviewing eight tracks and opening the merged album. The [four-image inventory](https://github.com/cyberdeliaAI/tagcast/tree/a02a5e905e8c76f191580e1f0a00e4adcb5a2b5b/docs/screenshots/2026-10-27-album-merge)
+records original filenames and checksums. Confirmation and checking are explained in text.
+
+These are **development test-build captures** of the unreleased album-merge feature, not released 0.85.1 functionality. The version
+badge may still read 0.85.1. The existing released gallery and historical archive follow below.
+
 ## Tagcast 0.80.0 — 23 October 2026
 
 These captures show the **released 0.80.0 interface** using a separate fictional sample library, not a personal account. No music metadata was saved for them. The two Now playing examples were captured on 24 October from the same tagged release; their placeholder artwork is intentional.

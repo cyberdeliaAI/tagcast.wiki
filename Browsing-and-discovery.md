@@ -34,6 +34,8 @@ controls remain readable. Use Tab to focus **Track search results**, then Left/R
 to scroll; focusing a row control brings it into view. Wider windows do not add
 this extra Tab stop. Search, filtering and pagination keep their existing behaviour.
 
+**Unreleased test builds:** the [album-merge walkthrough](Merge-albums) shows page-wide selection and combining fragments into an existing album after review. These controls are not included in the released 0.85.1 downloads.
+
 ## Album pages
 
 See [Album pages](Album-details#album-pages).
