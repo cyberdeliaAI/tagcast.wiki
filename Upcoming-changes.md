@@ -4,6 +4,20 @@
 
 The latest release is **[Tagcast 0.85.1](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.1)**.
 
+## Browse upload folders and dates
+
+Unreleased source builds add optional **Upload folders** and **Date uploaded**
+pages. Both shortcuts are hidden by default, including for existing profiles.
+Enable them under **Settings → Interface → Sidebar**; the choice is remembered
+in this browser/profile.
+
+Find an original upload path or a stored upload day, then open it to see only
+its matching tracks. Search, sorting, pagination and the existing track controls
+remain available. Missing information appears under **Unknown**. These pages use
+the loaded library; they do not open local folders, scan files or convert assumed
+time zones. See [upload browsing](Browsing-and-discovery#upload-folders-and-date-uploaded).
+These shortcuts are not in the published 0.85.1 downloads.
+
 ## Merge album fragments
 
 Unreleased source builds add **Select all on this page**, an accessible **×** to

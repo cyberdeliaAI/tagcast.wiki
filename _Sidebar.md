@@ -7,6 +7,7 @@
 
 **Browse and listen**
 - [Browsing and discovery](Browsing-and-discovery)
+  - [Upload folders and dates (unreleased)](Browsing-and-discovery#upload-folders-and-date-uploaded)
   - [Album pages](Album-details)
   - [Artist pages](Artist-profiles)
   - [1001 Albums](1001-Albums)

@@ -27,6 +27,11 @@ Gapless is off by default. Server-backed preferences need the Tagcast server. **
 
 Sidebar choices are directly visible under Interface. Hide optional shortcuts or move them up/down. **Album artists**, **Albums**, **Change history**, Settings and connection controls remain available. **Restore default sidebar** resets the arrangement. Hiding a shortcut does not disable its feature; Recently played and 1001 Albums also need their separate switches.
 
+**Unreleased source builds** also offer [Upload folders and Date uploaded](Browsing-and-discovery#upload-folders-and-date-uploaded).
+These two shortcuts start hidden for both new and existing profiles. Tick either
+to show it; Restore default sidebar hides both again. They are not in the existing
+0.85.1 downloads.
+
 ## Appearance
 
 The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm** and **iBroadcast inspired** choose the palette. Opening the menu alone changes nothing; Escape or clicking outside closes it. These choices are remembered in this browser/profile and keep the current audio playing.

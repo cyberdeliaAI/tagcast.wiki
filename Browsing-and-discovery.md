@@ -36,6 +36,42 @@ this extra Tab stop. Search, filtering and pagination keep their existing behavi
 
 **Unreleased source builds:** the [album-merge walkthrough](Merge-albums) shows page-wide selection and combining fragments into an existing album after review. These controls are not included in the released 0.85.1 downloads.
 
+## Upload folders and Date uploaded
+
+**Availability:** included in unreleased source builds after 0.85.1. The existing
+0.85.1 standalone downloads do not contain these pages. See [Upcoming changes](Upcoming-changes#browse-upload-folders-and-dates).
+
+Both shortcuts are **off by default**. Open **Settings → Interface → Sidebar**
+and tick **Upload folders** and/or **Date uploaded**. This applies immediately and
+is remembered in this browser/profile. Restore default sidebar hides them again.
+
+- **Upload folders** lists the full original upload paths stored by iBroadcast.
+  Search the path, sort by name or track count, and open a row. Paths retain their
+  stored case and separators. They are historical labels, not folders Tagcast can
+  open on this computer, and are separate from playlist folders.
+- **Date uploaded** groups tracks by their stored upload day, newest first by
+  default. You can choose oldest first or most tracks instead. This date is
+  independent of release year. Missing or invalid dates and missing paths appear
+  under **Unknown**, after known groups. Dates/times are shown as stored without
+  assuming a time zone or inventing missing clock precision.
+
+Opening a group shows **only its matching tracks**. If one album was uploaded
+from different paths or on different days, its other tracks are not added to the
+results. The list supports track/artist/album/composer search, album order or
+title sorting, and 24/50/100/200 results per page. Group totals count displayed
+multi-disc sets as one album, using their matching active tracks.
+
+The controls work like Tracks search: **▶** plays from the chosen track and
+continues in album order; **+** queues one track. Open a track/album name to visit
+its album, then use Back to restore the upload group, search and page. On narrow
+screens, Tab can focus **Upload group tracks** for Left/Right scrolling; focused
+row controls are brought into view. These pages do not offer bulk edits or trash
+actions and do not change playback simply by browsing.
+
+Browsing uses only the already loaded account library. It does not request another
+library download or inspect local music files. Reload the library explicitly to
+pick up new uploads; older uploads may not contain complete upload metadata.
+
 ## Album pages
 
 See [Album pages](Album-details#album-pages).
