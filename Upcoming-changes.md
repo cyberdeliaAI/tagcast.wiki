@@ -4,10 +4,12 @@
 
 The latest release is **[Tagcast 1.0.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.0.0)**.
 
-The improvement below is available from source on `main` for the **next release**.
-It is not included in the installed 1.0.0 downloads.
+The improvements below are for the **next release**; each section identifies its
+source availability. They are not included in the installed 1.0.0 downloads.
 
 ## Album information with edition labels
+
+Available from source on `main`.
 
 Optional TheAudioDB album background text first tries the full stored album title.
 If no album matches, Tagcast can try once more without recognised trailing edition
@@ -22,6 +24,28 @@ editions are checked again on the next visit; there is no collection scan.
 
 See [optional album information](Album-details#optional-album-information) and
 [the implementation and tests](https://github.com/cyberdeliaAI/tagcast/pull/10).
+
+## Default for applying album years to tracks
+
+Available from source on `main`; see [PR #11](https://github.com/cyberdeliaAI/tagcast/pull/11).
+
+Under **Settings → Interface → Metadata editing**, enable **Apply the album release
+year to tracks by default** to preselect the existing album-editor checkbox in new
+drafts. The preference starts off and is remembered in this browser/app profile.
+No Save is needed for the preference itself; metadata still needs review and explicit
+confirmation. You can untick the checkbox for each draft. Individual track edits
+continue to take priority, and changing the preference never alters an open draft.
+
+For a selection of albums by one artist, the checkbox is preselected when you enable
+**Release year**. Disabling that field clears the checkbox. A disc set with mixed
+album years starts unchecked so its blank placeholder cannot clear track years just
+because of this preference. Explicitly applying a blank year or **0** still clears
+track years in the reviewed selection.
+
+This does not change previously saved album or track years and does not infer which
+year is correct. It is **not included in the installed 1.0.0 downloads**.
+See [metadata editing](Editing-metadata), [Settings](Settings-and-help#metadata-editing)
+and [the implementation and tests](https://github.com/cyberdeliaAI/tagcast/pull/11).
 
 ---
 

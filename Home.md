@@ -8,7 +8,8 @@ Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on
 [reviewed album merging](Merge-albums), album-oriented [upload groups](Browsing-and-discovery#upload-folders-and-date-uploaded)
 and [send-once mutation handling](Saving-and-history#automatic-retries).
 
-For the next release: [TheAudioDB album information with edition labels](Upcoming-changes#album-information-with-edition-labels).
+For the next release: [TheAudioDB album information with edition labels](Upcoming-changes#album-information-with-edition-labels)
+and [an optional default for applying album years to tracks](Upcoming-changes#default-for-applying-album-years-to-tracks).
 
 ## Start here
 

@@ -21,6 +21,15 @@ Gapless is off by default. Server-backed preferences need the Tagcast server. **
 
 - Hide the library information banner with its **×**; restore it using **Show library information banner**. Save errors and review warnings remain visible.
 
+### Metadata editing
+
+**Next release — not in the installed 1.0.0 downloads:** **Apply the album release
+year to tracks by default** preselects the album editor's existing track-year
+checkbox in new drafts. It starts off, applies immediately and is remembered in
+this browser/app profile. You can untick it per draft; review and explicit saving
+remain required. Existing drafts and saved years are unchanged. Read the
+[availability and selection rules](Upcoming-changes#default-for-applying-album-years-to-tracks).
+
 <a id="appearance-and-sidebar"></a>
 
 ## Sidebar
