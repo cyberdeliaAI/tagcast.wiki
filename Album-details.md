@@ -78,6 +78,11 @@ One exact artist/title match is required, allowing differences in case and spaci
 while preserving accents, punctuation, numbered volumes and edition/version text.
 Uncertain matches are left unresolved; some albums have no English description.
 Check the source link, since names alone cannot prove the identity of a release.
+
+**Coming in the next release:** recognised edition suffixes can be ignored in a
+second lookup when the full title finds nothing. This is available from source on
+`main`, not in the 1.0.0 downloads. See [album information with edition labels](Upcoming-changes#album-information-with-edition-labels).
+
 **1001 Albums texts take priority even when Settings → Discovery → 1001 Albums
 is off.** The setting controls the discovery page/shortcut, not album background
 texts. Opening an album checks only its own identity against the local reference;

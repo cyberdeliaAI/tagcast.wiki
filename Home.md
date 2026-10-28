@@ -8,6 +8,8 @@ Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on
 [reviewed album merging](Merge-albums), album-oriented [upload groups](Browsing-and-discovery#upload-folders-and-date-uploaded)
 and [send-once mutation handling](Saving-and-history#automatic-retries).
 
+For the next release: [TheAudioDB album information with edition labels](Upcoming-changes#album-information-with-edition-labels).
+
 ## Start here
 
 You need an iBroadcast account to use your own library. You can browse the sample library and preview metadata drafts without connecting; sample edits are never sent to iBroadcast. [Lyrics saving and extra streaming qualities require Premium](Whats-saved-where#limits-to-know-before-editing).

@@ -4,10 +4,30 @@
 
 The latest release is **[Tagcast 1.0.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.0.0)**.
 
-**No additional unreleased features are announced here.** The sections below are
-retained at their existing addresses for shared links. The first five sections
-shipped in 1.0.0; earlier sections identify their release. Use the main guides for
-current instructions.
+The improvement below is available from source on `main` for the **next release**.
+It is not included in the installed 1.0.0 downloads.
+
+## Album information with edition labels
+
+Optional TheAudioDB album background text first tries the full stored album title.
+If no album matches, Tagcast can try once more without recognised trailing edition
+labels such as **(Expanded Edition)**, **(Mono Edition)**,
+**(20th Anniversary Deluxe Edition)** or **(2011 Remastered Version)**. Bracketed
+and dash-separated recognised edition labels are also supported.
+
+The stored title and metadata stay unchanged. Each lookup still requires one exact
+artist/title result; live/remix distinctions, numbered volumes and unknown subtitles
+remain significant. Ambiguous matches stay unresolved. Older cached misses for these
+editions are checked again on the next visit; there is no collection scan.
+
+See [optional album information](Album-details#optional-album-information) and
+[the implementation and tests](https://github.com/cyberdeliaAI/tagcast/pull/10).
+
+---
+
+The remaining sections are retained at their existing addresses for shared links.
+The next five sections shipped in 1.0.0; earlier sections identify their release.
+Use the main guides for current instructions.
 
 ## Browse upload folders and dates
 
