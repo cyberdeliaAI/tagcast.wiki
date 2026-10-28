@@ -27,6 +27,18 @@ job. Resume is explicit and rechecks current values. Preparing a preview does no
 save anything. See the [cleanup instructions](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/metadata-cleanup.md) for the
 complete steps, exact genre replacement and recovery.
 
+## Album and track years (next release)
+
+The new **Album and track years** category compares the loaded library, showing
+different, mixed and missing years. Choose one album and explicitly apply its
+album year to tracks, a known track year to the album, or a known track year to
+both. The existing review and save checks remain required. The comparison stays
+open and refreshes after confirmed read-back; other cleanup drafts stay separate.
+
+See the illustrated [album and track years guide](Album-and-track-years) and
+[availability note](Upcoming-changes#compare-album-and-track-years).
+This category is not included in the installed 1.0.0 downloads.
+
 ## Split combined album artists in Cleanup
 
 Open **Overview → Metadata health → Clean up metadata…**, choose **Album artists**,

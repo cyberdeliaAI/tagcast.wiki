@@ -34,6 +34,7 @@
 
 **Maintain**
 - [Metadata cleanup](Metadata-cleanup)
+  - [Album and track years (next release)](Album-and-track-years)
 - [Trash and duplicate copies](Trash-and-duplicates)
 - [Saving, history and recovery](Saving-and-history)
 - [Export library metadata](Exporting-library-metadata)

@@ -20,6 +20,11 @@ per draft. It does not reconcile previous year differences or decide whether the
 album year or track year is correct. The installed 1.0.0 downloads retain the
 unchecked default.
 
+Also for the next release, [Album and track years](Album-and-track-years) in
+Cleanup lets you compare existing values and prepare a reviewed year change in
+either direction, or apply one chosen track year to both the album and all tracks.
+It does not infer which date is correct or change years automatically.
+
 For compilations, tick **Various Artists** beneath **Album artist**. This uses iBroadcast's native Various Artists album artist and preserves every track's artist and additional credits. Untick it to enter an album artist again. The choice is included in the normal before/after review, also for all discs of a set; when editing a selection, first enable **Change Album artist**.
 
 New album and track years must be **1800–2050**; use **0** or clear the field to remove a year. The editor and server both enforce this range, including online suggestions and album-wide track-year changes. An existing year outside the range can remain untouched while you edit other metadata.

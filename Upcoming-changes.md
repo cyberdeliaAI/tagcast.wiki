@@ -47,6 +47,26 @@ year is correct. It is **not included in the installed 1.0.0 downloads**.
 See [metadata editing](Editing-metadata), [Settings](Settings-and-help#metadata-editing)
 and [the implementation and tests](https://github.com/cyberdeliaAI/tagcast/pull/11).
 
+## Compare album and track years
+
+Available from source on `main`; see [PR #12](https://github.com/cyberdeliaAI/tagcast/pull/12).
+
+The next release adds **Overview → Metadata health → Clean up metadata… →
+Category → Album and track years**. Explicit analysis compares the already loaded
+library and shows differing, mixed and missing years without looking up dates or
+choosing which year is correct.
+
+For one album/set at a time, apply the album year to its tracks, a chosen track
+year to the album only, or a chosen track year to **the album and all tracks**.
+Mixed years require an explicit choice; matching years are not rewritten.
+Every action uses the existing before/after review, confirmation, conflict checks
+and read-back. The comparison stays open and refreshes after a confirmed save,
+preserving search, filter and position where possible. Large libraries can take
+time to read back; uncertain writes are never retried automatically.
+
+See the illustrated [album and track years guide](Album-and-track-years).
+Not included in the installed 1.0.0 downloads.
+
 ---
 
 The remaining sections are retained at their existing addresses for shared links.
