@@ -46,5 +46,6 @@
 
 **Developers**
 - [Upcoming changes (unreleased)](Upcoming-changes)
+  - [Album downloads (next release)](Upcoming-changes#album-downloads)
 - [Development and documentation](Development)
 - [Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)

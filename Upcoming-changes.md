@@ -67,6 +67,47 @@ time to read back; uncertain writes are never retried automatically.
 See the illustrated [album and track years guide](Album-and-track-years).
 Not included in the installed 1.0.0 downloads.
 
+## Album downloads
+
+Available from source on `main`; see [PR #13](https://github.com/cyberdeliaAI/tagcast/pull/13).
+**Not included in the installed 1.0.0 downloads.**
+
+Save albums as separate local audio copies using the same iBroadcast sign-in:
+
+1. Open an album and choose **⋯ → Download album…**, or tick several album cards
+   and choose **Download…**. Displayed multi-disc albums include every disc.
+2. On **Downloads**, check the albums, **Download folder** and **Quality**.
+   The folder is on the computer running Tagcast; it can also be a mounted drive.
+3. Choose **Review download →** to see the count and example filenames. No audio
+   is fetched during this review.
+4. Confirm **Start N downloads**. One file downloads at a time by default.
+   **Stop** keeps completed files; reselect and review after restarting Tagcast.
+
+Premium accounts can use **Original format** or MP3 qualities; Free accounts use
+128 kbps MP3. For current embedded tags, enable **Download Updated Metadata** in
+iBroadcast and use **iBroadcast download service** as the Original file source.
+Tagcast does not switch that setting or retag files itself. If the download service
+fails and Tagcast uses the original upload instead, a **Fallback** note identifies
+that file; later metadata edits in iBroadcast are not embedded in that copy.
+
+Existing unverified or changed files are preserved. Recognized completed downloads
+are kept, while matching interrupted streaming downloads can resume. A small hidden
+`.ibfetch.json` integrity manifest is stored beside the music. Changing quality or
+source does not replace existing completed files; use a different folder for a
+separate copy. Do not run ibfetch or another Tagcast profile into the same folder
+at the same time.
+
+Downloads leave the iBroadcast library, metadata drafts and playback queue unchanged.
+The selected albums and progress stay in this session; download options are remembered
+when you start. Up to 200 native discs / 10,000 tracks fit in one task. Advanced
+folder layout, checksums and optional work-folder settings are explained in the
+[source guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/audio-downloads.md).
+
+Tagcast deliberately covers **album downloads**. The Downloads page links to
+[ibfetch](https://github.com/cyberdeliaAI/ibfetch) for individual tracks, playlists,
+advanced filters and command-line downloads. Metadata JSON/CSV export remains
+[a separate feature](Exporting-library-metadata).
+
 ---
 
 The remaining sections are retained at their existing addresses for shared links.

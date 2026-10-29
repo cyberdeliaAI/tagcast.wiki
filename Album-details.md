@@ -31,6 +31,11 @@ another page. The + menu keeps its queue actions. **Play random album** remains
 available in All albums and discovery groups; cleanup filters and manual album
 selections hide it.
 
+**Next release, available from source:** use **⋯ → Download album…** to save
+separate local audio copies. See [album downloads](Upcoming-changes#album-downloads)
+for the reviewed workflow, quality choices and ibfetch companion. This action is
+not in the installed 1.0.0 app.
+
 ## Compact album tracklists
 
 Album tracklists keep ordinary tracks on one line. A second line shows distinct

@@ -9,8 +9,9 @@ Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on
 and [send-once mutation handling](Saving-and-history#automatic-retries).
 
 For the next release: [TheAudioDB album information with edition labels](Upcoming-changes#album-information-with-edition-labels),
-[an optional default for applying album years to tracks](Upcoming-changes#default-for-applying-album-years-to-tracks)
-and [reviewed album/track year comparisons](Album-and-track-years).
+[an optional default for applying album years to tracks](Upcoming-changes#default-for-applying-album-years-to-tracks),
+[reviewed album/track year comparisons](Album-and-track-years)
+and [album downloads](Upcoming-changes#album-downloads).
 
 ## Start here
 
