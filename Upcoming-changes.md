@@ -2,14 +2,15 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 1.0.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.0.0)**.
+The latest release is **[Tagcast 1.1.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.1.0)**.
 
-The improvements below are for the **next release**; each section identifies its
-source availability. They are not included in the installed 1.0.0 downloads.
+No further source-only changes are listed here yet. The sections below are retained
+at their existing addresses for shared links. The first four shipped in **1.1.0**;
+use the main guides for current instructions.
 
 ## Album information with edition labels
 
-Available from source on `main`.
+Included in **1.1.0**.
 
 Optional TheAudioDB album background text first tries the full stored album title.
 If no album matches, Tagcast can try once more without recognised trailing edition
@@ -27,7 +28,7 @@ See [optional album information](Album-details#optional-album-information) and
 
 ## Default for applying album years to tracks
 
-Available from source on `main`; see [PR #11](https://github.com/cyberdeliaAI/tagcast/pull/11).
+Included in **1.1.0**; see [PR #11](https://github.com/cyberdeliaAI/tagcast/pull/11).
 
 Under **Settings → Interface → Metadata editing**, enable **Apply the album release
 year to tracks by default** to preselect the existing album-editor checkbox in new
@@ -43,15 +44,15 @@ because of this preference. Explicitly applying a blank year or **0** still clea
 track years in the reviewed selection.
 
 This does not change previously saved album or track years and does not infer which
-year is correct. It is **not included in the installed 1.0.0 downloads**.
+year is correct. It is included in **1.1.0**; older 1.0.0 downloads do not include it.
 See [metadata editing](Editing-metadata), [Settings](Settings-and-help#metadata-editing)
 and [the implementation and tests](https://github.com/cyberdeliaAI/tagcast/pull/11).
 
 ## Compare album and track years
 
-Available from source on `main`; see [PR #12](https://github.com/cyberdeliaAI/tagcast/pull/12).
+Included in **1.1.0**; see [PR #12](https://github.com/cyberdeliaAI/tagcast/pull/12).
 
-The next release adds **Overview → Metadata health → Clean up metadata… →
+Tagcast 1.1.0 adds **Overview → Metadata health → Clean up metadata… →
 Category → Album and track years**. Explicit analysis compares the already loaded
 library and shows differing, mixed and missing years without looking up dates or
 choosing which year is correct.
@@ -65,48 +66,19 @@ preserving search, filter and position where possible. Large libraries can take
 time to read back; uncertain writes are never retried automatically.
 
 See the illustrated [album and track years guide](Album-and-track-years).
-Not included in the installed 1.0.0 downloads.
+Included in 1.1.0; older 1.0.0 downloads do not include it.
 
 ## Album downloads
 
-Available from source on `main`; see [PR #13](https://github.com/cyberdeliaAI/tagcast/pull/13).
-**Not included in the installed 1.0.0 downloads.**
+Included in **1.1.0**; see the [album downloads guide](Downloads) and
+[PR #13](https://github.com/cyberdeliaAI/tagcast/pull/13).
 
-Save albums as separate local audio copies using the same iBroadcast sign-in:
-
-1. Open an album and choose **⋯ → Download album…**, or tick several album cards
-   and choose **Download…**. Displayed multi-disc albums include every disc.
-2. On **Downloads**, check the albums, **Download folder** and **Quality**.
-   The folder is on the computer running Tagcast; it can also be a mounted drive.
-3. Choose **Review download →** to see the count and example filenames. No audio
-   is fetched during this review.
-4. Confirm **Start N downloads**. One file downloads at a time by default.
-   **Stop** keeps completed files; reselect and review after restarting Tagcast.
-
-Premium accounts can use **Original format** or MP3 qualities; Free accounts use
-128 kbps MP3. For current embedded tags, enable **Download Updated Metadata** in
-iBroadcast and use **iBroadcast download service** as the Original file source.
-Tagcast does not switch that setting or retag files itself. If the download service
-fails and Tagcast uses the original upload instead, a **Fallback** note identifies
-that file; later metadata edits in iBroadcast are not embedded in that copy.
-
-Existing unverified or changed files are preserved. Recognized completed downloads
-are kept, while matching interrupted streaming downloads can resume. A small hidden
-`.ibfetch.json` integrity manifest is stored beside the music. Changing quality or
-source does not replace existing completed files; use a different folder for a
-separate copy. Do not run ibfetch or another Tagcast profile into the same folder
-at the same time.
-
-Downloads leave the iBroadcast library, metadata drafts and playback queue unchanged.
-The selected albums and progress stay in this session; download options are remembered
-when you start. Up to 200 native discs / 10,000 tracks fit in one task. Advanced
-folder layout, checksums and optional work-folder settings are explained in the
-[source guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/audio-downloads.md).
-
-Tagcast deliberately covers **album downloads**. The Downloads page links to
-[ibfetch](https://github.com/cyberdeliaAI/ibfetch) for individual tracks, playlists,
-advanced filters and command-line downloads. Metadata JSON/CSV export remains
-[a separate feature](Exporting-library-metadata).
+Choose **⋯ → Download album…** or select album cards and choose **Download…**.
+Review the destination and quality before starting. Downloads use the existing
+connection, preserve existing files and leave the iBroadcast library and playback
+queue unchanged. The page links to [ibfetch](https://github.com/cyberdeliaAI/ibfetch)
+for individual tracks, playlists and advanced command-line downloads.
+Older 1.0.0 downloads do not include this feature.
 
 ---
 

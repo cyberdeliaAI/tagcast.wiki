@@ -2,10 +2,7 @@
 
 [Documentation home](Home) · [Metadata cleanup](Metadata-cleanup)
 
-**For the next release:** available from source on `main`.
-This comparison is **not included in the installed 1.0.0
-downloads**. See [Upcoming changes](Upcoming-changes#compare-album-and-track-years)
-for availability.
+**Available since Tagcast 1.1.0.** Older 1.0.0 downloads do not include this comparison.
 
 An album's release year and its track years can differ intentionally, especially
 on compilations and reissues. Tagcast shows the stored values and lets you decide
@@ -46,9 +43,9 @@ manual inspection in the album editor.
 
 [![Album and track year comparison showing mixed years, an explicit 1958 choice, and separate album-only and album-plus-all-tracks actions](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-28-year-review/year-comparison.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-28-year-review/year-comparison.png)
 
-*Development example with fictional metadata, for the next release. Choosing a
-year only prepares a draft; the 1.0.0 badge does not indicate this is already in
-the installed release.*
+*Development example with fictional metadata, captured before 1.1.0. Choosing a
+year only prepares a draft. The older 1.0.0 badge identifies the development build;
+this feature is included in 1.1.0.*
 
 ## 3. Review and confirm
 

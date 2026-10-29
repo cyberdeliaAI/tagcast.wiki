@@ -14,13 +14,12 @@ Edit one album, all discs of one set, or a selection within one album artist. Su
 
 To edit several albums, open **one album artist**, tick their album cards and edit the selection. Only the fields you enable are changed. Album year changes leave track years alone unless you tick **Also apply the release year to tracks**; individual track edits take precedence over album-wide edits.
 
-**For the next release**, a new [Metadata editing preference in Settings](Settings-and-help#metadata-editing)
+**Since 1.1.0**, a [Metadata editing preference in Settings](Settings-and-help#metadata-editing)
 can preselect this checkbox in new drafts. It starts off and can still be overridden
 per draft. It does not reconcile previous year differences or decide whether the
-album year or track year is correct. The installed 1.0.0 downloads retain the
-unchecked default.
+album year or track year is correct.
 
-Also for the next release, [Album and track years](Album-and-track-years) in
+Also since 1.1.0, [Album and track years](Album-and-track-years) in
 Cleanup lets you compare existing values and prepare a reviewed year change in
 either direction, or apply one chosen track year to both the album and all tracks.
 It does not infer which date is correct or change years automatically.

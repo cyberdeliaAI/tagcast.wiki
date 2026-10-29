@@ -23,7 +23,7 @@ Gapless is off by default. Server-backed preferences need the Tagcast server. **
 
 ### Metadata editing
 
-**Next release — not in the installed 1.0.0 downloads:** **Apply the album release
+**Since 1.1.0:** **Apply the album release
 year to tracks by default** preselects the album editor's existing track-year
 checkbox in new drafts. It starts off, applies immediately and is remembered in
 this browser/app profile. You can untick it per draft; review and explicit saving

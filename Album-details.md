@@ -31,10 +31,9 @@ another page. The + menu keeps its queue actions. **Play random album** remains
 available in All albums and discovery groups; cleanup filters and manual album
 selections hide it.
 
-**Next release, available from source:** use **⋯ → Download album…** to save
-separate local audio copies. See [album downloads](Upcoming-changes#album-downloads)
-for the reviewed workflow, quality choices and ibfetch companion. This action is
-not in the installed 1.0.0 app.
+**Since 1.1.0:** use **⋯ → Download album…** to save separate local audio copies.
+See [album downloads](Downloads) for the reviewed workflow, quality choices and
+ibfetch companion. Playback and the iBroadcast library stay unchanged.
 
 ## Compact album tracklists
 
@@ -84,9 +83,11 @@ while preserving accents, punctuation, numbered volumes and edition/version text
 Uncertain matches are left unresolved; some albums have no English description.
 Check the source link, since names alone cannot prove the identity of a release.
 
-**Coming in the next release:** recognised edition suffixes can be ignored in a
-second lookup when the full title finds nothing. This is available from source on
-`main`, not in the 1.0.0 downloads. See [album information with edition labels](Upcoming-changes#album-information-with-edition-labels).
+**Since 1.1.0:** recognised edition suffixes can be omitted in one second lookup
+when the full title finds nothing. Examples include (Expanded Edition), (Mono
+Edition), (20th Anniversary Deluxe Edition) and (2011 Remastered Version). The
+stored title stays unchanged. Unknown subtitles, live/remix distinctions and
+numbered volumes remain significant; ambiguous matches stay unresolved.
 
 **1001 Albums texts take priority even when Settings → Discovery → 1001 Albums
 is off.** The setting controls the discovery page/shortcut, not album background

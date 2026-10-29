@@ -2,7 +2,7 @@
 
 [Documentation home](Home)
 
-Tagcast runs on your computer. **Changes you approve can be saved to your iBroadcast account** and appear in other iBroadcast apps after they refresh. Other data stays in Tagcast or in one browser profile. Tagcast does not edit your local MP3, FLAC or other music files.
+Tagcast runs on your computer. **Changes you approve can be saved to your iBroadcast account** and appear in other iBroadcast apps after they refresh. Other data stays in Tagcast or in one browser profile. Tagcast does not edit existing local MP3, FLAC or other music files. Since 1.1.0, explicit album downloads can create separate local audio copies.
 
 ## Storage and synchronisation
 
@@ -20,6 +20,7 @@ Tagcast runs on your computer. **Changes you approve can be saved to your iBroad
 | Playback/source/update settings, sign-in tokens and library cache | Tagcast's settings folder, normally `~/.tagcast/` (`.tagcast` in your Windows user folder), or `TAGCAST_HOME`. | Shared by clients of that Tagcast instance. Tokens and source keys stay on the server side of the local app. |
 | Explicitly paused playlist imports, Cleanup/duplicate reports and 1001 Albums links/results | Account-specific local Tagcast files. | Retained across restarts according to each workflow. Resume and any new write still require explicit checks/review. |
 | Ordinary unsaved metadata/lyrics drafts and selected lyrics files | Memory in the current page; ordinary playlist-import drafts also use temporary server memory. | Do not rely on a reload/restart to preserve them. Explicit **Pause import** is the playlist-import exception. |
+| Downloaded album audio | The chosen folder on the computer running Tagcast; integrity manifests sit beside the music. | Creates separate copies without changing existing files or the iBroadcast library. Options persist in the Tagcast settings folder; the selection and progress remain session-local. See [Downloads](Downloads). |
 | Exported metadata or Change history | A downloaded file you choose to keep. | Read-only records, not a restore feature or a backup of audio/image files. |
 
 For operating steps, see [favourites and ratings](Ratings-and-favourites), [saving and recovery](Saving-and-history), [playlist import](Importing-playlists) and [metadata export](Exporting-library-metadata).
@@ -28,7 +29,7 @@ For operating steps, see [favourites and ratings](Ratings-and-favourites), [savi
 
 | Destination | What Tagcast sends, and when |
 | --- | --- |
-| iBroadcast | Approved sign-in requests; library/account reads; audio streaming; explicit saves. Play reporting is off by default and, if enabled, sends a track ID and timestamp. Queue synchronisation needs extra consent. |
+| iBroadcast | Approved sign-in requests; library/account reads; audio streaming; explicitly started album downloads; explicit saves. Play reporting is off by default and, if enabled, sends a track ID and timestamp. Queue synchronisation needs extra consent. |
 | Selected metadata/image sources | Artist and album search text during automatic editor lookups or explicit **Search**; image downloads when requested. Some sources need your own key. Disable individual sources or automatic lookup in Settings. |
 | TheAudioDB biographies / album information | A visited artist name, or primary album artist and full title, when the corresponding opt-in switch is enabled and no current cached result is available. No library-wide scan. |
 | LRCLIB | Track title, performer and known duration only when you choose **Find lyrics on LRCLIB**. Lyrics-file import does not contact LRCLIB. |

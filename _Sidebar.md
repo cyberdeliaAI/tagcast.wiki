@@ -34,9 +34,10 @@
 
 **Maintain**
 - [Metadata cleanup](Metadata-cleanup)
-  - [Album and track years (next release)](Album-and-track-years)
+  - [Album and track years](Album-and-track-years)
 - [Trash and duplicate copies](Trash-and-duplicates)
 - [Saving, history and recovery](Saving-and-history)
+- [Download album audio](Downloads)
 - [Export library metadata](Exporting-library-metadata)
 
 **Settings and help**
@@ -46,6 +47,5 @@
 
 **Developers**
 - [Upcoming changes (unreleased)](Upcoming-changes)
-  - [Album downloads (next release)](Upcoming-changes#album-downloads)
 - [Development and documentation](Development)
 - [Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)

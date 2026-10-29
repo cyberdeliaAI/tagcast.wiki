@@ -1,17 +1,14 @@
 # Tagcast documentation
 
-Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your local music files stay unchanged. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
+Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged; optional album downloads create separate copies. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.0.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.0.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.1.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.1.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
-**Tagcast 1.0.0** adds the desktop [Mini Player](Playback-and-queue#desktop-mini-player),
-[reviewed album merging](Merge-albums), album-oriented [upload groups](Browsing-and-discovery#upload-folders-and-date-uploaded)
-and [send-once mutation handling](Saving-and-history#automatic-retries).
-
-For the next release: [TheAudioDB album information with edition labels](Upcoming-changes#album-information-with-edition-labels),
-[an optional default for applying album years to tracks](Upcoming-changes#default-for-applying-album-years-to-tracks),
-[reviewed album/track year comparisons](Album-and-track-years)
-and [album downloads](Upcoming-changes#album-downloads).
+**Tagcast 1.1.0** adds reviewed [album downloads](Downloads),
+[album/track year comparisons](Album-and-track-years), an optional
+[album-year editing default](Settings-and-help#metadata-editing) and
+[TheAudioDB edition-label matching](Album-details#optional-album-information).
+The desktop Mini Player, album merging and existing player remain available.
 
 ## Start here
 
@@ -38,10 +35,17 @@ Find your task below.
 | Find metadata or change images | [Online sources and keys](Online-sources) · [Artwork and artist images](Artwork-and-artist-images) |
 | Read or import lyrics | [Track and album lyrics](Lyrics) · [Import LRC/TXT files](Importing-lyrics) |
 | Clean up or remove copies | [Metadata cleanup](Metadata-cleanup) · [Trash and duplicates](Trash-and-duplicates) |
+| Save album audio to this computer | [Album downloads and ibfetch](Downloads) |
 | Check a save or export my metadata | [Saving and history](Saving-and-history) · [Metadata export](Exporting-library-metadata) |
 | Change settings or use the keyboard | [Settings and help](Settings-and-help) |
 | Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
 | See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
+
+## Tagcast 1.1.0
+
+Reviewed album downloads, practical release-year reconciliation, an optional
+album-to-track year default and better background-information matching for editions.
+[Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.1.0).
 
 ## Tagcast 1.0.0
 
