@@ -38,6 +38,7 @@ Find your task below.
 | Save album audio to this computer | [Album downloads and ibfetch](Downloads) |
 | Check a save or export my metadata | [Saving and history](Saving-and-history) · [Metadata export](Exporting-library-metadata) |
 | Change settings or use the keyboard | [Settings and help](Settings-and-help) |
+| Preview custom colour themes | [Custom themes and Amber Original JSON](Custom-themes) — local test build only |
 | Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
 | See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
 

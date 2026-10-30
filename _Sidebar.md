@@ -42,6 +42,7 @@
 
 **Settings and help**
 - [Settings](Settings-and-help)
+  - [Custom themes (preview)](Custom-themes)
 - [Troubleshooting](Troubleshooting)
 - [Screenshots](Screenshots)
 

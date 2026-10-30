@@ -44,6 +44,8 @@ to show it; Restore default sidebar hides both again.
 
 The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm** and **iBroadcast inspired** choose the palette. Opening the menu alone changes nothing; Escape or clicking outside closes it. These choices are remembered in this browser/profile and keep the current audio playing.
 
+**Preview:** a custom theme editor with JSON import/export is available in the local test build, not in public 1.1.0 downloads. See [Custom themes](Custom-themes) for the illustrated Amber Original example and downloadable JSON.
+
 <a id="complete-library-metadata-exports"></a>
 
 ## Export library metadata

@@ -4,9 +4,26 @@
 
 The latest release is **[Tagcast 1.1.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.1.0)**.
 
-No further source-only changes are listed here yet. The sections below are retained
-at their existing addresses for shared links. The first four shipped in **1.1.0**;
-use the main guides for current instructions.
+The custom-theme preview below is in local testing and has not been released.
+Historical sections remain at their existing addresses for shared links and state
+which release included them.
+
+## Custom colour themes
+
+**Local test build only — not in the public 1.1.0 downloads.**
+
+The planned **Settings → Appearance** theme editor previews colour changes,
+stores separate Light/Dark variants locally and offers explicit **Save theme** or
+**Save & use**. JSON import/export shares one theme without account or library data;
+imports become new unsaved previews and preserve existing themes.
+
+See the illustrated [Custom themes guide](Custom-themes), including the
+**Amber · Original (ibfetch)** screenshot and downloadable theme file.
+
+---
+
+The next four sections shipped in **1.1.0**; use the main guides for current
+released instructions.
 
 ## Album information with edition labels
 
