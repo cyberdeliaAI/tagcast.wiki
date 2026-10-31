@@ -2,10 +2,8 @@
 
 [Documentation home](Home) · [Settings and help](Settings-and-help#appearance)
 
-**Preview feature:** the custom theme editor and JSON import/export are currently
-available in the local test build. They are **not included in the public Tagcast
-1.1.0 downloads**. This page previews a planned update; no release number is
-assigned yet. See [Upcoming changes](Upcoming-changes#custom-colour-themes).
+Available in **Tagcast 1.2.0**. Open **Settings → Appearance**, or
+**Theme → Edit themes…**, to create, preview and share your own colour themes.
 
 ## Amber Original example
 
@@ -18,7 +16,7 @@ existing layout and controls.
 
 *Amber · Original (ibfetch), shown with Dark colours and Auto appearance in the
 local macOS test build, 30 October 2026. The 1.1.0 footer is the test build's version
-label; the custom-theme controls are not part of the public 1.1.0 release.*
+label. These controls are included in 1.2.0.*
 
 **[Download Amber Original JSON](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/themes/ibfetch-amber-original.json)**
 
@@ -26,7 +24,7 @@ label; the custom-theme controls are not part of the public 1.1.0 release.*
 
 1. Save the linked file as **ibfetch-amber-original.json**. If your browser displays
    JSON text, save that file with its `.json` extension.
-2. In a build that includes the theme editor, open **Settings → Appearance**.
+2. Open **Settings → Appearance**.
 3. Choose **Import JSON…** and select the file.
 4. Check the component preview. Switch between **Light** and **Dark** to inspect
    both colour variants; this does not change the app's appearance preference.

@@ -44,7 +44,7 @@ to show it; Restore default sidebar hides both again.
 
 The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm** and **iBroadcast inspired** choose the palette. Opening the menu alone changes nothing; Escape or clicking outside closes it. These choices are remembered in this browser/profile and keep the current audio playing.
 
-**Preview:** a custom theme editor with JSON import/export is available in the local test build, not in public 1.1.0 downloads. See [Custom themes](Custom-themes) for the illustrated Amber Original example and downloadable JSON.
+**Since 1.2.0:** the custom theme editor offers separate Light/Dark variants, a component preview and JSON import/export. Changes apply only when saved. See [Custom themes](Custom-themes) for the illustrated Amber Original example and downloadable JSON.
 
 <a id="complete-library-metadata-exports"></a>
 
@@ -125,3 +125,18 @@ Use Tab/Shift+Tab to move through controls; focused buttons show an outline. Arr
 When the narrow Tracks table needs horizontal scrolling, Tab reaches **Track search results**, then Left/Right scrolls it. On supported browsers/operating systems, media keys control playback; availability varies. Native audio controls keep their standard keyboard behaviour. These are contextual controls, not a separate global shortcut system.
 
 See [Troubleshooting](Troubleshooting) for missing controls, an older interface or unexpected save results.
+
+## Music uploads
+
+**Since 1.2.0**, **Data & exports → Music uploads** offers an off-by-default
+**Enable music uploads** setting. Save it first, then use **Approve upload
+permission…** to reconnect if needed. Once permission is approved, the button is
+hidden and Settings confirms approval. **Open Uploads →** goes to the reviewed
+selection workflow. Enabling or authorizing does not send audio; only explicit
+**Start uploads** does. See [Music uploads](Music-uploads).
+
+## Remembered desktop window size
+
+The desktop app remembers resized main and Mini Player windows in its own profile.
+This does not change the Now playing Fullscreen / In app window preference or add
+another playback engine.

@@ -38,11 +38,12 @@
 - [Trash and duplicate copies](Trash-and-duplicates)
 - [Saving, history and recovery](Saving-and-history)
 - [Download album audio](Downloads)
+- [Upload local music](Music-uploads)
 - [Export library metadata](Exporting-library-metadata)
 
 **Settings and help**
 - [Settings](Settings-and-help)
-  - [Custom themes (preview)](Custom-themes)
+  - [Custom themes](Custom-themes)
 - [Troubleshooting](Troubleshooting)
 - [Screenshots](Screenshots)
 

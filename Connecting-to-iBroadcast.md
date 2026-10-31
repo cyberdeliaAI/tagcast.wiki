@@ -14,23 +14,25 @@ iBroadcast website; your password stays on iBroadcast.
 2. Click **Connect iBroadcast** near the bottom of the **left sidebar**. You can
    also click **Demo · Connect** at the **top right**. On a small screen, open the
    navigation menu to reach the sidebar controls.
-3. Choose **Sign in with a code**. For an older custom registration, see [Existing custom app registrations](#existing-custom-app-registrations).
-4. Tagcast displays a short code. Click **Open iBroadcast sign-in** to open the
-   iBroadcast website in your browser. Leave Tagcast open while you finish the
-   next steps there.
-5. On the iBroadcast website, sign in to your account, or choose **Continue as**
-   your account if you are already signed in. Enter the code shown in Tagcast if
-   the website asks for it; the link may fill it in automatically.
-6. **Allow Tagcast access to your iBroadcast account.** The permission page asks
-   to read and edit your music library and read your account information. Review
-   the requested permissions, then click **Allow** to continue. Your password
-   stays on the iBroadcast website.
-7. After the success message (for example, **“Tagcast has been successfully authorized. You may now return to your device.”**), switch back to the **Tagcast window you started
-   from**. If you use the Python/browser version, return to its Tagcast browser
-   tab. Here, “your device” means the computer running Tagcast; no second device
-   or phone is required.
+3. Choose **Sign in with iBroadcast**. In the desktop app, iBroadcast opens in a
+   dedicated sign-in window. Browser use opens iBroadcast in your browser.
+4. Sign in there, or choose **Continue as** if your account is already signed in.
+   Your password stays on iBroadcast.
+5. Review and allow the requested permissions. Optional features such as uploads
+   and queue synchronization request their extra permissions only when enabled.
+6. Keep Tagcast open. It checks for approval automatically and returns to the app
+   when authorization completes. If the sign-in window cannot open, use the
+   displayed code and browser link instead. For older custom registrations, see
+   [Existing custom app registrations](#existing-custom-app-registrations).
 
-![Tagcast's connection dialog, with direct code sign-in and no client ID setup](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/connect-ibroadcast.png)
+The desktop sign-in window is restricted to the official authorization flow. It
+cannot browse the Tagcast interface or access your local files. Closing it cancels
+that attempt; no new music is uploaded simply by authorizing access.
+
+![Earlier Tagcast connection dialog with the code sign-in fallback and no client ID setup](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/connect-ibroadcast.png)
+
+*Earlier-interface example: 1.2.0 offers Sign in with iBroadcast first and keeps
+the code/browser link as a fallback.*
 
 ## After you allow access
 
@@ -65,7 +67,7 @@ itself does not display your collection.
    the permission step on the iBroadcast website, then return to Tagcast and
    leave its sign-in dialog open. If the code has expired, start again with a
    new code.
-5. If Tagcast shows an error, or still offers **Sign in with a code** after you
+5. If Tagcast shows an error, or still offers **Sign in with iBroadcast** after you
    approved access, note the exact message. If reloading returns to the demo,
    look for a **Could not load your library: …** message.
 

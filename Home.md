@@ -2,20 +2,19 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged; optional album downloads create separate copies. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.1.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.1.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.2.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.2.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
-**Tagcast 1.1.0** adds reviewed [album downloads](Downloads),
-[album/track year comparisons](Album-and-track-years), an optional
-[album-year editing default](Settings-and-help#metadata-editing) and
-[TheAudioDB edition-label matching](Album-details#optional-album-information).
-The desktop Mini Player, album merging and existing player remain available.
+**Tagcast 1.2.0** adds [custom colour themes and JSON sharing](Custom-themes),
+[reviewed music uploads](Music-uploads), less repeated library processing and a
+more convenient desktop sign-in. macOS downloads are now Developer ID signed and
+notarized by Apple. Existing downloads, year tools, Mini Player and playback remain.
 
 ## Start here
 
 You need an iBroadcast account to use your own library. You can browse the sample library and preview metadata drafts without connecting; sample edits are never sent to iBroadcast. [Lyrics saving and extra streaming qualities require Premium](Whats-saved-where#limits-to-know-before-editing).
 
 1. [Install the package for your computer](Getting-started), or choose the Python/browser route.
-2. [Connect iBroadcast with a sign-in code](Connecting-to-iBroadcast). Keep Tagcast open while you approve access on the iBroadcast website.
+2. [Connect iBroadcast](Connecting-to-iBroadcast). Keep Tagcast open while you approve access on the iBroadcast website.
 3. Open **Album artists**, **Albums** or **Tracks** to find music, then choose **Play album** or ▶ beside a track. You can use Tagcast as a player without editing anything.
 4. To edit, open an album and choose **Edit → Review draft →**. Check the before/after values before confirming **Save N records to iBroadcast**. First check the [multi-disc setting](Saving-and-history#combine-multi-disc-album-sets).
 
@@ -38,9 +37,17 @@ Find your task below.
 | Save album audio to this computer | [Album downloads and ibfetch](Downloads) |
 | Check a save or export my metadata | [Saving and history](Saving-and-history) · [Metadata export](Exporting-library-metadata) |
 | Change settings or use the keyboard | [Settings and help](Settings-and-help) |
-| Preview custom colour themes | [Custom themes and Amber Original JSON](Custom-themes) — local test build only |
+| Create or share colour themes | [Custom themes and Amber Original JSON](Custom-themes) |
+| Add local music to iBroadcast | [Reviewed music uploads](Music-uploads) |
 | Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
 | See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
+
+## Tagcast 1.2.0
+
+Custom colour themes, JSON import/export, optional reviewed music uploads, faster
+repeated album summaries, dedicated desktop sign-in and remembered window sizes.
+The macOS packages are Developer ID signed and notarized; Windows signing is pending.
+[Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.2.0).
 
 ## Tagcast 1.1.0
 

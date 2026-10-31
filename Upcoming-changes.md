@@ -2,23 +2,40 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 1.1.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.1.0)**.
+The latest release is **[Tagcast 1.2.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.2.0)**.
 
-The custom-theme preview below is in local testing and has not been released.
+The custom themes and uploads described below shipped in **1.2.0**.
 Historical sections remain at their existing addresses for shared links and state
 which release included them.
 
 ## Custom colour themes
 
-**Local test build only — not in the public 1.1.0 downloads.**
+**Included in 1.2.0.**
 
-The planned **Settings → Appearance** theme editor previews colour changes,
+The **Settings → Appearance** theme editor previews colour changes,
 stores separate Light/Dark variants locally and offers explicit **Save theme** or
 **Save & use**. JSON import/export shares one theme without account or library data;
 imports become new unsaved previews and preserve existing themes.
 
 See the illustrated [Custom themes guide](Custom-themes), including the
 **Amber · Original (ibfetch)** screenshot and downloadable theme file.
+
+## Reviewed music uploads
+
+Included in **1.2.0**. Enable uploads explicitly in **Settings → Data & exports**,
+approve the additional permission, then choose files or a folder on **Uploads**.
+Prepare and review first; only **Start uploads** sends audio. Files are sent one
+at a time, byte-identical files are skipped and uncertain results are never
+retried automatically. There is no watch-folder synchronization or deletion.
+See [Music uploads](Music-uploads).
+
+## Desktop sign-in, performance and signed Mac downloads
+
+Included in **1.2.0**. The desktop app opens a restricted iBroadcast sign-in window
+and remembers window sizes. Repeated library responses reuse summaries from the
+same loaded snapshot; fresh save checks and read-back remain unchanged. macOS
+Apple Silicon and Intel downloads are Developer ID signed and notarized by Apple.
+See [installation](Getting-started) and [connection](Connecting-to-iBroadcast).
 
 ---
 
