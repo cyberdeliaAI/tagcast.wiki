@@ -2,6 +2,14 @@
 
 [Documentation home](Home) · [Earlier captures and original inventories](Screenshot-history)
 
+## Music uploads — Tagcast 1.2.0, 31 October 2026
+
+![Tagcast 1.2.0 Uploads page in Amber Original, showing a FLAC file uploading, queued tracks grouped by album folder, a progress bar, Pause after this file and Stop controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/2858d30cce7420bc7dc94cc8db080a05c08f5ea4/docs/screenshots/2026-10-31-uploads/upload-progress.png)
+
+*Tagcast 1.2.0 with the Amber · Original custom theme. The current file uploads while the remaining tracks wait in the queue; Pause and Stop stay beside the progress information.*
+
+This contributor-supplied capture shows an actual upload in the released 1.2.0 interface, rather than the fictional sample library used below. See [Music uploads](Music-uploads#start-and-follow-progress) for preparation, progress, pause/stop and result explanations.
+
 ## Album merge — development captures, 27 October 2026
 
 The [illustrated album-merge walkthrough](Merge-albums) uses four key screenshots from

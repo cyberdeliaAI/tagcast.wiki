@@ -39,6 +39,10 @@ Only **Start uploads** sends files marked **Ready to upload**, one at a time.
 Results are grouped by source folder. The reviewed selection is locked until
 **Change selection**; reviews expire after 15 minutes or a library change.
 
+![Tagcast 1.2.0 Uploads page in Amber Original, showing a FLAC file uploading, queued tracks grouped by album folder, a progress bar, Pause after this file and Stop controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/2858d30cce7420bc7dc94cc8db080a05c08f5ea4/docs/screenshots/2026-10-31-uploads/upload-progress.png)
+
+*Tagcast 1.2.0 with the Amber · Original custom theme. The current file uploads while the remaining tracks wait in the queue; Pause and Stop stay beside the progress information.*
+
 - **Pause after this file** pauses between files; Resume continues the current job.
 - **Stop** interrupts preparation or an active transfer where possible. A file
   already sent may still arrive in iBroadcast.
