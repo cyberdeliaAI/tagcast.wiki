@@ -5,6 +5,19 @@
 Available in **Tagcast 1.2.0**. Open **Settings → Appearance**, or
 **Theme → Edit themes…**, to create, preview and share your own colour themes.
 
+## Download a theme
+
+Browse the **[theme collection on tagcast.app](https://tagcast.app/themes.html)** for
+**Nord, Solarized, Gruvbox, Catppuccin and Rosé Pine**. Each includes Light and Dark
+colours, with screenshots to compare them before downloading. Choose one JSON file
+or download all five in a ZIP, then import a file through **Settings → Appearance**
+and choose **Save & use**. No app update is needed with Tagcast 1.2.0 or later.
+
+These are independent Tagcast adaptations of the original palettes, with small
+readability adjustments and source/licence credits. The
+[JSON sources and attribution](https://github.com/cyberdeliaAI/tagcast/tree/main/docs/themes)
+are also available on GitHub. The Amber Original example below remains available.
+
 ## Amber Original example
 
 A charcoal-grey interface with amber highlights, adapted from **Amber · Original**
