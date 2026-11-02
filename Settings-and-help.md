@@ -42,7 +42,7 @@ to show it; Restore default sidebar hides both again.
 
 ## Appearance
 
-The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm** and **iBroadcast inspired** choose the palette. Opening the menu alone changes nothing; Escape or clicking outside closes it. These choices are remembered in this browser/profile and keep the current audio playing.
+The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm**, **iBroadcast inspired** and **Apple Music Classic** (since 1.3.0) choose the palette. Opening the menu alone changes nothing; Escape or clicking outside closes it. These choices are remembered in this browser/profile and keep the current audio playing.
 
 **Since 1.2.0:** the custom theme editor offers separate Light/Dark variants, a component preview and JSON import/export. Changes apply only when saved. See [Custom themes](Custom-themes) for the illustrated Amber Original example and downloadable JSON.
 
@@ -77,6 +77,11 @@ Tagcast 1.0.0 includes the desktop [Mini Player](Playback-and-queue#desktop-mini
 Its Pin and window size are desktop-profile choices, separate from the expanded
 Now playing view. Opening it preserves the current audio and queue.
 
+**Since 1.3.0**, **Now playing lyrics** selects native-only or the online source
+order, with a separate optional cover background. These browser/profile choices
+apply immediately and do not save lyrics. See [the lyrics guide](Lyrics#now-playing-lyrics).
+The optional live spectrum also belongs to Playback and can be switched off.
+
 ## Devices & queue synchronisation
 
 **Enable queue synchronisation and remote control** is off by default. Save first, then use **Reconnect iBroadcast** to approve queue permissions. **Devices** controls connection or remote-device choice; enabling the setting alone does not start local playback. Read the [experimental remote-control guide](Queue-synchronisation) before using it.
@@ -99,7 +104,7 @@ Now playing view. Opening it preserves the current audio and queue.
 
 Select the providers used for metadata, image and lyrics suggestions. A selected source requiring a key stays unavailable until a key is provided. Disabling a source keeps its saved/environment key. **Remove** deletes a saved key separately from unchecking the source; because it submits the current server-settings form, review other pending preferences before using it. Environment-provided keys must be managed outside Tagcast.
 
-**Look up an album in selected sources as soon as you open it** controls automatic editor lookups. Turning this off still permits explicit **Search** with selected sources. The biographies/album-information switches above are independent; LRCLIB is only contacted by explicit lyrics lookup. See [source details and keys](Online-sources).
+**Look up an album in selected sources as soon as you open it** controls automatic editor lookups. Turning this off still permits explicit **Search** with selected sources. The biographies/album-information switches above are independent; LRCLIB is contacted by explicit Find lyrics or the separately enabled online Now playing mode while its Lyrics view is open. iBroadcast only remains the display default. See [source details and keys](Online-sources).
 
 ## Tagcast updates
 

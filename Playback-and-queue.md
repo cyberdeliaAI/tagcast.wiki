@@ -149,6 +149,18 @@ window. No extra album or track details are downloaded for this view.
 
 *0.80.0 sample library with placeholder artwork and In app window selected.*
 
+## Lyrics and optional spectrum
+
+Since 1.3.0, the expanded view's **Lyrics** button can follow timed text from
+Unison and LRCLIB when you opt into online sources. iBroadcast only is the default.
+See [Now playing lyrics](Lyrics#now-playing-lyrics) for source order, following,
+cover colours and privacy. Displaying text never saves it to iBroadcast.
+
+An optional live spectrum in **Settings → Playback** offers placements next to
+the title, over the cover or along the top edge. Where capture is supported,
+animated bars can mark the playing row. It observes the existing player, leaves
+output selection unchanged and respects reduced motion. Choose Off to disable it.
+
 ## Play reporting
 
 **Off by default.** Enable **Settings → Playback → Record played tracks in iBroadcast**, then **Save**, to report Tagcast plays. A track ID and UTC timestamp are sent after **more than ten seconds of actual listening**. Pauses, buffering and seeking do not count. Each playback sends at most one play; replaying a track starts another. Enabling midway counts from that moment, without backfilling earlier plays or skips.

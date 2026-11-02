@@ -39,3 +39,13 @@ refresh without changing its draft, playback or queue.
 The separate **Artist biographies** and **Album information** switches control
 TheAudioDB background texts. Source switches apply to suggestions. No music
 metadata is changed.
+
+## Online lyrics
+
+Since 1.3.0, expanded Now playing can use optional **Unison → LRCLIB** lyrics.
+Choose the source order in **Settings → Playback → Now playing lyrics**;
+iBroadcast only remains the default. The LRCLIB source switch also controls this
+fallback. Temporary display sends title, artist, album and known duration but
+never audio or account credentials. It does not save lyrics. Explicit **Find
+lyrics** in the editor uses LRCLIB only and retains its separate reviewed plain-text
+save workflow. See [Lyrics](Lyrics) for timing, matching, caches and privacy.

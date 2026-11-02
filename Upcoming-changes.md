@@ -2,7 +2,15 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 1.2.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.2.0)**.
+The latest release is **[Tagcast 1.3.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.3.0)**.
+
+## Online lyrics, Apple Music Classic and stabilization
+
+**Included in 1.3.0.** Follow [Now playing lyrics](Lyrics#now-playing-lyrics), use
+the improved explicit [Find lyrics](Lyrics#find-on-lrclib), or choose
+[Apple Music Classic](Custom-themes#apple-music-classic). The optional spectrum
+and focused sign-in, queue, Cleanup, artwork and download fixes are included too.
+These are released features; the existing sections below keep their shared addresses.
 
 The custom themes and uploads described below shipped in **1.2.0**.
 Historical sections remain at their existing addresses for shared links and state

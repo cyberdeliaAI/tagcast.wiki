@@ -5,6 +5,20 @@
 Available in **Tagcast 1.2.0**. Open **Settings → Appearance**, or
 **Theme → Edit themes…**, to create, preview and share your own colour themes.
 
+## Apple Music Classic
+
+**Since 1.3.0**, choose **Theme → Colour → Apple Music Classic** beside Forest,
+Ocean, Warm and iBroadcast inspired. White/pale-grey Light colours and charcoal
+Dark colours use red/pink accents and sidebar icons. No JSON import is required.
+This is an independent Tagcast adaptation, not an Apple endorsement; Tagcast's
+existing logo, typography and components remain.
+
+The editor also offers an optional **Sidebar icons** colour for each variant.
+Leave it inherited to keep the previous behaviour. Existing theme files without
+this colour role remain compatible. A theme containing the new `nav-icon` role
+or based on `apple` requires 1.3.0 or later; older apps cannot import that newer
+format unchanged. Light/Dark/Auto stays separate from palette selection.
+
 ## Download a theme
 
 Browse the **[theme collection on tagcast.app](https://tagcast.app/themes.html)** for

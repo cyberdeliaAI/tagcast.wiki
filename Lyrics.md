@@ -4,6 +4,48 @@
 
 Read saved lyrics, explicitly look up a track on LRCLIB, or use the separate reviewed lyrics editor. To bring your own files, see [LRC/TXT import](Importing-lyrics).
 
+## Now playing lyrics
+
+**Since 1.3.0**, open expanded **Now playing → Lyrics**. The separate queue-side
+panel and album Lyrics labels continue to show known native text; the large view
+adds optional online lyrics and timing.
+
+Under **Settings → Playback → Now playing lyrics**, choose:
+
+- **iBroadcast only** — default; no public lyrics lookup.
+- **iBroadcast first · Unison → LRCLIB fallback** — saved text takes priority.
+- **Unison → LRCLIB first · iBroadcast fallback** — online text first, then saved text.
+
+Public lookup runs while the expanded lyrics view is open and an online mode is
+selected. Unison has priority over LRCLIB when it returns usable text, including
+line-timed or untimed lyrics. The LRCLIB switch under **Sources & keys** also
+controls its fallback. Missing coverage or rate limits may leave no result; use
+the offered Retry when available. Merely enabling a mode does not scan albums.
+
+Line timing follows the active line; supported word/segment timing adds a moving
+underline. Plain lyrics remain readable without timing. Seeking, pause/resume,
+playback speed and compatible Gapless Playback follow the existing player clock.
+Scroll manually to stop following, then use **Follow lyrics** to rejoin.
+Enable the separate cover-background preference for colours from the artwork.
+
+![Expanded Now playing with Tracy Chapman's Crossroads artwork, LRCLIB line-synchronised lyrics, the active line highlighted and a cover-coloured background](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-11-02-lyrics/now-playing-lyrics.png)
+
+*Contributor's local test capture, 2 November 2026, showing the feature included in
+1.3.0. This example has LRCLIB line timing; it does not demonstrate word timing.
+Artwork and text stay beside the same playback controls.*
+
+Online results show their source attribution and stay in bounded temporary memory.
+They are not automatically saved to iBroadcast, a lyrics database or the editor.
+Title, track artist, album and known duration are sent to the chosen public sources;
+no audio, account credentials or saved native lyrics text is sent. Closing the
+lyrics view, hiding the app or choosing iBroadcast only stops new lookups.
+Existing requests may finish, but obsolete results cannot replace the current track.
+Provider coverage and contributed timing may be imperfect; no universal timing
+accuracy is promised. Reading online lyrics does not require saving them.
+
+For deliberately saving ordinary text, use [Find on LRCLIB](#find-on-lrclib) and
+the separate reviewed editor workflow. Unison remains display-only.
+
 ## Track lyrics
 
 [Read known text](#read-known-lyrics) · [Check an album](#check-an-album) · [Find on LRCLIB](#find-on-lrclib) · [Edit and save](#edit-and-save-lyrics)
@@ -51,13 +93,21 @@ not offered for playlists. Opening an album or its menu does not start a check.
 ### Find on LRCLIB
 
 When no native text is available, **Find lyrics on LRCLIB** explicitly sends the
-track's title, performing artist and known duration to the free public service.
-Full title/version and artist must match; known durations must be within two seconds.
+track's title, performing artist, album and known duration to the free public service.
+Since 1.3.0, bounded search requests try the full names and conservative variants,
+then an exact get request if needed. Known durations must be within two seconds;
+recognized release labels and whole artist credits may be matched while live,
+acoustic, remix and other recording distinctions stay meaningful. Unknown durations
+require full names, album identity and an unambiguous result. Temporary service
+failures offer recovery instead of being retained as a permanent missing match.
 A missing result is kept visible, and instrumental recordings are labelled.
 LRCLIB can be disabled under **Settings → Online sources & keys**. Public results
 are cached separately on this computer in `lyrics.sqlite3`, up to 1,000 entries /
 10 MB. Found text lasts 30 days; missing results last one day. Native lyrics take
-priority over a public cached result. There is no synchronised scrolling.
+priority over a public cached result. The editor prefers ordinary text, or converts
+supported timed results to plain text; timecodes are never saved to iBroadcast.
+Finding does not fill the draft or save anything: **Use these lyrics → Review → Save**
+remains explicit. The separate Now playing display below can follow timing.
 
 ### Edit and save lyrics
 

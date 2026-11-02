@@ -2,6 +2,14 @@
 
 [Documentation home](Home) · [Earlier captures and original inventories](Screenshot-history)
 
+## Now playing lyrics — 2 November 2026
+
+![Now playing with Crossroads artwork, LRCLIB timed lines, the current line highlighted and the same player controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-11-02-lyrics/now-playing-lyrics.png)
+
+*Contributor's local test capture of the feature shipped in 1.3.0. LRCLIB line
+timing is shown here, not word timing. See [Lyrics](Lyrics#now-playing-lyrics)
+for source choices and temporary display versus reviewed saves.*
+
 ## Music uploads — Tagcast 1.2.0, 31 October 2026
 
 ![Tagcast 1.2.0 Uploads page in Amber Original, showing a FLAC file uploading, queued tracks grouped by album folder, a progress bar, Pause after this file and Stop controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/2858d30cce7420bc7dc94cc8db080a05c08f5ea4/docs/screenshots/2026-10-31-uploads/upload-progress.png)

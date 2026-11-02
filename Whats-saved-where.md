@@ -32,7 +32,8 @@ For operating steps, see [favourites and ratings](Ratings-and-favourites), [savi
 | iBroadcast | Approved sign-in requests; library/account reads; audio streaming; explicitly started album downloads; explicit saves. Play reporting is off by default and, if enabled, sends a track ID and timestamp. Queue synchronisation needs extra consent. |
 | Selected metadata/image sources | Artist and album search text during automatic editor lookups or explicit **Search**; image downloads when requested. Some sources need your own key. Disable individual sources or automatic lookup in Settings. |
 | TheAudioDB biographies / album information | A visited artist name, or primary album artist and full title, when the corresponding opt-in switch is enabled and no current cached result is available. No library-wide scan. |
-| LRCLIB | Track title, performer and known duration only when you choose **Find lyrics on LRCLIB**. Lyrics-file import does not contact LRCLIB. |
+| Unison / LRCLIB display | Track title, artist, album and known duration while the expanded Lyrics view is open and online lyrics are enabled. Temporary memory only; no automatic save. Native-only is the default. |
+| LRCLIB editor lookup | Track title, performer, album and known duration when you choose **Find lyrics on LRCLIB**. Ordinary text enters the separate bounded public cache; Use, Review and Save remain explicit. Lyrics-file import does not contact LRCLIB. |
 | GitHub | Public update checks, at most daily unless requested manually. No iBroadcast credentials or library data are sent for update checks. Opening project/help links uses your normal browser connection. |
 | Local 1001 Albums comparison | The comparison runs on this computer. Reading bundled background text does not contact Wikipedia or 1001 Albums Generator; attribution links are optional external navigation. |
 
