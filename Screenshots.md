@@ -2,6 +2,16 @@
 
 [Documentation home](Home) · [Earlier captures and original inventories](Screenshot-history)
 
+## Optional CD view — local test captures, 3 November 2026
+
+The [illustrated CD-view preview](Playback-and-queue#optional-cd-view-unreleased)
+shows both the [CD and track information](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/c330013c08d215981ee9b132f62e6be0d7c8da6e/docs/screenshots/2026-11-03-cd-view/cd-view.png)
+and [CD beside timed lyrics](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/c330013c08d215981ee9b132f62e6be0d7c8da6e/docs/screenshots/2026-11-03-cd-view/cd-view-lyrics.png).
+These contributor-supplied local test-build captures show an **unreleased option,
+not part of the published 1.3.0 downloads**. Both original PNGs are reused by the
+guide; the [capture inventory](https://github.com/cyberdeliaAI/tagcast/tree/c330013c08d215981ee9b132f62e6be0d7c8da6e/docs/screenshots/2026-11-03-cd-view)
+records filenames, dimensions and SHA-256 hashes.
+
 ## Now playing lyrics — 2 November 2026
 
 ![Now playing with Crossroads artwork, LRCLIB timed lines, the current line highlighted and the same player controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-11-02-lyrics/now-playing-lyrics.png)

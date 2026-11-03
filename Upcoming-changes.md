@@ -4,6 +4,14 @@
 
 The latest release is **[Tagcast 1.3.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.3.0)**.
 
+## Optional spinning CD view
+
+**Local test-build preview — not included in the published 1.3.0 downloads.**
+Expanded Now playing can optionally show the album cover as a rotating CD,
+with or without lyrics. The ordinary cover stays the default; the choice is
+remembered locally and reduced motion is respected.
+See the [illustrated CD-view preview](Playback-and-queue#optional-cd-view-unreleased).
+
 ## Online lyrics, Apple Music Classic and stabilization
 
 **Included in 1.3.0.** Follow [Now playing lyrics](Lyrics#now-playing-lyrics), use

@@ -67,6 +67,11 @@ The project website is **[tagcast.app](https://tagcast.app/)**. In 1.0.0, open i
 - **Show file format and stream quality in the compact player** and **Show track artists in the compact player** are enabled by default. Hiding a label does not change the stream or remove information from track/album pages or expanded Now playing.
 - **Now playing view → Fullscreen** (default) or **In app window** chooses how the expanded player opens next time. Both keep the same audio and queue. The desktop **View → Toggle Full Screen** command is independent. See [Now playing](Playback-and-queue#fullscreen-now-playing).
 
+**Local test-build preview:** **Now playing artwork → Album cover** (default) or
+**Spinning CD** changes only the expanded artwork presentation. The choice is local
+and immediate. See the [CD-view preview](Playback-and-queue#optional-cd-view-unreleased);
+this option is not in the published 1.3.0 downloads.
+
 Compact-player information and **Now playing view** are under Playback in 0.85.0; the earlier Interface section addresses remain for existing links. **Gapless playback for albums in order** is experimental and off by default. Its switch applies on the next track; use Original quality for the measured FLAC path. Starting can take longer, and unsupported transitions use standard playback. Expand **Supported audio and limitations** for details, or read the [Gapless guide](Gapless-playback).
 
 **Streaming quality** offers MP3 bitrates or **Original file (Premium)**. Known free accounts see their MP3 128 kbps quality instead of Premium choices. A new quality applies to the next track; file format and streaming quality are separate.
