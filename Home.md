@@ -23,6 +23,8 @@ Not sure what changes where? Read [What is saved where](Whats-saved-where). If s
 
 ## User guide
 
+Prefer an offline guide? [Download the illustrated Tagcast 1.4.0 PDF manual](PDF-manual) (English, 38 pages).
+
 Find your task below.
 
 | I want to… | Guide |
