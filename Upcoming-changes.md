@@ -2,15 +2,22 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 1.3.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.3.0)**.
+The latest release is **[Tagcast 1.4.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.4.0)**.
+
+## Six interface languages
+
+**Included in 1.4.0.** English, Dutch, German, French, Spanish and Japanese, with
+a small header selector and remembered preferences. Long sidebar labels wrap,
+History has shorter navigation labels, and subtle scroll cues replace persistent
+visual clutter. See [language choices and limitations](Settings-and-help#interface-language).
 
 ## Optional spinning CD view
 
-**Local test-build preview — not included in the published 1.3.0 downloads.**
+**Included in 1.4.0.**
 Expanded Now playing can optionally show the album cover as a rotating CD,
 with or without lyrics. The ordinary cover stays the default; the choice is
 remembered locally and reduced motion is respected.
-See the [illustrated CD-view preview](Playback-and-queue#optional-cd-view-unreleased).
+See the [illustrated CD-view guide](Playback-and-queue#optional-cd-view).
 
 ## Online lyrics, Apple Music Classic and stabilization
 

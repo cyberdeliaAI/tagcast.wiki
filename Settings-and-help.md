@@ -6,7 +6,7 @@ Open **Settings** at the bottom of the sidebar. Since 0.85.0 it is a normal page
 
 | Category | Main controls | When changes apply |
 | --- | --- | --- |
-| Interface | Library banner and directly visible sidebar shortcuts/order | Immediately; remembered in this browser/profile. |
+| Interface | Language, library banner, metadata-editing preference and sidebar shortcuts/order | Immediate local choices; language also synchronises with server settings when available. |
 | Playback | Compact-player labels, Now playing view, experimental Gapless, streaming quality, play reporting and queue synchronisation | Display/Gapless choices apply immediately or on the next opening/track. Server preferences require **Save changes**. |
 | Discovery | 1001 Albums, artist biographies and album information | **Save changes**; analyses remain explicit. |
 | Sources & keys | Source selection, keys and automatic editor lookup | **Save changes**; key removal submits the current server settings. |
@@ -20,6 +20,22 @@ Gapless is off by default. Server-backed preferences need the Tagcast server. **
 ## Interface
 
 - Hide the library information banner with its **×**; restore it using **Show library information banner**. Save errors and review warnings remain visible.
+
+### Interface language
+
+**Since 1.4.0**, choose **English**, **Nederlands**, **Deutsch**, **Français**,
+**Español** or **日本語** using the small globe/language button in the header or
+**Settings → Interface → Language**. **Auto · follow system** uses a supported
+browser or system language, with English as the fallback. A remembered manual
+choice takes precedence. Existing installations using Auto can therefore start
+in their system language after upgrading; choose English explicitly if preferred.
+
+Language changes update the interface and local date/number formatting. They do
+not translate music metadata, tag names, filenames or stored reports. Unsaved
+dialogs retain their current language and typed values until reopened. Some
+Python-server and external-provider messages remain in English. The Wiki stays
+in English. See the saved/saving status if a language preference cannot be
+persisted; it can be selected again without restarting the app.
 
 ### Metadata editing
 
@@ -39,6 +55,12 @@ Sidebar choices are directly visible under Interface. Hide optional shortcuts or
 **Since 1.0.0**, Settings also offers [Upload folders and Date uploaded](Browsing-and-discovery#upload-folders-and-date-uploaded).
 These two shortcuts start hidden for both new and existing profiles. Tick either
 to show it; Restore default sidebar hides both again.
+
+Since 1.4.0, the sidebar scrolls vertically without a horizontal scrollbar; long
+labels wrap. On pointer devices, scrollbars appear on hover or keyboard focus.
+A subtle bottom fade indicates more sidebar items. Keyboard navigation and touch
+scrolling remain available; system accessibility settings can keep scrollbars
+visible.
 
 ## Appearance
 
@@ -67,10 +89,9 @@ The project website is **[tagcast.app](https://tagcast.app/)**. In 1.0.0, open i
 - **Show file format and stream quality in the compact player** and **Show track artists in the compact player** are enabled by default. Hiding a label does not change the stream or remove information from track/album pages or expanded Now playing.
 - **Now playing view → Fullscreen** (default) or **In app window** chooses how the expanded player opens next time. Both keep the same audio and queue. The desktop **View → Toggle Full Screen** command is independent. See [Now playing](Playback-and-queue#fullscreen-now-playing).
 
-**Local test-build preview:** **Now playing artwork → Album cover** (default) or
+**Since 1.4.0:** **Now playing artwork → Album cover** (default) or
 **Spinning CD** changes only the expanded artwork presentation. The choice is local
-and immediate. See the [CD-view preview](Playback-and-queue#optional-cd-view-unreleased);
-this option is not in the published 1.3.0 downloads.
+and immediate. See the [illustrated CD-view guide](Playback-and-queue#optional-cd-view).
 
 Compact-player information and **Now playing view** are under Playback in 0.85.0; the earlier Interface section addresses remain for existing links. **Gapless playback for albums in order** is experimental and off by default. Its switch applies on the next track; use Original quality for the measured FLAC path. Starting can take longer, and unsupported transitions use standard playback. Expand **Supported audio and limitations** for details, or read the [Gapless guide](Gapless-playback).
 

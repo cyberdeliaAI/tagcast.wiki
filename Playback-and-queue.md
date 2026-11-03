@@ -149,9 +149,11 @@ window. No extra album or track details are downloaded for this view.
 
 *0.80.0 sample library with placeholder artwork and In app window selected.*
 
-### Optional CD view (unreleased)
+<a id="optional-cd-view-unreleased"></a>
 
-**Local test-build preview — not included in the published 1.3.0 downloads.**
+### Optional CD view
+
+**Available since 1.4.0.**
 The regular album cover remains the default.
 
 In expanded Now playing, choose **CD view** beside **Lyrics** to show the cover
@@ -160,7 +162,7 @@ as a printed CD. Choose it again to return to the normal cover. You can also use
 The choice applies immediately and is remembered in this browser or desktop profile,
 independently of Fullscreen / In app window.
 
-[![Optional CD view with a circular Simon & Garfunkel album cover, a metallic centre hub, track information and the same playback controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/c330013c08d215981ee9b132f62e6be0d7c8da6e/docs/screenshots/2026-11-03-cd-view/cd-view.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/c330013c08d215981ee9b132f62e6be0d7c8da6e/docs/screenshots/2026-11-03-cd-view/cd-view.png)
+[![Optional CD view with a circular Simon & Garfunkel album cover, a metallic centre hub, track information and the same playback controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/v1.4.0/docs/screenshots/2026-11-03-cd-view/cd-view.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/v1.4.0/docs/screenshots/2026-11-03-cd-view/cd-view.png)
 
 *Contributor's local Apple Silicon test capture, 3 November 2026. The CD is shown
 partway through a turn, beside track information and the existing player controls.*
@@ -173,7 +175,7 @@ playback. The layout adapts to smaller windows.
 Choose **Lyrics** to keep the CD beside the existing lyrics display. Source choices,
 lookup rules and following remain as described in [Now playing lyrics](Lyrics#now-playing-lyrics).
 
-[![CD view beside LRCLIB line-synchronised lyrics, with the current line highlighted and the provider attribution visible](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/c330013c08d215981ee9b132f62e6be0d7c8da6e/docs/screenshots/2026-11-03-cd-view/cd-view-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/c330013c08d215981ee9b132f62e6be0d7c8da6e/docs/screenshots/2026-11-03-cd-view/cd-view-lyrics.png)
+[![CD view beside LRCLIB line-synchronised lyrics, with the current line highlighted and the provider attribution visible](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/v1.4.0/docs/screenshots/2026-11-03-cd-view/cd-view-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/v1.4.0/docs/screenshots/2026-11-03-cd-view/cd-view-lyrics.png)
 
 *The same local test build with LRCLIB line timing and the current line highlighted.
 This example does not show word timing. Attribution and the temporary-display label

@@ -2,12 +2,12 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged; optional album downloads create separate copies. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.3.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.3.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.4.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.4.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
-**Tagcast 1.3.0** adds [online lyrics that follow the track](Lyrics#now-playing-lyrics),
-more reliable [Find lyrics](Lyrics#find-on-lrclib), [Apple Music Classic colours](Custom-themes#apple-music-classic)
-and reliability fixes for sign-in, queues, Cleanup, artwork and downloads.
-Custom themes, reviewed uploads and the Mini Player remain included. Mac downloads
+**Tagcast 1.4.0** adds [six interface languages and a compact header selector](Settings-and-help#interface-language),
+an [optional spinning CD view](Playback-and-queue#optional-cd-view), and clearer
+sidebar labels, scrolling and Light-mode player controls. Existing lyrics, custom
+themes, reviewed uploads, downloads and Mini Player remain included. Mac downloads
 are Developer ID signed and notarized by Apple.
 
 ## Start here
@@ -42,6 +42,14 @@ Find your task below.
 | Add local music to iBroadcast | [Reviewed music uploads](Music-uploads) |
 | Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
 | See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
+
+## Tagcast 1.4.0
+
+Choose English, Dutch, German, French, Spanish or Japanese without changing music
+metadata. Optionally show a rotating CD in expanded Now playing, with or without
+lyrics; the usual album cover remains the default. Includes shorter navigation
+labels, sidebar scroll cues and improved Light-mode player contrast.
+[Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.4.0).
 
 ## Tagcast 1.3.0
 
