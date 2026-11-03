@@ -1,6 +1,7 @@
 **[Tagcast documentation](Home)**
 
 **Start**
+- [PDF manual (1.4.0, English)](PDF-manual)
 - [Install and update](Getting-started)
 - [Connect iBroadcast](Connecting-to-iBroadcast)
 - [What is saved where](Whats-saved-where)
