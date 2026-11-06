@@ -4,7 +4,7 @@
 
 Open an album and choose **Play album**, or use ▶ beside a track to start there and continue through the album. Playback continues while you browse or edit.
 
-[Controls](#player-controls) · [Temporary queue](#keeping-a-queue) · [Remove a position](#remove-individual-play-queue-entries) · [Sound and output](#audio-output) · [Streaming quality](#streaming-quality-and-track-display) · [Now playing views](#fullscreen-now-playing) · [Play reporting](#play-reporting) · [Recently played](#recently-played)
+[Controls](#player-controls) · [Remembered queue](#keeping-a-queue) · [Remove a position](#remove-individual-play-queue-entries) · [Sound and output](#audio-output) · [Streaming quality](#streaming-quality-and-track-display) · [Now playing views](#fullscreen-now-playing) · [Play reporting](#play-reporting) · [Recently played](#recently-played)
 
 ## Player controls
 
@@ -14,7 +14,7 @@ Open an album and choose **Play album**, or use ▶ beside a track to start ther
 | **+ ▾** on an album card / **Queue ▾** on its page | Opens a menu for the entire album, including every disc of a set. Opening the menu does not change playback. |
 | **+ ▾** beside a track | Opens the same menu for just that track. Use the arrow keys to choose, Escape to close, or click outside. |
 | **Add to queue** in the menu | Appends the chosen track or album without interrupting the current track. An empty queue starts playing when you add to it. |
-| **Player cover / queue button** | Opens **Now playing** with a large cover, the current track and the full play queue. Click a queue entry to jump to it. |
+| **Now playing in the sidebar / player cover** | The sidebar opens the listening page. The cover opens the listening page or side panel according to your preference. Click a queue entry to jump to it. |
 | **Play next** in the menu | Adds a track or a full album to Up next in click order, preserving disc/track order. Up next is consumed before returning to the original queue. |
 | **Add to playlist…** in a track's **+ ▾** menu | Reviews adding only that track to a private new playlist or an existing playlist. Available in album tracks, Tracks, Favourites, Recently played and playlist tracks. |
 | **Repeat (↻ / ↻ Queue / ↻ Track)** | Cycles Off → Queue → Track. Queue repeat preserves album order; Track repeat applies when a track ends naturally. |
@@ -23,11 +23,35 @@ Open an album and choose **Play album**, or use ▶ beside a track to start ther
 
 Use previous/next, seek and volume controls while browsing. The player's album artist and album title link to their pages. A distinct track performer appears separately and opens albums featuring that performer.
 
-The compact player stays at the bottom of the window. Its cover/queue button opens the **Now playing** panel with the queue and lyrics. The expanded-view icon opens a different cover-focused view, either fullscreen or inside the window, as [described below](#fullscreen-now-playing).
+The player stays at the bottom of the window. Previous and Next surround the
+playback controls, with Like/Dislike beside the player. **Settings → Playback →
+Player controls** offers **Compact (default)** and **Spacious** layouts. The
+expanded-view icon opens a focused cover/CD view, either fullscreen or inside
+the window, as [described below](#fullscreen-now-playing).
 
 [![Tagcast 0.80.0 track search with the compact player and its playback, output and queue controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/tracks-compact-player.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/tracks-compact-player.jpg)
 
 *0.80.0 compact player, shown with a sample library. Select a screenshot to open the full-size image.*
+
+## Listening page
+
+**Since 1.5.0**, the fixed **Now playing** shortcut above the scrolling sidebar
+opens a dedicated page. Artwork, linked performer/album details, format information
+and **Edit tags… / Add to playlist** sit beside the lyrics panel. Only the queue
+and lyrics need to scroll on a suitably sized desktop window; narrow windows adapt
+the layout. The background follows the artwork and respects Light/Dark appearance.
+
+**Settings → Playback → Open Now playing from the cover** chooses **Listening page**
+(default) or the existing **Side panel** for the player-cover shortcut. The fixed
+sidebar shortcut still opens the page. **Listening page visualisation** offers
+Off, Spectrum or Stereo VU meters, off by default. These observe the existing
+player where supported, without starting another audio engine. The meters are
+uncalibrated digital visualisations, not measurements of speaker loudness.
+
+Queue rows show artwork and an actions menu (**…**), including track actions and
+**Remove from play queue**. **Save as playlist…** and **Clear queue & stop** remain
+beside the queue heading. Editing tags still opens the existing reviewed editor;
+online lyrics on this page are display-only.
 
 ## Desktop Mini Player
 
@@ -51,7 +75,18 @@ information and test artwork.*
 
 ## Keeping a queue
 
-**The ordinary queue is temporary.** Reloading the page or restarting Tagcast clears it and its playback position. To keep the track list, choose **Save as playlist…** and complete the separate playlist review. This does not make the current queue or position persistent.
+**Since 1.5.0, the local queue is remembered** in the same browser/desktop profile
+and local address, separately for each account. Tagcast restores track order,
+repeated occurrences, Up next, the selected track, Repeat and Shuffle against current
+library metadata. It never starts audio automatically. Press Play to start the
+selected track from the beginning; elapsed playback time is not restored.
+
+Recovery is bounded to 10,000 queue entries and depends on available browser storage.
+Missing library tracks are omitted. Clearing the queue also clears its saved list.
+A different browser/profile/address has separate storage; clearing site data removes
+it. **Save as playlist…** remains the way to keep a native iBroadcast playlist
+available on other devices. Optional queue synchronisation takes priority while it
+owns playback and is separate from local recovery.
 
 **Play next** puts new tracks or whole albums in **Up next**, ahead of the regular queue, in the order you added them. After these entries play, Tagcast returns to the regular queue. Optional [queue synchronisation](Queue-synchronisation) is a separate, opt-in mode.
 
@@ -61,11 +96,10 @@ information and test artwork.*
 
 ## Remove individual play queue entries
 
-In **Now playing → Play queue**, hover a row or focus it with the keyboard to
-replace its number with **×**. On touch devices the remove button is always
-visible. Its tooltip is **Remove from play queue**; Tab to the button and press
-Enter or Space to remove that one queue position. The title/artist part of the row
-remains a separate Play button.
+In **Now playing → Play queue**, open a row's **…** menu and choose
+**Remove from play queue** to remove that occurrence. The title/artist part of
+the row remains a separate Play button. Menus support keyboard navigation and
+Escape to dismiss.
 
 Removing a track before or after the current one keeps the current audio and
 listening position intact. Removing the current entry selects the following
@@ -73,8 +107,7 @@ track, preserving a paused state. If no track follows, playback pauses on the
 preceding retained entry so the player and queue remain reachable without starting
 audio again. Removing the only entry stops the
 player. Repeated track IDs are separate positions: only the chosen occurrence is
-removed, including an entry in Up next. Focus moves to the next available remove
-button and the queue stays at the same scroll position.
+removed, including an entry in Up next. The queue stays at the same scroll position.
 
 This changes only the play queue, never a saved playlist, library metadata or music
 files. It uses already-loaded queue metadata; no extra library requests are needed.
@@ -85,7 +118,7 @@ Removing an existing queue entry does not move it into Up next. Use the track/al
 
 ## Audio output
 
-Open **Sound** using the speaker-cabinet/output button for **Player volume** and **Mute**. These remain available separately from the native audio controls. It adjusts the same
+Open **Sound** beside **Settings** in the sidebar footer for **Player volume** and **Mute**. These remain available separately from the native audio controls. It adjusts the same
 audio element without restarting playback or changing the queue, and follows
 volume changes made through the native controls. It controls this player, separately
 from system or speaker volume. Outputs or browsers that refuse volume changes show
@@ -137,12 +170,17 @@ without requesting operating-system fullscreen. The preference is remembered in
 this browser or desktop profile and applies the next time you open the view.
 The desktop **View → Toggle Full Screen** command remains independent.
 
-The fullscreen icon in the player opens a focused view of the current album cover,
-track title, album artist and album. A different track artist appears underneath.
-The same player controls remain available, so playback and the queue continue
-without restarting. Press **Escape** or use the close button to return to your
-library. Where native browser fullscreen is unavailable, the view fills the browser
-window. No extra album or track details are downloaded for this view.
+The fullscreen icon in the player opens a focused view. **Cover / CD** is one
+segmented choice; **Lyrics** is an independent toggle. Without lyrics, artwork and
+track details are centred vertically. With lyrics, artwork and details sit on the
+left and timed text uses the available space on the right. The top bar shows the
+queue position and next track when available, with separate Mini Player and Exit
+icons. The player controls remain centred below, without duplicate file-format text.
+
+Playback and the queue continue without restarting. Press **Escape** or use either
+**Exit full screen** icon to return. Where native browser fullscreen is unavailable,
+the view fills the browser window. No extra album or track details are downloaded
+for this view.
 
 
 [![Expanded Now playing inside the existing window](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-window.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-window.png)
@@ -156,11 +194,12 @@ window. No extra album or track details are downloaded for this view.
 **Available since 1.4.0.**
 The regular album cover remains the default.
 
-In expanded Now playing, choose **CD view** beside **Lyrics** to show the cover
-as a printed CD. Choose it again to return to the normal cover. You can also use
-**Settings → Playback → Now playing artwork → Spinning CD** or **Album cover**.
-The choice applies immediately and is remembered in this browser or desktop profile,
-independently of Fullscreen / In app window.
+Since **1.5.0**, choose **CD** in the **Cover / CD** control. The sleeve stays upright
+and readable while a tinted, printed disc rotates partly outside it. Only the printed
+label rotates; reflections and the centre hub stay still. Choose **Cover** to return.
+**Settings → Playback → Now playing artwork → Spinning CD** or **Album cover**
+provides the same remembered choice, independently of Fullscreen / In app window.
+The screenshots below show the earlier **1.4.0** disc presentation.
 
 [![Optional CD view with a circular Simon & Garfunkel album cover, a metallic centre hub, track information and the same playback controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/v1.4.0/docs/screenshots/2026-11-03-cd-view/cd-view.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/v1.4.0/docs/screenshots/2026-11-03-cd-view/cd-view.png)
 

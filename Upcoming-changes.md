@@ -2,7 +2,22 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 1.4.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.4.0)**.
+The latest release is **[Tagcast 1.5.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.0)**.
+
+## Listening workspace and browsing preferences
+
+**Included in 1.5.0.** A fixed Now playing shortcut opens the dedicated listening
+page, with optional stereo VU meters, a focused lyrics panel and compact queue
+menus. Fullscreen has independent Cover/CD and Lyrics controls; the disc's printed
+label rotates beside an upright sleeve. Standard and spacious player controls
+remain selectable. Search/filter controls stay reachable, pagination returns to
+those controls, supported sorting choices are remembered, and the account's local
+queue can be restored without starting audio. Elapsed playback time is not restored.
+Amber joins the built-in palettes. See [Playback and queue](Playback-and-queue),
+[Settings](Settings-and-help) and [Custom themes](Custom-themes#amber).
+
+Existing screenshots and the PDF manual remain labelled with their earlier versions;
+new images will follow separately.
 
 ## Six interface languages
 

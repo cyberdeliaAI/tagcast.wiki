@@ -2,12 +2,14 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged; optional album downloads create separate copies. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.4.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.4.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.5.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
-**Tagcast 1.4.0** adds [six interface languages and a compact header selector](Settings-and-help#interface-language),
-an [optional spinning CD view](Playback-and-queue#optional-cd-view), and clearer
-sidebar labels, scrolling and Light-mode player controls. Existing lyrics, custom
-themes, reviewed uploads, downloads and Mini Player remain included. Mac downloads
+**Tagcast 1.5.0** adds a dedicated [Now playing listening page](Playback-and-queue#listening-page),
+a redesigned [fullscreen Cover/CD and Lyrics view](Playback-and-queue#fullscreen-now-playing),
+optional stereo VU meters and larger player controls. Search/filter bars stay reachable,
+paging returns to the listing controls, and queues and sorting choices are remembered.
+[Amber](Custom-themes#amber) joins the built-in palettes. All six interface languages,
+existing editing tools and experimental Gapless Playback remain included. Mac downloads
 are Developer ID signed and notarized by Apple.
 
 ## Start here
@@ -44,6 +46,18 @@ Find your task below.
 | Add local music to iBroadcast | [Reviewed music uploads](Music-uploads) |
 | Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
 | See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
+
+## Tagcast 1.5.0
+
+A dedicated listening workspace combines artwork, track details, optional live
+visualisation, timed lyrics and the queue. Fullscreen offers Cover/CD and Lyrics
+independently, with a rotating printed disc beside its upright sleeve. Choose compact
+or spacious player controls. Search/filter bars remain reachable, page changes return
+to the listing controls, and supported sorting choices and the account's local queue
+survive restarts. A restored queue waits for Play; elapsed time is not restored.
+[Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.0).
+The illustrated PDF manual remains the labelled **1.4.0** edition; screenshots will
+be updated separately.
 
 ## Tagcast 1.4.0
 

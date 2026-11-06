@@ -62,9 +62,22 @@ A subtle bottom fade indicates more sidebar items. Keyboard navigation and touch
 scrolling remain available; system accessibility settings can keep scrollbars
 visible.
 
+Since 1.5.0, **Now playing** stays above the scrolling shortcuts. **Sound** beside
+Settings opens the existing volume/output controls.
+
+## Listening and player controls
+
+Under **Playback**, **Open Now playing from the cover** chooses **Listening page**
+(default) or **Side panel**. **Player controls** chooses **Compact (default)** or
+**Spacious**. **Listening page visualisation** offers Off (default), Spectrum or
+Stereo VU meters. These are immediate local display preferences; audio playback,
+streaming quality and the queue are unchanged. Existing fullscreen/windowed,
+artwork, lyrics-source and experimental Gapless settings remain available.
+See [the listening guide](Playback-and-queue#listening-page).
+
 ## Appearance
 
-The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm**, **iBroadcast inspired** and **Apple Music Classic** (since 1.3.0) choose the palette. Opening the menu alone changes nothing; Escape or clicking outside closes it. These choices are remembered in this browser/profile and keep the current audio playing.
+The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm**, **iBroadcast inspired**, **Apple Music Classic** (since 1.3.0) and **Amber** (since 1.5.0) choose the palette. Opening the menu alone changes nothing; Escape or clicking outside closes it. These choices are remembered in this browser/profile and keep the current audio playing.
 
 **Since 1.2.0:** the custom theme editor offers separate Light/Dark variants, a component preview and JSON import/export. Changes apply only when saved. See [Custom themes](Custom-themes) for the illustrated Amber Original example and downloadable JSON.
 

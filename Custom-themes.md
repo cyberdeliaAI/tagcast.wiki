@@ -19,6 +19,14 @@ this colour role remain compatible. A theme containing the new `nav-icon` role
 or based on `apple` requires 1.3.0 or later; older apps cannot import that newer
 format unchanged. Light/Dark/Auto stays separate from palette selection.
 
+## Amber
+
+**Since 1.5.0**, choose **Theme → Colour → Amber** without importing a file.
+This built-in adaptation of ibfetch's Amber Original uses charcoal surfaces and
+amber accents, with separate Light and Dark variants. Existing imported Amber
+Original themes remain available under My themes. All six built-in palettes keep
+Light/Dark/Auto independent of the palette and preserve custom themes.
+
 ## Download a theme
 
 Browse the **[theme collection on tagcast.app](https://tagcast.app/themes.html)** for

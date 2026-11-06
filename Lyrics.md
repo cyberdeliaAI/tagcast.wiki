@@ -6,9 +6,10 @@ Read saved lyrics, explicitly look up a track on LRCLIB, or use the separate rev
 
 ## Now playing lyrics
 
-**Since 1.3.0**, open expanded **Now playing → Lyrics**. The separate queue-side
-panel and album Lyrics labels continue to show known native text; the large view
-adds optional online lyrics and timing.
+**Since 1.3.0**, open expanded **Now playing → Lyrics** for optional online lyrics
+and timing. Since **1.5.0**, the dedicated listening page also has a focused lyrics
+panel beside the artwork and track details. The existing side panel and album
+Lyrics labels remain available for known native text.
 
 Under **Settings → Playback → Now playing lyrics**, choose:
 
@@ -16,7 +17,7 @@ Under **Settings → Playback → Now playing lyrics**, choose:
 - **iBroadcast first · Unison → LRCLIB fallback** — saved text takes priority.
 - **Unison → LRCLIB first · iBroadcast fallback** — online text first, then saved text.
 
-Public lookup runs while the expanded lyrics view is open and an online mode is
+Public lookup runs while the listening-page or expanded lyrics view is open and an online mode is
 selected. Unison has priority over LRCLIB when it returns usable text, including
 line-timed or untimed lyrics. The LRCLIB switch under **Sources & keys** also
 controls its fallback. Missing coverage or rate limits may leave no result; use
@@ -25,8 +26,11 @@ the offered Retry when available. Merely enabling a mode does not scan albums.
 Line timing follows the active line; supported word/segment timing adds a moving
 underline. Plain lyrics remain readable without timing. Seeking, pause/resume,
 playback speed and compatible Gapless Playback follow the existing player clock.
-Scroll manually to stop following, then use **Follow lyrics** to rejoin.
-Enable the separate cover-background preference for colours from the artwork.
+Scroll manually to stop following, then use the **Follow** switch to rejoin in the
+listening page or expanded view. Since 1.5.0, these views use artwork-derived
+background colours while respecting Light/Dark appearance. Active lines are brighter
+and heavier; surrounding lines fade towards the edges. The source footer remains
+visible. No Save to tags action is added to these display views.
 
 ![Expanded Now playing with Tracy Chapman's Crossroads artwork, LRCLIB line-synchronised lyrics, the active line highlighted and a cover-coloured background](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-11-02-lyrics/now-playing-lyrics.png)
 
