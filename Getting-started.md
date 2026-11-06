@@ -4,43 +4,43 @@
 
 ## Standalone downloads — no Python required
 
-Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the archive for your computer under **Assets**. These are the **1.5.0** packages:
+Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the archive for your computer under **Assets**. These are the **1.5.5** packages:
 
 | System / requirement | Download | Start |
 |---|---|---|
-| macOS 13 Ventura or newer, Apple Silicon | [tagcast-1.5.0-macos-arm64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.5.0/tagcast-1.5.0-macos-arm64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
-| macOS 13 Ventura or newer, Intel | [tagcast-1.5.0-macos-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.5.0/tagcast-1.5.0-macos-x64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
-| Windows, x64 | [tagcast-1.5.0-windows-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.5.0/tagcast-1.5.0-windows-x64.zip) | Extract the whole archive, then open `Tagcast.exe` in the extracted folder. |
-| Linux x64, graphical desktop and glibc 2.35+ | [tagcast-1.5.0-linux-x64.tar.gz](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.5.0/tagcast-1.5.0-linux-x64.tar.gz) | Extract with `tar -xzf tagcast-1.5.0-linux-x64.tar.gz`, then run `./Tagcast` inside the extracted `Tagcast` folder. |
+| macOS 13 Ventura or newer, Apple Silicon | [tagcast-1.5.5-macos-arm64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.5.5/tagcast-1.5.5-macos-arm64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
+| macOS 13 Ventura or newer, Intel | [tagcast-1.5.5-macos-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.5.5/tagcast-1.5.5-macos-x64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
+| Windows, x64 | [tagcast-1.5.5-windows-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.5.5/tagcast-1.5.5-windows-x64.zip) | Extract the whole archive, then open `Tagcast.exe` in the extracted folder. |
+| Linux x64, graphical desktop and glibc 2.35+ | [tagcast-1.5.5-linux-x64.tar.gz](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.5.5/tagcast-1.5.5-linux-x64.tar.gz) | Extract with `tar -xzf tagcast-1.5.5-linux-x64.tar.gz`, then run `./Tagcast` inside the extracted `Tagcast` folder. |
 
 On a Mac, **About This Mac** tells you whether you have an Apple chip or an Intel processor. Linux needs a graphical desktop and glibc 2.35 or newer. Keep the complete extracted Windows/Linux package together; keep the macOS app's Contents intact.
 
 Tagcast opens in its own desktop window; no separate Python, Node.js or browser installation is needed. Quit the older Tagcast before upgrading. When you quit, the app waits for accepted saves and read-back checks before stopping the server it started. If another compatible Tagcast server was already running, the app leaves that server running.
 
-Windows x64 packages are built and extraction-checked on Windows Server 2022. The release does not certify a minimum consumer Windows version or every audio-device combination. See the [build/test platform notes](https://github.com/cyberdeliaAI/tagcast/blob/v1.5.0/docs/native-builds.md) if compatibility is uncertain.
+Windows x64 packages are built and extraction-checked on Windows Server 2022. The release does not certify a minimum consumer Windows version or every audio-device combination. See the [build/test platform notes](https://github.com/cyberdeliaAI/tagcast/blob/v1.5.5/docs/native-builds.md) if compatibility is uncertain.
 
 ## Verify and open the download
 
-1. Download only from the [official Tagcast release](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.0), including the archive's matching `.sha256` companion under **Assets**. GitHub's **Source code** archives are for the source-installation route below.
+1. Download only from the [official Tagcast release](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.5), including the archive's matching `.sha256` companion under **Assets**. GitHub's **Source code** archives are for the source-installation route below.
 2. Compare the downloaded archive's SHA-256 with that companion. A checksum detects a different/corrupt file; it does not independently authenticate an arbitrary download or replace a trusted source.
 3. Extract the complete package before opening it. Keep all files/symlinks together, and keep the macOS app's Contents intact.
-4. The 1.5.0 macOS downloads are **Developer ID signed and notarized by Apple**. Windows downloads are **not yet Authenticode signed**; after checking the official source and checksum, Windows may offer **More info → Run anyway**. Exact screens and organisation policies vary; do not disable system-wide security protections. Earlier releases keep their original signing status. See the [Code signing policy](https://github.com/cyberdeliaAI/tagcast#code-signing-policy).
+4. The 1.5.5 macOS downloads are **Developer ID signed and notarized by Apple**. Windows downloads are **not yet Authenticode signed**; after checking the official source and checksum, Windows may offer **More info → Run anyway**. Exact screens and organisation policies vary; do not disable system-wide security protections. Earlier releases keep their original signing status. See the [Code signing policy](https://github.com/cyberdeliaAI/tagcast#code-signing-policy).
 
 Checksum commands (compare the displayed value with the companion file):
 
 ```sh
 # macOS
-shasum -a 256 tagcast-1.5.0-macos-arm64.zip
+shasum -a 256 tagcast-1.5.5-macos-arm64.zip
 # Linux
-sha256sum tagcast-1.5.0-linux-x64.tar.gz
+sha256sum tagcast-1.5.5-linux-x64.tar.gz
 ```
 
 ```powershell
 # Windows PowerShell
-Get-FileHash .\tagcast-1.5.0-windows-x64.zip -Algorithm SHA256
+Get-FileHash .\tagcast-1.5.5-windows-x64.zip -Algorithm SHA256
 ```
 
-The [standalone build guide](https://github.com/cyberdeliaAI/tagcast/blob/v1.5.0/docs/native-builds.md) also covers archive layout and the bundled browser CLI.
+The [standalone build guide](https://github.com/cyberdeliaAI/tagcast/blob/v1.5.5/docs/native-builds.md) also covers archive layout and the bundled browser CLI.
 
 ## Connect your iBroadcast account
 
@@ -139,4 +139,4 @@ Both routes use the same Python backend, editor, player and review safeguards.
 | Help | In-app **?**, plus native Help links to Wiki, Reddit and GitHub. | In-app **?** and the Wiki in your browser. |
 | Updates | Notification and manual installation. | Notification and manual source update; restart the server and reload. |
 
-Account settings, tokens, library cache and local album **and artist** favourites normally stay in `~/.tagcast/`, or `TAGCAST_HOME`. See [What is saved where](Whats-saved-where) and [Troubleshooting](Troubleshooting) before clearing data. The [desktop implementation notes](https://github.com/cyberdeliaAI/tagcast/blob/v1.5.0/docs/electron.md) cover profiles, sign-in and local builds.
+Account settings, tokens, library cache and local album **and artist** favourites normally stay in `~/.tagcast/`, or `TAGCAST_HOME`. See [What is saved where](Whats-saved-where) and [Troubleshooting](Troubleshooting) before clearing data. The [desktop implementation notes](https://github.com/cyberdeliaAI/tagcast/blob/v1.5.5/docs/electron.md) cover profiles, sign-in and local builds.

@@ -2,11 +2,19 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 1.5.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.0)**.
+The latest release is **[Tagcast 1.5.5](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.5)**.
+
+## Corrections to the listening update
+
+**Included in 1.5.5.** Theme and language menus stay above sticky search controls,
+the spectrum follows the visible track listing, and queue hover/focus highlights
+cover the complete row without hiding its playing indicator. Version 1.5.0 has been
+withdrawn; 1.5.5 includes its features and these corrections. Playback and Gapless
+use the existing audio engine.
 
 ## Listening workspace and browsing preferences
 
-**Included in 1.5.0.** A fixed Now playing shortcut opens the dedicated listening
+**Included in 1.5.5.** A fixed Now playing shortcut opens the dedicated listening
 page, with optional stereo VU meters, a focused lyrics panel and compact queue
 menus. Fullscreen has independent Cover/CD and Lyrics controls; the disc's printed
 label rotates beside an upright sleeve. Standard and spacious player controls

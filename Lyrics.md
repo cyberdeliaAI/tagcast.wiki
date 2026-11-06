@@ -7,7 +7,7 @@ Read saved lyrics, explicitly look up a track on LRCLIB, or use the separate rev
 ## Now playing lyrics
 
 **Since 1.3.0**, open expanded **Now playing → Lyrics** for optional online lyrics
-and timing. Since **1.5.0**, the dedicated listening page also has a focused lyrics
+and timing. Since **1.5.5**, the dedicated listening page also has a focused lyrics
 panel beside the artwork and track details. The existing side panel and album
 Lyrics labels remain available for known native text.
 
@@ -27,7 +27,7 @@ Line timing follows the active line; supported word/segment timing adds a moving
 underline. Plain lyrics remain readable without timing. Seeking, pause/resume,
 playback speed and compatible Gapless Playback follow the existing player clock.
 Scroll manually to stop following, then use the **Follow** switch to rejoin in the
-listening page or expanded view. Since 1.5.0, these views use artwork-derived
+listening page or expanded view. Since 1.5.5, these views use artwork-derived
 background colours while respecting Light/Dark appearance. Active lines are brighter
 and heavier; surrounding lines fade towards the edges. The source footer remains
 visible. No Save to tags action is added to these display views.

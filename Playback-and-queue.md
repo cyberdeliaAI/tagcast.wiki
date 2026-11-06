@@ -35,7 +35,7 @@ the window, as [described below](#fullscreen-now-playing).
 
 ## Listening page
 
-**Since 1.5.0**, the fixed **Now playing** shortcut above the scrolling sidebar
+**Since 1.5.5**, the fixed **Now playing** shortcut above the scrolling sidebar
 opens a dedicated page. Artwork, linked performer/album details, format information
 and **Edit tags… / Add to playlist** sit beside the lyrics panel. Only the queue
 and lyrics need to scroll on a suitably sized desktop window; narrow windows adapt
@@ -75,7 +75,7 @@ information and test artwork.*
 
 ## Keeping a queue
 
-**Since 1.5.0, the local queue is remembered** in the same browser/desktop profile
+**Since 1.5.5, the local queue is remembered** in the same browser/desktop profile
 and local address, separately for each account. Tagcast restores track order,
 repeated occurrences, Up next, the selected track, Repeat and Shuffle against current
 library metadata. It never starts audio automatically. Press Play to start the
@@ -194,7 +194,7 @@ for this view.
 **Available since 1.4.0.**
 The regular album cover remains the default.
 
-Since **1.5.0**, choose **CD** in the **Cover / CD** control. The sleeve stays upright
+Since **1.5.5**, choose **CD** in the **Cover / CD** control. The sleeve stays upright
 and readable while a tinted, printed disc rotates partly outside it. Only the printed
 label rotates; reflections and the centre hub stay still. Choose **Cover** to return.
 **Settings → Playback → Now playing artwork → Spinning CD** or **Album cover**

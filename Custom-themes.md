@@ -21,7 +21,7 @@ format unchanged. Light/Dark/Auto stays separate from palette selection.
 
 ## Amber
 
-**Since 1.5.0**, choose **Theme → Colour → Amber** without importing a file.
+**Since 1.5.5**, choose **Theme → Colour → Amber** without importing a file.
 This built-in adaptation of ibfetch's Amber Original uses charcoal surfaces and
 amber accents, with separate Light and Dark variants. Existing imported Amber
 Original themes remain available under My themes. All six built-in palettes keep

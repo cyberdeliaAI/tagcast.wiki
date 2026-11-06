@@ -4,7 +4,7 @@
 
 Tagcast starts on **Album artists**. Choose an artist to see their albums, or use **Albums** to browse the whole collection. Search, filter, sort, and switch between covers and a compact list. Albums and Album artists offer **24, 50, 100 or 200 items per page**; Tracks, Favourites and Recently played offer 50, 100 or 200. 1001 Albums offers 24, 48 or 96.
 
-**Since 1.5.0**, search/filter bars stay reachable while scrolling supported
+**Since 1.5.5**, search/filter bars stay reachable while scrolling supported
 listings. Changing pages returns to the listing controls rather than leaving the
 next page at the bottom. Supported sorting choices are remembered separately in
 this browser/desktop profile; they do not reorder your saved music metadata.
