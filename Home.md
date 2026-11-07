@@ -2,7 +2,7 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged; optional album downloads create separate copies. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.5.5](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.5) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.6.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
 **Tagcast 1.5.5** adds a dedicated [Now playing listening page](Playback-and-queue#listening-page),
 a redesigned [fullscreen Cover/CD and Lyrics view](Playback-and-queue#fullscreen-now-playing),
@@ -15,9 +15,11 @@ are Developer ID signed and notarized by Apple.
 Version **1.5.5 replaces the withdrawn 1.5.0 release**, fixing header menu layering,
 visible playing-track indicators and full-width queue hover/focus highlights.
 
-**Upcoming:** [Manually split an album](Split-albums), with reviewed track selection
-and a real-library example. This is pending integration in [PR #37](https://github.com/cyberdeliaAI/tagcast/pull/37)
-and is not included in the public 1.5.5 downloads.
+**New in [Tagcast 1.6.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.0):**
+[Manually split an album](Split-albums), with reviewed track selection, optional
+upload-group suggestions and checks of both albums afterwards. Track metadata,
+artwork and playlist references stay intact. An empty Now playing workspace now
+shows a clear **Browse albums** action. Both additions are available in all six languages.
 
 ## Start here
 

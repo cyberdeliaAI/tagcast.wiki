@@ -35,6 +35,10 @@ the window, as [described below](#fullscreen-now-playing).
 
 ## Listening page
 
+With an empty queue, **1.6.0** shows one **Browse albums** action. The empty lyrics
+panel and queue controls stay hidden until there is something to play. This does
+not start playback automatically.
+
 **Since 1.5.5**, the fixed **Now playing** shortcut above the scrolling sidebar
 opens a dedicated page. Artwork, linked performer/album details, format information
 and **Edit tags… / Add to playlist** sit beside the lyrics panel. Only the queue

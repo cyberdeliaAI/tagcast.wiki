@@ -2,11 +2,11 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 1.5.5](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.5)**.
+The latest release is **[Tagcast 1.6.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.0)**.
 
 ## Manually split an album
 
-**Upcoming; not in the public 1.5.5 downloads.** [PR #37](https://github.com/cyberdeliaAI/tagcast/pull/37)
+**Included in 1.6.0.** [PR #37](https://github.com/cyberdeliaAI/tagcast/pull/37)
 adds **More album actions → Split album…**. Choose tracks, enter details for a new
 album, review and explicitly confirm. Optional upload-day/year groups help selection;
 there is no automatic split by year. Track identities, metadata, numbers and playlist

@@ -2,10 +2,9 @@
 
 [Documentation home](Home) · [Album pages](Album-details) · [Merge album fragments](Merge-albums) · [Saving and recovery](Saving-and-history)
 
-> **Upcoming — not released.** This feature is on the `codex/album-split` branch
-> in [PR #37](https://github.com/cyberdeliaAI/tagcast/pull/37), pending integration.
-> The public **1.5.5 downloads do not include it**. These screenshots show the
-> successfully tested local build, whose badge still reads 1.5.5.
+> **Available from Tagcast 1.6.0.** The screenshots show the successfully tested
+> pre-release build, whose badge still reads 1.5.5. The public 1.5.5 downloads do
+> not include this feature.
 
 Use **Split album…** when one native iBroadcast album contains tracks that should
 belong to separate album entries. Choose the tracks yourself, enter details for a
