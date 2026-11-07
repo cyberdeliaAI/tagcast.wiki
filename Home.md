@@ -15,6 +15,10 @@ are Developer ID signed and notarized by Apple.
 Version **1.5.5 replaces the withdrawn 1.5.0 release**, fixing header menu layering,
 visible playing-track indicators and full-width queue hover/focus highlights.
 
+**Upcoming:** [Manually split an album](Split-albums), with reviewed track selection
+and a real-library example. This is pending integration in [PR #37](https://github.com/cyberdeliaAI/tagcast/pull/37)
+and is not included in the public 1.5.5 downloads.
+
 ## Start here
 
 You need an iBroadcast account to use your own library. You can browse the sample library and preview metadata drafts without connecting; sample edits are never sent to iBroadcast. [Lyrics saving and extra streaming qualities require Premium](Whats-saved-where#limits-to-know-before-editing).

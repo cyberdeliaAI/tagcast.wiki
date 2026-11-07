@@ -20,6 +20,7 @@
 - [Ratings and favourites](Ratings-and-favourites)
 - [Tags](Tags)
 - [Merge album fragments](Merge-albums)
+- [Split an album (upcoming)](Split-albums)
 - [Playlists and folders](Playlists)
   - [CSV import and matching](Importing-playlists)
   - [Public playlist URLs](Importing-public-playlists)

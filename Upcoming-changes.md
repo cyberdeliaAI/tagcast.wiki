@@ -4,6 +4,19 @@
 
 The latest release is **[Tagcast 1.5.5](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.5)**.
 
+## Manually split an album
+
+**Upcoming; not in the public 1.5.5 downloads.** [PR #37](https://github.com/cyberdeliaAI/tagcast/pull/37)
+adds **More album actions → Split album…**. Choose tracks, enter details for a new
+album, review and explicitly confirm. Optional upload-day/year groups help selection;
+there is no automatic split by year. Track identities, metadata, numbers and playlist
+references are preserved. Creation and movement are checked and sent once, with
+read-back and no automatic retry or Undo.
+
+The owner confirmed a real 24-track example separating into thirteen tracks for
+1983 and eleven for 1991. See the [illustrated split-album guide](Split-albums)
+for screenshots, current limits and failure recovery.
+
 ## Corrections to the listening update
 
 **Included in 1.5.5.** Theme and language menus stay above sticky search controls,
