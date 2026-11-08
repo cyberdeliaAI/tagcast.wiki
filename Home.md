@@ -2,7 +2,7 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged; optional album downloads create separate copies. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.6.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.6.5](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.5) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
 **Tagcast 1.5.5** adds a dedicated [Now playing listening page](Playback-and-queue#listening-page),
 a redesigned [fullscreen Cover/CD and Lyrics view](Playback-and-queue#fullscreen-now-playing),
@@ -20,6 +20,14 @@ visible playing-track indicators and full-width queue hover/focus highlights.
 upload-group suggestions and checks of both albums afterwards. Track metadata,
 artwork and playlist references stay intact. An empty Now playing workspace now
 shows a clear **Browse albums** action. Both additions are available in all six languages.
+
+**New in [Tagcast 1.6.5](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.5):**
+[Compare track years before trashing](Trash-and-duplicates#compare-track-years-before-trashing).
+Track years stay visible in the selection and review. Optional minority-year labels
+and a selection button help compare versions without selecting or removing anything
+automatically. All controls are translated into the six interface languages.
+
+Watch the [2:42 feature walkthrough](https://tagcast.app/#walkthrough) for a quick tour.
 
 ## Start here
 

@@ -14,7 +14,7 @@ Open an album to remove selected tracks, including unwanted copies. To find cand
    cards, list rows and tracks with repeated positive track numbers on the same
    disc, even when titles differ. Hover over a track badge for the matching reason.
    Checkboxes appear beside the tracks; nothing is sent yet.
-2. **Select the copies you want to remove.** Upload dates/times and **Suggested keep**,
+2. **Select the copies you want to remove.** Track years, upload dates/times and **Suggested keep**,
    **Suggested trash** or **Compare manually** labels help you compare the copies.
    **Select suggested copies** prefers FLAC over MP3, then the newest upload within
    the same format. **Upload dates and formats** groups the tracks by day and format
@@ -89,6 +89,23 @@ review and confirmation steps remain the same.
 ![Earlier-interface review of fourteen selected tracks with Keep them and the final Move tracks to trash button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/duplicate-tracks-review.png)
 
 </details>
+
+## Compare track years before trashing
+
+**New in 1.6.5.** The track's own stored release year appears beside its upload
+date in the selection and final review. Unknown or invalid years stay unknown;
+the album year is never substituted.
+
+When a known year belongs to more than half of all tracks on the same original
+disc, tracks with other known years receive **Less common year**. The optional
+**Select different years** button selects those tracks explicitly; you can adjust
+the selection before reviewing. Separate original discs are compared separately,
+including a combined album view. Ties and unknown years are not guessed.
+
+This is a comparison aid, not a duplicate or deletion verdict. Live recordings,
+bonus tracks and reissues can legitimately have another year. It can also flag a
+track without a repeated number. Opening the view never selects or removes music,
+and the existing format/date duplicate suggestions remain separate.
 
 ## Move complete albums to trash
 

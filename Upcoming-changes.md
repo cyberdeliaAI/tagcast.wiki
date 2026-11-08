@@ -2,7 +2,14 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 1.6.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.0)**.
+The latest release is **[Tagcast 1.6.5](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.5)**.
+
+## Track years in trash selection
+
+**Included in 1.6.5.** Track release years appear in selection and review. Optional
+**Less common year** labels and **Select different years** help compare known years
+outside a strict majority on each original disc. Nothing is selected or removed
+automatically. See [track-year comparisons](Trash-and-duplicates#compare-track-years-before-trashing).
 
 ## Manually split an album
 
