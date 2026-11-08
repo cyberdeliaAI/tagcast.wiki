@@ -27,6 +27,8 @@ Track years stay visible in the selection and review. Optional minority-year lab
 and a selection button help compare versions without selecting or removing anything
 automatically. All controls are translated into the six interface languages.
 
+Linux users can now choose a [Debian/Ubuntu DEB installer](Getting-started#standalone-downloads--no-python-required) as well as the portable archive.
+
 Watch the [2:42 feature walkthrough](https://tagcast.app/#walkthrough) for a quick tour.
 
 ## Start here

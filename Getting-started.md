@@ -4,13 +4,14 @@
 
 ## Standalone downloads — no Python required
 
-Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the archive for your computer under **Assets**. These are the **1.6.5** packages:
+Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the package for your computer under **Assets**. These are the **1.6.5** packages:
 
 | System / requirement | Download | Start |
 |---|---|---|
 | macOS 13 Ventura or newer, Apple Silicon | [tagcast-1.6.5-macos-arm64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.6.5/tagcast-1.6.5-macos-arm64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
 | macOS 13 Ventura or newer, Intel | [tagcast-1.6.5-macos-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.6.5/tagcast-1.6.5-macos-x64.zip) | Extract `Tagcast.app`, move it to Applications and open it. |
 | Windows, x64 | [tagcast-1.6.5-windows-x64.zip](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.6.5/tagcast-1.6.5-windows-x64.zip) | Extract the whole archive, then open `Tagcast.exe` in the extracted folder. |
+| Debian / Ubuntu x64, graphical desktop | [tagcast-1.6.5-linux-amd64.deb](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.6.5/tagcast-1.6.5-linux-amd64.deb) | Install with `sudo apt install ./tagcast-1.6.5-linux-amd64.deb`, then open Tagcast from the applications menu. |
 | Linux x64, graphical desktop and glibc 2.35+ | [tagcast-1.6.5-linux-x64.tar.gz](https://github.com/cyberdeliaAI/tagcast/releases/download/v1.6.5/tagcast-1.6.5-linux-x64.tar.gz) | Extract with `tar -xzf tagcast-1.6.5-linux-x64.tar.gz`, then run `./Tagcast` inside the extracted `Tagcast` folder. |
 
 On a Mac, **About This Mac** tells you whether you have an Apple chip or an Intel processor. Linux needs a graphical desktop and glibc 2.35 or newer. Keep the complete extracted Windows/Linux package together; keep the macOS app's Contents intact.
@@ -19,11 +20,13 @@ Tagcast opens in its own desktop window; no separate Python, Node.js or browser 
 
 Windows x64 packages are built and extraction-checked on Windows Server 2022. The release does not certify a minimum consumer Windows version or every audio-device combination. See the [build/test platform notes](https://github.com/cyberdeliaAI/tagcast/blob/v1.6.5/docs/native-builds.md) if compatibility is uncertain.
 
+The DEB also installs `tagcast-cli` for browser/terminal use. Package installation, sandboxed startup and removal are checked on Ubuntu 22.04 and 24.04. Removing the package keeps your settings in `~/.tagcast/`.
+
 ## Verify and open the download
 
 1. Download only from the [official Tagcast release](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.5), including the archive's matching `.sha256` companion under **Assets**. GitHub's **Source code** archives are for the source-installation route below.
 2. Compare the downloaded archive's SHA-256 with that companion. A checksum detects a different/corrupt file; it does not independently authenticate an arbitrary download or replace a trusted source.
-3. Extract the complete package before opening it. Keep all files/symlinks together, and keep the macOS app's Contents intact.
+3. Install the DEB with the command above, or extract the complete archive before opening it. Keep all files/symlinks together, and keep the macOS app's Contents intact.
 4. The 1.6.5 macOS downloads are **Developer ID signed and notarized by Apple**. Windows downloads are **not yet Authenticode signed**; after checking the official source and checksum, Windows may offer **More info → Run anyway**. Exact screens and organisation policies vary; do not disable system-wide security protections. Earlier releases keep their original signing status. See the [Code signing policy](https://github.com/cyberdeliaAI/tagcast#code-signing-policy).
 
 Checksum commands (compare the displayed value with the companion file):
