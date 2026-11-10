@@ -16,6 +16,7 @@
   - [1001 Albums](1001-Albums)
 - [Playback and queue](Playback-and-queue)
   - [Eight music visualizations](Playback-and-queue#eight-optional-music-visualizations)
+  - [Visualization screenshots](Screenshots#visualization-screenshots)
   - [Gapless album playback](Gapless-playback)
   - [Remote control (experimental)](Queue-synchronisation)
 

@@ -2,6 +2,63 @@
 
 [Documentation home](Home) · [Earlier captures and original inventories](Screenshot-history)
 
+<a id="visualization-screenshots"></a>
+
+## Music visualizations — local test captures, 10 November 2026
+
+Nine original screenshots supplied by the maintainer from local **pre-release test
+builds**. The pictured visualization features are included in **Tagcast 1.7.0**.
+They show five effects, later track variants and a lyrics combination; the three
+other effects and Random rotation are explained in [the current guide](Playback-and-queue#eight-optional-music-visualizations).
+These still images are not a recording of the automatic rotation or captures of
+the tagged release binary. All PNGs retain the supplied full frame and bytes.
+
+Select an image to open the original. The [capture inventory](https://github.com/cyberdeliaAI/tagcast/tree/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations)
+records original filenames, dimensions and SHA-256 hashes. The existing historical
+screenshots and the labelled 1.4.0 PDF edition remain available.
+
+### Jericho — five effect choices
+
+[![A green waveform and grid while Jericho by The Prodigy plays.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/oscilloscope-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/oscilloscope-jericho.png)
+
+*1. Retro · Oscilloscope. A green waveform and grid while Jericho by The Prodigy plays.*
+
+[![Amber segmented frequency bars while Jericho by The Prodigy plays.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/led-spectrum-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/led-spectrum-jericho.png)
+
+*2. Retro · LED spectrum. Amber segmented frequency bars while Jericho by The Prodigy plays.*
+
+[![Layered ribbons with Jericho track information and the shared player controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-ribbons-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-ribbons-jericho.png)
+
+*3. MilkDrop · Ribbons. Layered ribbons with Jericho track information and the shared player controls.*
+
+[![A bright circular MilkDrop pattern while Jericho by The Prodigy plays.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-jericho.png)
+
+*4. MilkDrop · Orbit. A bright circular MilkDrop pattern while Jericho by The Prodigy plays.*
+
+[![Light trails with Jericho track information and the visualization selector.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-aurora-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-aurora-jericho.png)
+
+*5. MilkDrop · Aurora. Light trails with Jericho track information and the visualization selector.*
+
+### Wind It Up — another track and lyrics
+
+[![Aurora with Wind It Up by The Prodigy and the same transport controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-aurora-wind-it-up.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-aurora-wind-it-up.png)
+
+*6. MilkDrop · Aurora · another track. Aurora with Wind It Up by The Prodigy and the same transport controls.*
+
+[![Orbit with Wind It Up by The Prodigy and the next queue entry visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-wind-it-up.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-wind-it-up.png)
+
+*7. MilkDrop · Orbit · another track. Orbit with Wind It Up by The Prodigy and the next queue entry visible.*
+
+[![Orbit beside LRCLIB lyrics, with Follow and the provider attribution visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-with-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-with-lyrics.png)
+
+*8. MilkDrop · Orbit with lyrics. Orbit beside LRCLIB lyrics, with Follow and the provider attribution visible.*
+
+[![Cyan ribbons with Wind It Up by The Prodigy and the visualization selector.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-ribbons-wind-it-up.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-ribbons-wind-it-up.png)
+
+*9. MilkDrop · Ribbons · another track. Cyan ribbons with Wind It Up by The Prodigy and the visualization selector.*
+
+The lyrics example retains the LRCLIB source link, Follow control and temporary-display label. Opening this view does not save lyrics to iBroadcast.
+
 ## Optional CD view — local test captures, 3 November 2026
 
 The [illustrated CD-view guide](Playback-and-queue#optional-cd-view)
