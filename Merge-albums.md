@@ -10,8 +10,8 @@ It moves their existing tracks into **one of the selected albums**. It does not 
 an album, merge artist identities, delete duplicate tracks or alter local music files.
 Identical titles or covers alone do not establish that entries belong together: check the tracks first.
 
-For the reverse task, see [Split an album (upcoming)](Split-albums): manually
-move selected tracks into a new album. It is not included in public 1.5.5 downloads.
+For the reverse task, see [Split an album](Split-albums): manually
+move selected tracks into a new album. Splitting is included since 1.6.0 and remains available in 1.7.0.
 
 ## Before you start
 

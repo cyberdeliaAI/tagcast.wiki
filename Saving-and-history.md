@@ -6,7 +6,7 @@
 
 [Save checks](#how-saving-stays-safe) · [Automatic retries](#automatic-retries) · [Unconfirmed or interrupted saves](#if-a-save-is-unconfirmed-blocked-or-interrupted) · [Multi-disc albums](#combine-multi-disc-album-sets)
 
-See [what is saved where](Whats-saved-where) for iBroadcast changes, local favourites, temporary queues and browser history.
+See [what is saved where](Whats-saved-where) for iBroadcast changes, local favourites, remembered queues and browser history.
 
 ## Overview and Change history
 
@@ -69,6 +69,31 @@ After an operation finishes with an uncertain result, Tagcast does not schedule 
 </details>
 
 
+## Read-back after an uncertain write
+
+**Extended in 1.7.0.** If a write may have reached iBroadcast but its response is
+lost or unusable, Tagcast starts a safe read-back where the operation can be
+identified. It does not resend the mutation. This covers the relevant playlist,
+folder, cover, lyrics, album-merge and trash paths as well as ordinary saves.
+Fresh conflict checks and account/session ownership still apply.
+
+- **Checking** is pending verification, not success. Leave the check to finish.
+- A matching expected read-back can confirm the resulting state. An explicit
+  service rejection is a failure; a fresh conflict can block sending altogether.
+- A differing, failed or interrupted read-back leaves the outcome **unknown or
+  unconfirmed**. It does not prove the write failed: the service may have applied
+  it later, or another client may have changed it.
+- A creation without a trustworthy new playlist/folder ID stays **unknown**.
+  Tagcast refreshes the catalogue, but a matching name or even matching contents
+  cannot prove which creation request produced an entry. Inspect iBroadcast;
+  do not create another copy merely because the response was lost.
+
+Completed checks update the current account's library view. Old-account/session
+results cannot confirm work in a replacement session. A failed check may leave
+already-loaded data available for browsing, but never substitutes for the fresh
+checks required before another write. Reviewed creation/import intent stays
+consumed after uncertainty; reopening a checkpoint is not permission to resend it.
+
 ## If a save is unconfirmed, blocked or interrupted
 
 Keep the result or export the available history/report. Already accepted changes are not rolled back when a later request fails.
@@ -118,7 +143,7 @@ As an earlier example measurement (not a new 0.80.0 benchmark), a tested library
 
 ## Limits
 
-Tagcast does not upload music, permanently delete tracks or edit local music files. It does not send Last.fm scrobbles. Queue synchronisation and native iBroadcast play reporting are optional and off by default. Playlist changes and metadata suggestions require your review; automatic updates only notify you and do not install software.
+Tagcast does not permanently delete tracks or edit existing local music files. [Music uploads](Music-uploads) are a separate, off-by-default reviewed action. It does not send Last.fm scrobbles. Queue synchronisation and native iBroadcast play reporting are optional and off by default. Playlist changes and metadata suggestions require your review; automatic updates only notify you and do not install software.
 
 An artist name change assigns an existing artist or creates a new one; it does not rename the original artist in place. Metadata saves stay limited to one album or albums by one album artist. Artwork Undo needs a previous image; it does not undo metadata, ratings or trash moves.
 

@@ -22,6 +22,12 @@ MP3 is separately experimental. It needs accepted encoder delay/padding metadata
 
 Unsupported files/transitions and preparation/decoder failures safely return to normal playback. The UI reports that fallback; the resulting boundary is not advertised as gapless. A slow network or unsupported output can still produce a pause. Intentional silence already present in a recording remains.
 
+In 1.7.0 Gapless still owns its preparation/fallback path. An ordinary-player
+recovery does not compete with it or change its PCM engine. Returning to standard
+playback preserves the listening-history watch, latest position and Pause intent;
+waiting time is not counted as listening and an uncertain play report is not resent.
+See [playback error recovery](Playback-and-queue#playback-error-recovery).
+
 ## Preparation and controls
 
 The current file is prepared before playback, so starting can take longer than normal streaming. Longer tracks start while subsequent preparation continues; very short consecutive tracks can require one additional file before startup. A near-end seek can wait for preparation while current audio continues. Explicit Next/Previous and queue changes are supported but are not promised seamless transitions.

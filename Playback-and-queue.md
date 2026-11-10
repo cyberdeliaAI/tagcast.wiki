@@ -160,6 +160,27 @@ the fallback. It does not infer bit depth, sample rate or audio identity.
 
 For stored format labels and row controls, see [album tracklists](Album-details#compact-album-tracklists).
 
+## Playback error recovery
+
+**New in 1.7.0.** A recoverable temporary network failure permits one automatic
+source reload for the same queue occurrence and streaming quality. Tagcast
+preserves the track position, queue, listening-history watch and your latest
+Pause/seek intent. Mini Player and system controls use the same player. A failed
+recovery stops visibly; restoring the connection alone does not start an endless
+retry loop. Follow the message and press Play explicitly when ready.
+
+Authentication/permission failures, certificate problems, unavailable tracks and
+decode errors are not treated as transient network failures. Original falls back
+to MP3 128 kbps only for the existing unsupported-format path, not as a hidden
+response to a network or sign-in failure. Gapless retains its own fallback; the
+ordinary player does not launch a competing recovery. Neither path resends an
+uncertain play-reporting write or counts buffering time as listening.
+
+Stopping, changing the selected track/account/library or beginning application
+shutdown cancels stale recovery. **Keep Tagcast open** does not automatically
+restart interrupted playback. See [shutdown](Getting-started#closing-and-restarting-safely)
+and [troubleshooting](Troubleshooting#playback-and-lyrics).
+
 ## Gapless album playback
 
 **Experimental and off by default, available since 0.85.0.** Select **Settings → Playback → Original file (Premium)** and Save changes, then enable **Gapless playback for albums in order** and start a fresh run with **Play album**. This keeps compatible consecutive FLAC album tracks on a continuous buffer while preserving a separate time bar for each track.
@@ -223,6 +244,39 @@ lookup rules and following remain as described in [Now playing lyrics](Lyrics#no
 *The same local test build with LRCLIB line timing and the current line highlighted.
 This example does not show word timing. Attribution and the temporary-display label
 remain visible; displaying lyrics does not save them to iBroadcast.*
+
+## Eight optional music visualizations
+
+**New in 1.7.0; off by default.** Choose **Visualization** in expanded Now playing,
+or **Settings → Playback → Fullscreen visualizations**. This is separate from the
+listening page's Off/Spectrum/Stereo VU choice and the existing compact spectrum.
+The choice is local to this browser/desktop profile. Lyrics can remain visible
+beside an effect.
+
+| Choice | Presentation |
+| --- | --- |
+| MilkDrop · Aurora | Bundled Butterchurn effect |
+| MilkDrop · Orbit | Bundled Butterchurn effect |
+| MilkDrop · Ribbons | Bundled Butterchurn effect |
+| Retro · LED spectrum | Segmented frequency bars |
+| Retro · Oscilloscope | Waveform and grid |
+| Spectrum · Neon ring | Circular frequency spectrum |
+| Space · Starfield | Stars and bass-reactive trails |
+| Spectrum · Waterfall | Rolling frequency history |
+
+**Random · changes every 30 seconds** rotates through all eight effects in a
+shuffled cycle. Each gets a turn before any repeats, without adjacent repeats
+between cycles. Only visible playback advances the 30-second clock: pause,
+buffering, seeking and hidden views do not. Selecting a fixed effect stops rotation.
+**Off · Cover / CD**, or choosing Cover/CD, returns to artwork.
+
+The effects observe the existing analyser and audio element; they do not create
+another audio output or change the queue, speed, output device or Gapless engine.
+Butterchurn and its presets are bundled locally; no external visualization
+service or preset download is used. MilkDrop needs WebGL2 and supported audio
+capture. Reduced motion, unsupported capture or a rendering failure keeps/returns
+the artwork while music continues. Pause freezes the effect; hiding it stops its
+rendering. Browser support varies, including Safari/WebKit fallback.
 
 ## Lyrics and optional spectrum
 

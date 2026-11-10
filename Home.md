@@ -2,7 +2,27 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged; optional album downloads create separate copies. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.6.5](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.5) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.7.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.7.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+
+**[Tagcast 1.7.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.7.0) is the current stable release.**
+
+- Explore with optional [continuous scroll](Browsing-and-discovery#continuous-scroll)
+  and the [Random order button](Browsing-and-discovery#random-order-without-playback).
+  Ordinary browsing reuses your loaded library while explicit refresh and write checks stay fresh.
+- Choose [eight optional music visualizations](Playback-and-queue#eight-optional-music-visualizations),
+  or rotate through all eight after 30 seconds of visible playback.
+- Benefit from [safe settings saves](Settings-and-help#saving-settings-safely),
+  [uncertain-write read-back](Saving-and-history#read-back-after-an-uncertain-write),
+  [playback recovery](Playback-and-queue#playback-error-recovery),
+  [visible, safe shutdown](Getting-started#closing-and-restarting-safely) and
+  browser Content Security Policy protection.
+
+All six interface languages and existing editing tools remain included. macOS
+downloads are Developer ID signed and notarized by Apple; Homebrew offers 1.7.0 too.
+See [release limits](#tagcast-170), especially the unverified playlist append contract.
+
+<details>
+<summary>Highlights from earlier releases</summary>
 
 **Tagcast 1.5.5** adds a dedicated [Now playing listening page](Playback-and-queue#listening-page),
 a redesigned [fullscreen Cover/CD and Lyrics view](Playback-and-queue#fullscreen-now-playing),
@@ -27,7 +47,9 @@ Track years stay visible in the selection and review. Optional minority-year lab
 and a selection button help compare versions without selecting or removing anything
 automatically. All controls are translated into the six interface languages.
 
-Linux users can now choose a [Debian/Ubuntu DEB installer](Getting-started#standalone-downloads--no-python-required) as well as the portable archive.
+</details>
+
+Linux users can choose a [Debian/Ubuntu DEB installer](Getting-started#standalone-downloads--no-python-required) as well as the portable archive.
 
 Watch the [2:42 feature walkthrough](https://tagcast.app/#walkthrough) for a quick tour.
 
@@ -65,6 +87,21 @@ Find your task below.
 | Add local music to iBroadcast | [Reviewed music uploads](Music-uploads) |
 | Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
 | See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
+
+## Tagcast 1.7.0
+
+The release combines continuous browsing, the Random order shortcut and eight
+visualizations with the completed settings, read-back, browsing-performance,
+shutdown, browser-security and audio-recovery corrections. Lyrics import review
+avoids redundant work without removing fresh save checks. Desktop packages use
+Electron 44.11.0. [Release notes, five platform downloads and SHA-256 checksums](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.7.0).
+
+Known limits remain: [playlist append with existing repeated positions](Playlists#appending-and-duplicate-positions)
+has not been verified against the real service; physical Linux Wayland coverage is
+incomplete; Windows downloads are unsigned; hardware audio compatibility cannot be
+exhaustively established. Existing moderate npm build-dependency findings remain
+documented in the release notes. Passing automated tests is not a guarantee for
+every device or provider. The illustrated PDF remains the labelled **1.4.0** edition.
 
 <a id="tagcast-150"></a>
 

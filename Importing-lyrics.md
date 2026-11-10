@@ -44,6 +44,11 @@ leave later tracks unsent. Uncertain saves are never automatically retried.
 
 5. Check the confirmed/kept/unchanged/blocked/not-sent/unconfirmed result for each track. Follow [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted) before preparing another save.
 
+**In 1.7.0**, import review avoids redundant reads by reusing reviewed snapshots.
+Fresh save guards, account/session/album checks, preservation of unrelated native
+userdata and per-track read-back remain in force. The optimization does not skip
+review or retry an uncertain save.
+
 Files and links remain in browser memory. Closing an unsaved import asks before
 discarding it; account/library or navigation changes invalidate the draft. This
 workflow does not contact LRCLIB, read audio or change local music files.

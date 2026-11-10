@@ -46,7 +46,7 @@ Native lyrics text and public provider text have separate bounded local caches. 
 - Album metadata writes require **Combine Multi-Disc Album Sets** to be off in iBroadcast. See [the multi-disc explanation](Saving-and-history#combine-multi-disc-album-sets).
 - Tagcast restricts lyrics saves, including lyrics-file import saves, to Premium. Free accounts can read lyrics and use MP3 128 kbps; all other offered streaming choices, including 96 kbps and Original, require Premium. iBroadcast's own account/service limits also apply.
 - ListenBrainz playlist URLs and cross-device queue control have explicit experimental/interoperability caveats in their guides. A mock test is not proof that your device/provider will work.
-- Tagcast does not upload music, restore a metadata-export archive, send Last.fm scrobbles or install updates automatically. Operation-specific size and batch limits stay beside their instructions.
+- [Music uploads](Music-uploads) are off by default and require a separate reviewed Start uploads action. Tagcast does not restore a metadata-export archive, send Last.fm scrobbles or install updates automatically. Operation-specific size and batch limits stay beside their instructions.
 
 ### iBroadcast account and service limits
 
@@ -57,6 +57,11 @@ Tagcast uses the account capabilities returned by iBroadcast and cannot remove
 provider limits or reveal unavailable tracks. Missing music is not automatically
 evidence that Tagcast removed it. Check iBroadcast's account and Track Dashboard
 when availability differs. Tagcast itself remains free and open source.
+
+For 1.7.0, read the [playlist append limitation](Playlists#appending-and-duplicate-positions)
+before appending to a list with intentional repeated positions. A lost creation
+response with no trustworthy new ID stays unknown; a matching name is not proof.
+All uncertain outcomes follow [safe read-back and recovery](Saving-and-history#read-back-after-an-uncertain-write).
 
 ## Terms used in the guide
 

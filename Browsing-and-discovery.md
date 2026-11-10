@@ -41,6 +41,54 @@ this extra Tab stop. Search, filtering and pagination keep their existing behavi
 
 **Since 1.0.0:** the [album-merge walkthrough](Merge-albums) shows page-wide selection and combining fragments into an existing album after review.
 
+## Continuous scroll
+
+**New in 1.7.0.** In the page-size selector, choose **Continuous scroll** instead of
+a numeric page size. It is available for **Album artists**, **Albums**, favourite
+albums and the supported category/group album shelves, including tags, genres,
+track artists, composers, years and upload folders/dates. Decades keep their
+bounded random sample; Tracks, favourite artists/tracks and Recently played retain
+their existing pagination.
+
+More results appear near the bottom. **Show more** provides an explicit keyboard
+alternative. Tagcast keeps nearby result chunks rendered while preserving the
+space of distant chunks; the main document still scrolls normally. Search,
+filtering and ordering reset the revealed results. Back/Forward restores the
+revealed scope and scroll position after visiting an album. Mode choices are
+remembered locally for the supported listings; choosing a number returns to
+pagination.
+
+On Albums, **Select loaded albums** selects the revealed results, including cards
+currently outside the rendered window. It does not select every matching album,
+and loading more results does not automatically select them. Every edit, tag or
+trash action still requires its usual complete review.
+
+## Random order without playback
+
+**New in 1.7.0:** choose **Random order** beside the album results to shuffle the
+complete matching shelf across all pages. Choose it again to reshuffle, including
+when the random sort is already active. It preserves search and filters, starts
+at the beginning of the reordered results and works with continuous scroll.
+
+The existing **Filter and sort → Random album order** choice remains available.
+Browsing in random order never starts music or changes the queue. **Play random
+album** chooses and plays one album; **Shuffle album** shuffles that album's tracks.
+These are separate controls.
+
+## Cached browsing and library refresh
+
+**Since 1.7.0**, ordinary category/page requests, favourites, tags and history
+restoration use the valid, already loaded account library rather than asking
+iBroadcast for status on every visit. This lets browsing continue through a
+temporary upstream outage when a valid snapshot is available. It does not make
+streaming, provider lookups or remote saves work offline.
+
+Use **Reload library** to retrieve changes made elsewhere. Explicit refresh,
+fresh checks before remote writes and read-back after successful or uncertain
+writes remain in place. A pending check is not confirmation; a failed check does
+not turn the cached view into proof of success. Switching or disconnecting an
+account invalidates inappropriate cached state. See [save verification](Saving-and-history#read-back-after-an-uncertain-write).
+
 ## Upload folders and Date uploaded
 
 **Availability:** included since 1.0.0. These shortcuts remain hidden until enabled

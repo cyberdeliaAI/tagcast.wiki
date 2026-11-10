@@ -15,6 +15,18 @@ Open **Settings** at the bottom of the sidebar. Since 0.85.0 it is a normal page
 
 Gapless is off by default. Server-backed preferences need the Tagcast server. **Discard changes** only discards unsaved server preferences; it does not undo browser choices already applied immediately. Warnings and errors stay visible. See [What is saved where](Whats-saved-where).
 
+## Saving settings safely
+
+**Since 1.7.0**, a server-settings submission is validated in full before active
+configuration changes. An invalid key/field or failed persistence leaves the
+previous configuration, requested OAuth scopes and runtime services in place;
+omitted fields retain their existing values. Correct the error and review the
+form before submitting again. Saved preferences do not grant new OAuth permissions:
+features needing extra scopes still require the explicit reconnect/approval flow.
+
+Immediate browser/profile choices remain separate and may already have applied;
+Discard changes or a failed server save does not undo those local choices.
+
 <a id="interface-and-playback-settings"></a>
 
 ## Interface
@@ -74,6 +86,11 @@ Stereo VU meters. These are immediate local display preferences; audio playback,
 streaming quality and the queue are unchanged. Existing fullscreen/windowed,
 artwork, lyrics-source and experimental Gapless settings remain available.
 See [the listening guide](Playback-and-queue#listening-page).
+
+**New in 1.7.0:** **Fullscreen visualizations → Visualization** offers Off, Random
+and eight effects for expanded Now playing. Random rotates after 30 seconds of
+visible playback. This off-by-default, immediate local choice is independent of
+the listening page's Spectrum/VU setting. See [effects, rotation and browser limits](Playback-and-queue#eight-optional-music-visualizations).
 
 ## Appearance
 

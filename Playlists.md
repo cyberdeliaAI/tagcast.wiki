@@ -13,8 +13,8 @@ playlist…** in Now playing saves the entire queue; **Add this track to playlis
 adds only the currently playing track. A track's **+ ▾ → Add to playlist…** does the
 same for a selected track without loading its entire album. Choose a private new playlist
 or find an existing playlist by name; **Add current queue…** on a playlist page
-appends directly to that playlist after review. Repeated track IDs are retained
-once in their first position, as iBroadcast's append operation does. System
+appends directly to that playlist after review. Selected track IDs are reduced to their first occurrence.
+Appending to a playlist with existing repeated positions has an [unverified service contract](#appending-and-duplicate-positions); do not assume append preserves those positions. System
 playlists cannot be edited; folders have separate reference-management controls. Nothing is sent until **Save to
 iBroadcast**, and a stale preview is rejected before writing. A failed/uncertain
 creation or append is never retried automatically; inspect Playlists first.
@@ -25,6 +25,25 @@ in your library and the current play queue keeps running. System playlists and
 folders are protected; a changed name or track list requires a new review. Deletion
 is read back, cannot be undone in Tagcast and is never retried automatically.
 
+## Appending and duplicate positions
+
+**Known 1.7.0 limitation (F2-02).** The current append verification and mock assume
+whole-list deduplication. The [official playlist guide](https://help.ibroadcast.com/en/developer/components/playlists) describes suppressing an incoming
+track already in the destination, but does not establish whether append preserves
+intentional repeated positions already stored there, or every repeated-input case.
+The mock is not proof of the real service's behavior. No real-account write test
+was performed for this release, and append semantics were not changed speculatively.
+
+If repeated positions matter, retain the original ordered list and avoid appending
+to that playlist until the contract is verified. Inspect fresh library data after
+an append, and do not repeat an uncertain mutation. Reordering or removing one
+stored position uses its separate reviewed path, not this append assumption.
+
+**Creation without an ID:** after a lost response, Tagcast refreshes Playlists but
+keeps the creation unknown if no trustworthy new ID was returned. A matching name
+or contents is not proof of that creation. Check the catalogue and iBroadcast
+before any new review; the old review is not offered as a resend. See [read-back and outcomes](Saving-and-history#read-back-after-an-uncertain-write).
+
 ## Choose the right edit
 
 | Goal | Control | What is saved |
@@ -34,7 +53,7 @@ is read back, cannot be undone in Tagcast and is never retried automatically.
 | Remove one occurrence | The row's **×** beside its **+** menu | Only that stored position; repeated copies and unavailable positions elsewhere are retained. |
 | Change order without adding/removing | **Reorder tracks…** | The complete stored permutation, including repeated/unavailable positions. |
 
-All routes require review, current-data checks and read-back. Their [retry rules differ](Saving-and-history#automatic-retries): a full replacement can retry temporary errors; text-only, single-row and reorder writes do not. After any final uncertain result, inspect the current playlist before a new review.
+All routes require review, current-data checks and read-back. All remote mutations follow the [send-once rules](Saving-and-history#automatic-retries); full replacement is not an exception. After any final uncertain result, inspect the current playlist before a new review.
 
 ## Playlist list view and text-only edits
 
@@ -61,7 +80,7 @@ No changes means no write. Returning to Edit review preserves typed text and cho
 Unchecking a track still prepares the existing full replacement, with its ordered
 track review and 10,000-track limit. Both routes check the current playlist first
 and read back afterwards. Name and description are verified explicitly; uncertain
-results need inspection before a new review. Full-content replacement can retry temporary failures while its request runs; text-only writes do not. See [automatic retries and recovery](Saving-and-history#automatic-retries).
+results need inspection before a new review. Neither full-content replacement nor text-only writes automatically retry an ambiguous response. See [automatic retries and recovery](Saving-and-history#automatic-retries).
 
 This earlier-interface [266-track replacement review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-replacement-review.png)
 shows the ordered review after unticking tracks, rather than a name/description-only review.

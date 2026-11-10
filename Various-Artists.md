@@ -50,7 +50,7 @@ Return to the editor if the review contains an unexpected change. Nothing has be
 
 ## 5. Save and check the result
 
-Choose **Save N records to iBroadcast** and wait for the read-back result; the number reflects the records in your review. Each disc is saved separately. Metadata requests can retry temporary errors while the save is running; this is different from repeating a finished, unconfirmed save. For partial, blocked or unconfirmed results, follow [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted) before doing anything again.
+Choose **Save N records to iBroadcast** and wait for the read-back result; the number reflects the records in your review. Each disc is saved separately. Metadata mutations are sent once; a lost response is checked through read-back rather than automatically repeating the write. For partial, blocked or unconfirmed results, follow [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted) before doing anything again.
 
 The album heading now shows **Various Artists**. Individual performers remain on their tracks. This changes the iBroadcast library metadata; it does not edit your local MP3 or FLAC files.
 

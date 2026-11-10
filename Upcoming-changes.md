@@ -2,7 +2,23 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 1.6.5](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.5)**.
+The latest release is **[Tagcast 1.7.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.7.0)**.
+There are no additional unreleased main-branch features announced here at this
+release baseline. This page keeps its old address and historical section links;
+the entries below are released features, not promises of a future download.
+
+## Tagcast 1.7.0
+
+**Included in 1.7.0:** [continuous browsing and Random order](Browsing-and-discovery#continuous-scroll),
+[eight visualizations and random rotation](Playback-and-queue#eight-optional-music-visualizations),
+[atomic settings](Settings-and-help#saving-settings-safely),
+[uncertain-write verification](Saving-and-history#read-back-after-an-uncertain-write),
+[playback recovery](Playback-and-queue#playback-error-recovery) and
+[reliable shutdown/restart](Getting-started#closing-and-restarting-safely).
+The Python/browser interface now has CSP protection. Lyrics-import review is
+optimized without weakening fresh save checks; desktop packages use Electron 44.11.0.
+See the [current release summary and limits](Home#tagcast-170).
+
 
 ## Track years in trash selection
 

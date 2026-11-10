@@ -24,19 +24,46 @@ Start with the exact message and the version beside **Settings**. The checks bel
 
 ## Playback and lyrics
 
+- **Audio is reconnecting or cannot reconnect:** 1.7.0 permits one bounded automatic
+  recovery for a transient failure. Check the connection and exact message, then
+  press Play explicitly if needed. Pause, seeking or a changed track/account takes
+  precedence over stale recovery; read [playback recovery](Playback-and-queue#playback-error-recovery).
+- **An effect shows artwork instead:** check reduced-motion settings and browser
+  support. MilkDrop needs WebGL2 and audio capture. A visualization failure does not
+  stop music; choose Cover/CD or another effect. The listening page's Spectrum/VU
+  choice is separate from [fullscreen visualizations](Playback-and-queue#eight-optional-music-visualizations).
+
 - **No sound or the wrong speaker:** check **Sound → Player volume / Mute**, then the selected output and your system/speaker volume. In the macOS desktop app, use **System default** and select AirPlay in macOS Sound controls. [Output availability](Playback-and-queue#audio-output) depends on the browser and operating system.
-- **Original will not play:** codec support varies. Tagcast tries MP3 128 kbps once if Original is unsupported and labels the fallback. It does not prove a file's quality. See [streaming quality](Playback-and-queue#streaming-quality-and-track-display).
+- **Original will not play:** codec support varies. Tagcast tries MP3 128 kbps once if Original is unsupported and labels the fallback. Network or sign-in failures do not silently downgrade quality. It does not prove a file's quality. See [streaming quality](Playback-and-queue#streaming-quality-and-track-display).
 - **Higher streaming choices or lyrics-save controls are missing:** known free accounts use MP3 128 kbps and cannot save lyrics. Reading native/LRCLIB lyrics is still available. See [Premium boundaries](Whats-saved-where#limits-to-know-before-editing).
 - **LRCLIB returned HTTP 503:** the service is temporarily unavailable or declined that request; the status alone does not establish a personal block. Wait and try the explicit lookup later, or [import your own LRC/TXT text](Importing-lyrics). Do not repeatedly run album-wide provider searches; **Check album lyrics** reads iBroadcast, not LRCLIB.
 - **No Lyrics label beside a track:** it may not have been checked yet. Use **⋯ → Check album lyrics** for the open album, or [check one track again](Lyrics#track-lyrics) after changes elsewhere. Opening an album restores known local text; it does not scan every track.
 - **A playlist import has unresolved rows:** full title/version, performer and every mapped optional field must qualify for automatic matching. Use [match explanations and manual choice](Importing-playlists#import-playlists-from-csv); omit optional album/year columns only if you do not want those constraints.
 
+## Closing and restarting
+
+- **Finishing Tagcast stays open:** read the displayed phase. Accepted changes,
+  read-back and local storage can take time, especially during a provider outage.
+  Do not force-quit as a shortcut while an accepted write is being verified.
+- **You need to return to the app:** use **Keep Tagcast open** when offered. The
+  same session and drafts return; playback, transfers and Cleanup remain stopped.
+  Already sent files can still arrive in iBroadcast, and uncertain writes must not
+  be resubmitted automatically or by repeated clicks.
+- **A second launch shows the finishing window:** this is intentional. Wait for
+  completion or return to the existing instance; do not start a competing backend.
+- **Progress appears stuck or an unknown outcome is shown:** retain the phase,
+  elapsed information, exact message and relevant redacted log/report. Check the
+  remote result before another reviewed write and [report the problem](#reporting-a-problem).
+  Tagcast has no blanket timeout that forcibly abandons a critical write.
+
+See [closing and restarting safely](Getting-started#closing-and-restarting-safely).
+
 ## Missing local data or an older interface
 
 - **Album/artist hearts are absent on another computer:** these hearts are saved in Tagcast's account-specific settings files. Track hearts are iBroadcast ratings. See [what is saved where](Whats-saved-where).
-- **The queue disappeared after reload or restart:** the ordinary queue is temporary. Save its track list as a playlist before closing if you want to keep it. Optional queue synchronisation is separate.
+- **The queue disappeared after reload or restart:** since 1.5.5 it is remembered per account, browser/desktop profile and local address, subject to storage limits and tracks still present in the loaded library. Check the same account/profile/port and whether site data was cleared. Restored queues wait for Play and do not restore elapsed time. **Save as playlist…** keeps a native list across devices; [queue memory and sync](Playback-and-queue#keeping-a-queue) are separate.
 - **Change history is empty or different:** check the browser/desktop profile and local port. Site-data clearing and the 300-entry saved-history limit also matter. Exported history is a record, not a restore file.
-- **Tagcast shows an older version:** quit older Tagcast instances and their source/terminal servers, then start the complete new package. Closing only a browser tab does not stop its server. Check the footer version. For source use, reload an already-open page after updating; save or explicitly pause work first because a reload discards temporary drafts and the queue.
+- **Tagcast shows an older version:** quit older Tagcast instances and their source/terminal servers, then start the complete new package. Closing only a browser tab does not stop its server. Check the footer version. For source use, reload an already-open page after updating; save or explicitly pause work first because a reload discards temporary drafts; any restored queue waits for Play.
 - **A system warning blocks installation:** use the [official download and checksum steps](Getting-started#verify-and-open-the-download). Do not treat a checksum or an unsigned-app exception as proof that an arbitrary download is safe.
 
 ## Reporting a problem

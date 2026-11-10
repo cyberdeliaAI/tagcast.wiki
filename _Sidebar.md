@@ -1,6 +1,7 @@
 **[Tagcast documentation](Home)**
 
 **Start**
+- [New in 1.7.0](Home#tagcast-170)
 - [PDF manual (1.4.0, English)](PDF-manual)
 - [Install and update](Getting-started)
 - [Connect iBroadcast](Connecting-to-iBroadcast)
@@ -8,11 +9,13 @@
 
 **Browse and listen**
 - [Browsing and discovery](Browsing-and-discovery)
+  - [Continuous scroll and Random order](Browsing-and-discovery#continuous-scroll)
   - [Upload folders and dates](Browsing-and-discovery#upload-folders-and-date-uploaded)
   - [Album pages](Album-details)
   - [Artist pages](Artist-profiles)
   - [1001 Albums](1001-Albums)
 - [Playback and queue](Playback-and-queue)
+  - [Eight music visualizations](Playback-and-queue#eight-optional-music-visualizations)
   - [Gapless album playback](Gapless-playback)
   - [Remote control (experimental)](Queue-synchronisation)
 
@@ -20,7 +23,7 @@
 - [Ratings and favourites](Ratings-and-favourites)
 - [Tags](Tags)
 - [Merge album fragments](Merge-albums)
-- [Split an album (upcoming)](Split-albums)
+- [Split an album](Split-albums)
 - [Playlists and folders](Playlists)
   - [CSV import and matching](Importing-playlists)
   - [Public playlist URLs](Importing-public-playlists)
@@ -50,6 +53,5 @@
 - [Screenshots](Screenshots)
 
 **Developers**
-- [Upcoming changes (unreleased)](Upcoming-changes)
 - [Development and documentation](Development)
 - [Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)
