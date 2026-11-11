@@ -3,59 +3,65 @@
 [Documentation home](Home) · [Earlier captures and original inventories](Screenshot-history)
 
 <a id="visualization-screenshots"></a>
+<a id="music-visualizations--local-test-captures-10-november-2026"></a>
 
-## Music visualizations — local test captures, 10 November 2026
+## Music visualizations — eight effects and lyrics, 11 November 2026
 
-Nine original screenshots supplied by the maintainer from local **pre-release test
-builds**. The pictured visualization features are included in **Tagcast 1.7.0**.
-They show five effects, later track variants and a lyrics combination; the three
-other effects and Random rotation are explained in [the current guide](Playback-and-queue#eight-optional-music-visualizations).
-These still images are not a recording of the automatic rotation or captures of
-the tagged release binary. All PNGs retain the supplied full frame and bytes.
+Nine maintainer-supplied captures: **one for each of the eight effects**, followed
+by **Aurora with lyrics**. These features are available in **Tagcast 1.7.0**.
+Every capture shows Freestyler by Bomfunk MC's, from In Stereo. They replace the
+earlier repeated effect/track examples. All PNGs retain their full frame and bytes.
+Still images do not demonstrate automatic rotation; see [the controls and browser
+limits](Playback-and-queue#eight-optional-music-visualizations).
 
-Select an image to open the original. The [capture inventory](https://github.com/cyberdeliaAI/tagcast/tree/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations)
-records original filenames, dimensions and SHA-256 hashes. The existing historical
-screenshots and the labelled 1.4.0 PDF edition remain available.
+Select an image to open the original. The [capture inventory](https://github.com/cyberdeliaAI/tagcast/tree/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations)
+records original filenames, dimensions and SHA-256 hashes. The capture date does
+not independently establish which binary was used. Historical screenshots and
+the labelled 1.4.0 PDF edition remain available.
 
-### Jericho — five effect choices
+<a id="jericho--five-effect-choices"></a>
 
-[![A green waveform and grid while Jericho by The Prodigy plays.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/oscilloscope-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/oscilloscope-jericho.png)
+### All eight visualization effects
 
-*1. Retro · Oscilloscope. A green waveform and grid while Jericho by The Prodigy plays.*
+[![Cyan light trails and layered waves in Aurora.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora.png)
 
-[![Amber segmented frequency bars while Jericho by The Prodigy plays.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/led-spectrum-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/led-spectrum-jericho.png)
+*1. MilkDrop · Aurora. Cyan light trails and layered waves in Aurora.*
 
-*2. Retro · LED spectrum. Amber segmented frequency bars while Jericho by The Prodigy plays.*
+[![A bright circular MilkDrop pattern in Orbit.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-orbit.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-orbit.png)
 
-[![Layered ribbons with Jericho track information and the shared player controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-ribbons-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-ribbons-jericho.png)
+*2. MilkDrop · Orbit. A bright circular MilkDrop pattern in Orbit.*
 
-*3. MilkDrop · Ribbons. Layered ribbons with Jericho track information and the shared player controls.*
+[![Flowing cyan wave ribbons in Ribbons.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-ribbons.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-ribbons.png)
 
-[![A bright circular MilkDrop pattern while Jericho by The Prodigy plays.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-jericho.png)
+*3. MilkDrop · Ribbons. Flowing cyan wave ribbons in Ribbons.*
 
-*4. MilkDrop · Orbit. A bright circular MilkDrop pattern while Jericho by The Prodigy plays.*
+[![Amber segmented frequency bars in LED spectrum.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/led-spectrum.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/led-spectrum.png)
 
-[![Light trails with Jericho track information and the visualization selector.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-aurora-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-aurora-jericho.png)
+*4. Retro · LED spectrum. Amber segmented frequency bars in LED spectrum.*
 
-*5. MilkDrop · Aurora. Light trails with Jericho track information and the visualization selector.*
+[![A green waveform over the Oscilloscope grid.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/oscilloscope.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/oscilloscope.png)
 
-### Wind It Up — another track and lyrics
+*5. Retro · Oscilloscope. A green waveform over the Oscilloscope grid.*
 
-[![Aurora with Wind It Up by The Prodigy and the same transport controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-aurora-wind-it-up.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-aurora-wind-it-up.png)
+[![A rainbow frequency ring in Neon ring.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/neon-ring.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/neon-ring.png)
 
-*6. MilkDrop · Aurora · another track. Aurora with Wind It Up by The Prodigy and the same transport controls.*
+*6. Spectrum · Neon ring. A rainbow frequency ring in Neon ring.*
 
-[![Orbit with Wind It Up by The Prodigy and the next queue entry visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-wind-it-up.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-wind-it-up.png)
+[![Stars and trails in the Starfield view.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/starfield.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/starfield.png)
 
-*7. MilkDrop · Orbit · another track. Orbit with Wind It Up by The Prodigy and the next queue entry visible.*
+*7. Space · Starfield. Stars and trails in the Starfield view.*
 
-[![Orbit beside LRCLIB lyrics, with Follow and the provider attribution visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-with-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-with-lyrics.png)
+[![Green and yellow rolling frequency history in Waterfall.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/waterfall.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/waterfall.png)
 
-*8. MilkDrop · Orbit with lyrics. Orbit beside LRCLIB lyrics, with Follow and the provider attribution visible.*
+*8. Spectrum · Waterfall. Green and yellow rolling frequency history in Waterfall.*
 
-[![Cyan ribbons with Wind It Up by The Prodigy and the visualization selector.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-ribbons-wind-it-up.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-ribbons-wind-it-up.png)
+<a id="wind-it-up--another-track-and-lyrics"></a>
 
-*9. MilkDrop · Ribbons · another track. Cyan ribbons with Wind It Up by The Prodigy and the visualization selector.*
+### Aurora with lyrics
+
+[![Aurora beside LRCLIB lyrics, with Follow and the provider attribution visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora-with-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora-with-lyrics.png)
+
+*9. MilkDrop · Aurora with lyrics. Aurora beside LRCLIB lyrics, with Follow and the provider attribution visible.*
 
 The lyrics example retains the LRCLIB source link, Follow control and temporary-display label. Opening this view does not save lyrics to iBroadcast.
 

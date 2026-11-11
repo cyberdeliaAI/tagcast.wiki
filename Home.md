@@ -21,7 +21,7 @@ All six interface languages and existing editing tools remain included. macOS
 downloads are Developer ID signed and notarized by Apple; Homebrew offers 1.7.0 too.
 See [release limits](#tagcast-170), especially the unverified playlist append contract.
 
-[See the nine visualization screenshots](Screenshots#visualization-screenshots), supplied from local test builds before the 1.7.0 publication.
+[See all eight visualization effects and an extra lyrics capture](Screenshots#visualization-screenshots), supplied by the maintainer on 11 November 2026.
 
 <details>
 <summary>Highlights from earlier releases</summary>

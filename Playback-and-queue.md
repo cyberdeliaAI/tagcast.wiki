@@ -264,13 +264,13 @@ beside an effect.
 | Space · Starfield | Stars and bass-reactive trails |
 | Spectrum · Waterfall | Rolling frequency history |
 
-[![Light trails with Jericho track information and the visualization selector.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-aurora-jericho.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-aurora-jericho.png)
+[![Cyan light trails and layered waves in Aurora.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora.png)
 
-*Maintainer-supplied local test capture, 10 November 2026: MilkDrop · Aurora. The pictured feature ships in 1.7.0.*
+*Maintainer-supplied capture, 11 November 2026: MilkDrop · Aurora, available in 1.7.0.*
 
-[![Orbit beside LRCLIB lyrics, with Follow and the provider attribution visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-with-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/4e4a3318805b931cfdb894f63081b58c91e1ddf2/docs/screenshots/2026-11-10-visualizations/milkdrop-orbit-with-lyrics.png)
+[![Aurora beside LRCLIB lyrics, with Follow and the provider attribution visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora-with-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora-with-lyrics.png)
 
-*Orbit with lyrics, from the same pre-release test series. Provider attribution stays visible; displaying text does not save it. [See all nine original captures](Screenshots#visualization-screenshots).*
+*Aurora with lyrics. Provider attribution stays visible; displaying text does not save it. [See all eight effects and the lyrics combination](Screenshots#visualization-screenshots).*
 
 **Random · changes every 30 seconds** rotates through all eight effects in a
 shuffled cycle. Each gets a turn before any repeats, without adjacent repeats
