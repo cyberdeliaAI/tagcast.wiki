@@ -41,6 +41,14 @@ this extra Tab stop. Search, filtering and pagination keep their existing behavi
 
 **Since 1.0.0:** the [album-merge walkthrough](Merge-albums) shows page-wide selection and combining fragments into an existing album after review.
 
+[![Album artists in Tagcast 1.7.0 with artist photographs, album counts, Random ordering and Continuous scroll.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/album-artists.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/album-artists.png)
+
+*Tagcast 1.7.0, 11 November 2026. Explore album artists.*
+
+[![Tagcast 1.7.0 album grid with Continuous scroll, Random order and album selection controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/albums-continuous-random.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/albums-continuous-random.png)
+
+*Tagcast 1.7.0, 11 November 2026. Browse your albums.*
+
 ## Continuous scroll
 
 **New in 1.7.0.** In the page-size selector, choose **Continuous scroll** instead of

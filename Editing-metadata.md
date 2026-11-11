@@ -8,9 +8,9 @@ Edit one album, all discs of one set, or a selection within one album artist. Su
 2. Use the online suggestions beside the form if helpful. Click a year or genre to fill the form, Shift-click a genre to add it, or choose **Use all** for the suggested genres. Suggestions do not save anything by themselves.
 3. Choose **Review draft →**, inspect the before/after values, then choose **Save N records to iBroadcast**. Tagcast checks the existing values first and downloads the library again to confirm accepted writes. Change history shows the progress and result.
 
-[![Tagcast 0.80.0 Edit album tab with album fields on the left and online-source suggestions on the right](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-album.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-album.jpg)
+[![The Back On Top album editor with album fields, additional artist credits and online metadata suggestions.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/editor-album.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/editor-album.png)
 
-*0.80.0 sample album: suggestions fill the draft; the fields below the visible area remain accessible by scrolling. Nothing has been saved. Select a screenshot to open the full-size image.*
+*Tagcast 1.7.0 album draft with source suggestions and additional album artists. Fields continue below the visible area; nothing is saved by choosing a suggestion.*
 
 To edit several albums, open **one album artist**, tick their album cards and edit the selection. Only the fields you enable are changed. Album year changes leave track years alone unless you tick **Also apply the release year to tracks**; individual track edits take precedence over album-wide edits.
 

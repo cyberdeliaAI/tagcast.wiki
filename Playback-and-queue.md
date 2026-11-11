@@ -94,9 +94,9 @@ owns playback and is separate from local recovery.
 
 **Play next** puts new tracks or whole albums in **Up next**, ahead of the regular queue, in the order you added them. After these entries play, Tagcast returns to the regular queue. Optional [queue synchronisation](Queue-synchronisation) is a separate, opt-in mode.
 
-[![Now playing panel with the current track, lyrics actions and two separate queue positions](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-queue.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-queue.png)
+[![Pet Shop Boys in Now playing with album artwork, stereo meters, synchronised LRCLIB lyrics, the queue and compact player.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/now-playing-lyrics-queue.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/now-playing-lyrics-queue.png)
 
-*0.80.0 sample library; the right-hand panel is scrolled to the queue.*
+*Tagcast 1.7.0: Now playing with lyrics, queue and compact transport controls. LRCLIB attribution and the temporary-display label remain visible.*
 
 ## Remove individual play queue entries
 
@@ -208,9 +208,9 @@ the view fills the browser window. No extra album or track details are downloade
 for this view.
 
 
-[![Expanded Now playing inside the existing window](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-window.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v0.80.0/now-playing-window.png)
+[![Expanded cover view with synchronised LRCLIB lyrics and an album-coloured background; provider attribution remains visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/fullscreen-cover-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/fullscreen-cover-lyrics.png)
 
-*0.80.0 sample library with placeholder artwork and In app window selected.*
+*Tagcast 1.7.0 expanded cover view beside LRCLIB lyrics. The shared controls remain below; the source label identifies temporary display.*
 
 <a id="optional-cd-view-unreleased"></a>
 
@@ -224,12 +224,11 @@ and readable while a tinted, printed disc rotates partly outside it. Only the pr
 label rotates; reflections and the centre hub stay still. Choose **Cover** to return.
 **Settings → Playback → Now playing artwork → Spinning CD** or **Album cover**
 provides the same remembered choice, independently of Fullscreen / In app window.
-The screenshots below show the earlier **1.4.0** disc presentation.
+The screenshot below shows the current **1.7.0** sleeve-and-disc presentation.
 
-[![Optional CD view with a circular Simon & Garfunkel album cover, a metallic centre hub, track information and the same playback controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/v1.4.0/docs/screenshots/2026-11-03-cd-view/cd-view.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/v1.4.0/docs/screenshots/2026-11-03-cd-view/cd-view.png)
+[![Expanded CD view with Pet Shop Boys artwork, track information, synchronised LRCLIB lyrics and the shared playback controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/fullscreen-cd-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/fullscreen-cd-lyrics.png)
 
-*Contributor's local Apple Silicon test capture, 3 November 2026. The CD is shown
-partway through a turn, beside track information and the existing player controls.*
+*Tagcast 1.7.0: upright sleeve and printed disc beside LRCLIB lyrics, with the shared player controls. Attribution and the temporary-display label stay visible.*
 
 The CD turns while audio plays, pauses during pause or buffering, and resumes
 from the same angle. It remains still when the system requests reduced motion.
@@ -239,11 +238,7 @@ playback. The layout adapts to smaller windows.
 Choose **Lyrics** to keep the CD beside the existing lyrics display. Source choices,
 lookup rules and following remain as described in [Now playing lyrics](Lyrics#now-playing-lyrics).
 
-[![CD view beside LRCLIB line-synchronised lyrics, with the current line highlighted and the provider attribution visible](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/v1.4.0/docs/screenshots/2026-11-03-cd-view/cd-view-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/v1.4.0/docs/screenshots/2026-11-03-cd-view/cd-view-lyrics.png)
-
-*The same local test build with LRCLIB line timing and the current line highlighted.
-This example does not show word timing. Attribution and the temporary-display label
-remain visible; displaying lyrics does not save them to iBroadcast.*
+The current CD capture above includes lyrics. Displaying online text does not save it to iBroadcast.
 
 ## Eight optional music visualizations
 

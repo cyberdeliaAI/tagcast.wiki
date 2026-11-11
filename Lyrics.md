@@ -32,11 +32,9 @@ background colours while respecting Light/Dark appearance. Active lines are brig
 and heavier; surrounding lines fade towards the edges. The source footer remains
 visible. No Save to tags action is added to these display views.
 
-![Expanded Now playing with Tracy Chapman's Crossroads artwork, LRCLIB line-synchronised lyrics, the active line highlighted and a cover-coloured background](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-11-02-lyrics/now-playing-lyrics.png)
+[![Pet Shop Boys in Now playing with album artwork, stereo meters, synchronised LRCLIB lyrics, the queue and compact player.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/now-playing-lyrics-queue.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/now-playing-lyrics-queue.png)
 
-*Contributor's local test capture, 2 November 2026, showing the feature included in
-1.3.0. This example has LRCLIB line timing; it does not demonstrate word timing.
-Artwork and text stay beside the same playback controls.*
+*Tagcast 1.7.0: LRCLIB lyrics with the current line highlighted beside artwork, meters and the queue. The capture shows line timing; it does not establish word timing.*
 
 Online results show their source attribution and stay in bounded temporary memory.
 They are not automatically saved to iBroadcast, a lyrics database or the editor.

@@ -2,6 +2,57 @@
 
 [Documentation home](Home) · [Earlier captures and original inventories](Screenshot-history)
 
+<a id="interface-screenshots"></a>
+
+## Tagcast 1.7.0 — browsing, editing and playback, 11 November 2026
+
+Ten maintainer-supplied originals show the current macOS interface. Select a
+capture to open the unchanged full-size PNG. The [inventory](https://github.com/cyberdeliaAI/tagcast/tree/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface) records
+source filenames, dimensions and SHA-256 hashes. All source/provider attributions
+remain visible. Image selection and metadata review are not completed saves.
+
+[![Tagcast 1.7.0 album grid with Continuous scroll, Random order and album selection controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/albums-continuous-random.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/albums-continuous-random.png)
+
+*Tagcast 1.7.0, 11 November 2026. Browse your albums.*
+
+[![Full House by Wes Montgomery with genres, a native tag, ratings, album actions and attributed TheAudioDB background information.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/album-full-house.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/album-full-house.png)
+
+*Tagcast 1.7.0, 11 November 2026. Album details.*
+
+[![Wes Montgomery's artist page with photograph, ratings and a continuous album shelf.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/artist-wes-montgomery.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/artist-wes-montgomery.png)
+
+*Tagcast 1.7.0, 11 November 2026. An artist's albums.*
+
+[![Album artists in Tagcast 1.7.0 with artist photographs, album counts, Random ordering and Continuous scroll.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/album-artists.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/album-artists.png)
+
+*Tagcast 1.7.0, 11 November 2026. Explore album artists.*
+
+[![The O'Jays artist image chooser comparing no current image with a source-labelled suggestion; selection alone does not save.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/artist-image-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/artist-image-review.png)
+
+*Tagcast 1.7.0, 11 November 2026. Compare artist images.*
+
+[![The Back On Top album editor with album fields, additional artist credits and online metadata suggestions.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/editor-album.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/editor-album.png)
+
+*Tagcast 1.7.0, 11 November 2026. Edit album metadata.*
+
+[![Before/After review of album and track years and genres, with an explicit Save button; this is not a confirmed save.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/metadata-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/metadata-review.png)
+
+*Tagcast 1.7.0, 11 November 2026. Review before saving.*
+
+[![Pet Shop Boys in Now playing with album artwork, stereo meters, synchronised LRCLIB lyrics, the queue and compact player.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/now-playing-lyrics-queue.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/now-playing-lyrics-queue.png)
+
+*Tagcast 1.7.0, 11 November 2026. Now playing.*
+
+[![Expanded CD view with Pet Shop Boys artwork, track information, synchronised LRCLIB lyrics and the shared playback controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/fullscreen-cd-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/fullscreen-cd-lyrics.png)
+
+*Tagcast 1.7.0, 11 November 2026. CD view and lyrics.*
+
+[![Expanded cover view with synchronised LRCLIB lyrics and an album-coloured background; provider attribution remains visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/fullscreen-cover-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/fullscreen-cover-lyrics.png)
+
+*Tagcast 1.7.0, 11 November 2026. Cover view and lyrics.*
+
+The [remaining capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshot-checklist.md) separates the 19 supplied images from follow-up work for the complete Wiki and a future PDF. Earlier captures stay labelled in the history; the published PDF remains the 1.4.0 edition.
+
 <a id="visualization-screenshots"></a>
 <a id="music-visualizations--local-test-captures-10-november-2026"></a>
 

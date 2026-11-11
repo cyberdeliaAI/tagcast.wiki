@@ -20,9 +20,9 @@ Images have their own comparison and explicit **Save to iBroadcast**, separate f
 
 *Earlier interface, retained to show the separate Now/New decision and save. Current metadata-editor tabs differ. Select a screenshot to open the full-size image.*
 
-[![Artist image chooser comparing Now and New photos of Badbadnotgood with source-labelled replacement suggestions](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-image-compare.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/artist-image-compare.png)
+[![The O'Jays artist image chooser comparing no current image with a source-labelled suggestion; selection alone does not save.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/artist-image-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/artist-image-review.png)
 
-*Earlier development interface, 22 October: Now is the existing artist photo and New is the selected suggestion. Compare the person/band and source; selection alone does not save an image.*
+*Tagcast 1.7.0: no current artist image beside a selected Discogs suggestion. Source, dimensions and image-quality warnings remain visible. Choosing it does not save it.*
 
 ## Undo and uncertain results
 
