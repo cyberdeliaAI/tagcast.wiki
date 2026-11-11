@@ -61,7 +61,9 @@ keeps unresolved preferred copies; it never chooses an arbitrary winner.
 **1. Open ⋯ → Move to trash… on the album.** Opening this menu does not select
 tracks or send a change.
 
-![More album actions menu with Move to trash](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/album-more.png)
+[![The album More menu with Check album lyrics, Import lyrics, Download album, Split album and Move to trash choices.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-more-menu.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-more-menu.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The album More menu with Check album lyrics, Import lyrics, Download album, Split album and Move to trash choices.*
 
 **2. Compare repeated track positions.** The Faithless example shows Duplicated
 badges even when title text or artist credits differ.

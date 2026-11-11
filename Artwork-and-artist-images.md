@@ -16,9 +16,9 @@ Images have their own comparison and explicit **Save to iBroadcast**, separate f
 2. Check **Now** and **New** in the comparison. To use an image address, enter it and choose **Use**. Supported inputs are **JPEG, PNG, WebP and GIF, up to 15 MB**. Local-computer/network image URLs are refused.
 3. Confirm **Save to iBroadcast** and wait for the result. For a multi-disc set, each disc is applied and checked in sequence. A large library's verification can take longer than the image upload.
 
-[![Earlier-interface artwork comparison showing the existing album cover, selected replacement and explicit Save to iBroadcast](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/artwork-compare.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/artwork-compare.png)
+[![The Now/New artwork comparison for Actually with source-labelled suggestions; the final save control is outside this capture.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-cover-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-cover-review.png)
 
-*Earlier interface, retained to show the separate Now/New decision and save. Current metadata-editor tabs differ. Select a screenshot to open the full-size image.*
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Now/New artwork comparison for Actually with source-labelled suggestions; the final save control is outside this capture.*
 
 [![The O'Jays artist image chooser comparing no current image with a source-labelled suggestion; selection alone does not save.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/artist-image-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/artist-image-review.png)
 

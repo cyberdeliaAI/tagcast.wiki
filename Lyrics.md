@@ -69,7 +69,11 @@ separate window, without starting playback or requesting lyrics. Opening albums
 does not check every track. No label may mean that the track has not been checked
 yet; missing results and text from an older account/library are not marked.
 
-### Check an album
+#[![The album More menu with Check album lyrics, Import lyrics, Download album, Split album and Move to trash choices.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-more-menu.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-more-menu.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The explicit album menu provides Check album lyrics and Import lyrics. Opening it performs no lyrics scan or save.*
+
+## Check an album
 
 To check an album without starting playback, choose **… → Check album lyrics** on
 its album page. Tagcast checks the loaded album/disc set one track at a time and

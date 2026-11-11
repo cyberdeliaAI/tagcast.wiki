@@ -16,6 +16,14 @@ The counts show partial assignments. **Keep as is** preserves them; choose
 Search and paging retain your choices. **Review tag changes** lists the exact actions
 before you confirm. Assignments are limited to 500 tracks / 20 tags per review.
 
+[![The native Tags catalogue with search, tag cards and the explicit New tag control.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/tags-catalogue.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/tags-catalogue.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The native Tags catalogue with search, tag cards and the explicit New tag control.*
+
+[![The Emusic tag's album shelf with search and separate tag edit/delete controls; no mutation is shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/tag-albums.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/tag-albums.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Emusic tag's album shelf with search and separate tag edit/delete controls; no mutation is shown.*
+
 [![Album tag manager with per-tag assignment counts and Keep as is choices before review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-manager.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-manager.png)
 
 *Earlier interface: Keep as is preserves current assignments. This chooser is for one album; no tag changes are selected in this example. Select a screenshot to open the full-size image.*

@@ -84,28 +84,35 @@ invalidate the active draft; paused imports remain bound to their original accou
 
 ### CSV import walkthrough
 
-These **0.70.0** screenshots illustrate the same file/column/matching/review workflow used in **0.80.0**. Some styling and progress controls differ; use the current steps above for pause/resume and partial imports.
+The first four captures show **1.7.0**, supplied on 11 November. The last three are explicitly retained **0.70.0 historical examples** of naming, final review and a confirmed result; they are a different import, not a continuation of the new capture sequence.
 
 **1. Choose the export.** Select the file, encoding, separator and header setting.
 
-![Choose a playlist CSV](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-file.png)
+[![The initial playlist CSV import dialog with file, encoding, delimiter and pasted-text controls before a file is loaded.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-file.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-file.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The initial playlist CSV import dialog with file, encoding, delimiter and pasted-text controls before a file is loaded.*
 
 **2. Link the columns.** Check title, performing artist and optional album/duration
 fields against the preview. This export stores numeric durations in seconds.
 
-![Link CSV columns and duration units](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-columns.png)
+[![Playlist import column mapping and the local CSV preview, including the explicit Match tracks step.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-columns.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-columns.png)
 
-**3. Review unresolved records.** This example finds 716 automatic matches among
-767 records and leaves 51 choices for manual review. Reasons identify differences.
+*Tagcast 1.7.0 guide capture, 11 November 2026. Playlist import column mapping and the local CSV preview, including the explicit Match tracks step.*
 
-![Unresolved records and matching explanations](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-unresolved.png)
+**3. Review unresolved records.** Inspect automatic matches and unresolved records. The new example explains album differences; counts describe this library only.
+
+[![Playlist import unresolved records and explanations of album differences, with explicit manual-match controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-unresolved.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-unresolved.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Playlist import unresolved records and explanations of album differences, with explicit manual-match controls.*
 
 **4. Choose a library copy.** Compare the candidate's artist, album and duration
 before selecting it. A different album or duration remains a manual decision.
 
-![Compare library tracks and choose a match](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-choose-track.png)
+[![Candidate library tracks for The Day Begins with their edition and identity differences before a manual choice.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-choose.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-choose.png)
 
-**5. Name the playlist.** After the manual choices, all 767 records are resolved.
+*Tagcast 1.7.0 guide capture, 11 November 2026. Candidate library tracks for The Day Begins with their edition and identity differences before a manual choice.*
+
+**5. Name the playlist.** In this earlier 0.70.0 example, all 767 records are resolved.
 One repeated selected track is kept once, leaving 766 distinct tracks in CSV order.
 
 ![Ready to prepare the playlist review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/playlist-import-ready.png)

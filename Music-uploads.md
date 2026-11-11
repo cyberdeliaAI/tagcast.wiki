@@ -33,6 +33,10 @@ and unreadable or unsupported files. **MD5 matching finds byte-identical files o
 Different tags, artwork or encoding make a different file even if the recording
 sounds the same. Tagcast does not infer audio identity.
 
+[![Reviewed local music files marked Ready to upload and the explicit Start uploads button; the page states that no music has been uploaded.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/upload-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/upload-review.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Reviewed local music files marked Ready to upload and the explicit Start uploads button; the page states that no music has been uploaded.*
+
 ## Start and follow progress
 
 Only **Start uploads** sends files marked **Ready to upload**, one at a time.

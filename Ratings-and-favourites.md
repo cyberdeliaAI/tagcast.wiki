@@ -4,6 +4,10 @@
 
 **Saved in iBroadcast:** stars, track hearts and track thumbs-down. **Saved only in Tagcast on this computer:** album hearts and album-artist hearts. Local hearts do not appear as favourites in other iBroadcast apps or on another computer. See [what is saved where](Whats-saved-where) or the separate [playlist guide](Playlists).
 
+[![The Favourites track list in Light appearance with Tracks, Albums and Album artists tabs and per-track controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/favourites-light.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/favourites-light.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Favourites track list in Light appearance with Tracks, Albums and Album artists tabs and per-track controls.*
+
 ## Album hearts and stars
 
 The album page has native **0–5 star ratings** and a separate **album favourite**

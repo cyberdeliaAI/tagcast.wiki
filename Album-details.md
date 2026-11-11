@@ -53,6 +53,10 @@ heart controls. A filled favourite heart stays visible. Touch devices always sho
 actions. Cleanup mode retains upload advice, individual format labels and checkboxes.
 
 
+[![A narrower Light album window for A Hard Day's Night; the supplied pixel dimensions do not establish a 420px mobile viewport.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-narrow.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-narrow.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. A narrower Light album window for A Hard Day's Night; the supplied pixel dimensions do not establish a 420px mobile viewport.*
+
 ## Enlarging covers
 
 Open an album, then double-click its cover to open a lightbox, or focus the cover

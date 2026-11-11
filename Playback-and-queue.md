@@ -72,10 +72,9 @@ supported experimental Gapless playback. It does not create a second player.
 Normal Quit still stops the app; existing unsaved-change warnings apply.
 Python/browser use retains its existing player.
 
-[![Compact Tagcast desktop Mini Player with artwork, transport and track-relative seek bar](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-26-mini-player/mini-player.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-26-mini-player/mini-player.png)
+[![The compact native Mini Player with artwork, transport, seek, pin and return-to-window controls in Light appearance.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/mini-player.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/mini-player.png)
 
-*Mini Player interface, captured on 26 October 2026, with fictional track
-information and test artwork.*
+*Tagcast 1.7.0 guide capture, 11 November 2026. The compact native Mini Player with artwork, transport, seek, pin and return-to-window controls in Light appearance.*
 
 ## Keeping a queue
 

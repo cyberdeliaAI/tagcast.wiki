@@ -48,7 +48,9 @@ Local results/links and background-text behaviour are summarised in [What is sav
 
 **In your library:** browse the matched albums, filter by decade and sort by year.
 
-![1001 Albums showing matched albums, decade buttons and matching filters](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/1001-albums-found.png)
+[![The local 1001 Albums results with decade filters, search and In your library labels; no manual match is shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/1001-albums.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/1001-albums.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The local 1001 Albums results with decade filters, search and In your library labels; no manual match is shown.*
 
 **Not found:** grey, softened placeholders keep missing entries visible in the list.
 
@@ -70,10 +72,12 @@ edition, use the search field in the chooser shown above.
 
 **Album background:** open a confirmed match to read its locally bundled, attributed text.
 
-![In The Wee Small Hours by Frank Sinatra with About this album expanded and the Wikipedia and CC BY-SA attribution visible](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/1001-albums-background.png)
+[![Ellington at Newport's local album background with Wikipedia attribution and CC BY-SA 4.0 visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/1001-album-background.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/1001-album-background.png)
 
-Background text: adapted from [Wikipedia contributors, *In the Wee Small Hours*](https://en.wikipedia.org/wiki/In_the_Wee_Small_Hours),
+*Tagcast 1.7.0 guide capture, 11 November 2026. Ellington at Newport's local album background with Wikipedia attribution and CC BY-SA 4.0 visible.*
+
+Background text: adapted from [Wikipedia contributors, *Ellington at Newport*](https://en.wikipedia.org/wiki/Ellington_at_Newport),
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The source and
-license links are visible below the text; [text-license notice](https://github.com/cyberdeliaAI/tagcast/blob/main/src/tagcast/static/1001-album-notes-LICENSE.txt).
+license links are visible below the text; [capture attribution](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/1001-background-LICENSE.md) and [text-license notice](https://github.com/cyberdeliaAI/tagcast/blob/main/src/tagcast/static/1001-album-notes-LICENSE.txt).
 
 </details>

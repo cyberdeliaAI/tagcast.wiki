@@ -14,6 +14,10 @@ Open [Overview](Browsing-and-discovery#overview-and-metadata-health) for library
 
 **Change history** stores saves and their results in this browser. The newest **300 iBroadcast entries** are retained across reloads; older entries drop out of the saved history. Clearing site data or changing browser/desktop profile or local port can make this history unavailable. Export a copy before clearing or switching profiles. It is not a complete iBroadcast audit log. Export it as JSON with **Export changes**. **Clear change history** asks for confirmation and removes the local entries, including their artwork Undo information; it does not revert saved changes in iBroadcast. Clearing is available after ongoing saves and read-back checks finish. Change history belongs to this browser and local address, so another browser or port has its own history.
 
+[![Change history for Back On Top with Saved labels on the album and track changes, including the displayed year and genre changes.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/change-history.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/change-history.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Change history for Back On Top with Saved labels on the album and track changes, including the displayed year and genre changes.*
+
 ## How saving stays safe
 
 1. The server checks your library against iBroadcast and compares every **before** value. If something changed since you loaded it, the conflicting save is blocked and you are asked to reload. If iBroadcast reports no change, the in-memory copy is used; otherwise the library is downloaded first.

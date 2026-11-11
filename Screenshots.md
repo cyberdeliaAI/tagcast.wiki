@@ -2,6 +2,150 @@
 
 [Documentation home](Home) · [Earlier captures and original inventories](Screenshot-history)
 
+<a id="guide-screenshots"></a>
+
+## Tagcast 1.7.0 — additional guide captures, 11 November 2026
+
+The maintainer supplied 32 additional originals. Existing redactions and complete
+frames are preserved. The [inventory](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/README.md)
+records exact states, original filenames, dimensions and hashes. Some images show
+drafts or reviews; they are not evidence of a completed operation. The blank
+sign-in window belongs to iBroadcast itself. The [updated capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshot-checklist.md)
+records 51 available originals and what remains useful for the next PDF.
+
+<details>
+<summary>Show the 32 current guide captures</summary>
+
+[![The external iBroadcast sign-in window with empty email and password fields; this is not Tagcast's connection/code dialog.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/ibroadcast-sign-in.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/ibroadcast-sign-in.png)
+
+*iBroadcast sign-in capture, 11 November 2026. The external iBroadcast login with empty fields; it does not show Tagcast's connection/code dialog.*
+
+[![The Edit tracks tab with album track selection and individual track fields; no save is shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/editor-tracks.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/editor-tracks.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Edit tracks tab with album track selection and individual track fields; no save is shown.*
+
+[![Change history for Back On Top with Saved labels on the album and track changes, including the displayed year and genre changes.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/change-history.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/change-history.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Change history for Back On Top with Saved labels on the album and track changes, including the displayed year and genre changes.*
+
+[![The Now/New artwork comparison for Actually with source-labelled suggestions; the final save control is outside this capture.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-cover-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-cover-review.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Now/New artwork comparison for Actually with source-labelled suggestions; the final save control is outside this capture.*
+
+[![Pet Shop Boys' artist page with About this artist expanded and TheAudioDB identified as the source.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/artist-biography.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/artist-biography.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Pet Shop Boys' artist page with About this artist expanded and TheAudioDB identified as the source.*
+
+[![The Favourites track list in Light appearance with Tracks, Albums and Album artists tabs and per-track controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/favourites-light.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/favourites-light.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Favourites track list in Light appearance with Tracks, Albums and Album artists tabs and per-track controls.*
+
+[![The native Tags catalogue with search, tag cards and the explicit New tag control.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/tags-catalogue.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/tags-catalogue.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The native Tags catalogue with search, tag cards and the explicit New tag control.*
+
+[![The Emusic tag's album shelf with search and separate tag edit/delete controls; no mutation is shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/tag-albums.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/tag-albums.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Emusic tag's album shelf with search and separate tag edit/delete controls; no mutation is shown.*
+
+[![The Jared Hess Soundtrack playlist with native track positions, playback, editing, reordering and creation controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-details.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-details.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Jared Hess Soundtrack playlist with native track positions, playback, editing, reordering and creation controls.*
+
+[![The playlist-order dialog with original positions, zero changed positions and the disabled Save order control; no unsaved move is shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-order.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-order.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The playlist-order dialog with original positions, zero changed positions and the disabled Save order control; no unsaved move is shown.*
+
+[![Add to playlist with New private playlist selected, empty name/description fields and zero tracks; no valid review or creation is shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-create-draft.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-create-draft.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Add to playlist with New private playlist selected, empty name/description fields and zero tracks; no valid review or creation is shown.*
+
+[![The initial playlist CSV import dialog with file, encoding, delimiter and pasted-text controls before a file is loaded.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-file.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-file.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The initial playlist CSV import dialog with file, encoding, delimiter and pasted-text controls before a file is loaded.*
+
+[![Playlist import column mapping and the local CSV preview, including the explicit Match tracks step.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-columns.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-columns.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Playlist import column mapping and the local CSV preview, including the explicit Match tracks step.*
+
+[![Playlist import unresolved records and explanations of album differences, with explicit manual-match controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-unresolved.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-unresolved.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Playlist import unresolved records and explanations of album differences, with explicit manual-match controls.*
+
+[![Candidate library tracks for The Day Begins with their edition and identity differences before a manual choice.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-choose.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-import-choose.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Candidate library tracks for The Day Begins with their edition and identity differences before a manual choice.*
+
+[![The public playlist URL input and explicit Fetch playlist control; it is not a fetched snapshot or a completed import.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-url.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-url.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The public playlist URL input and explicit Fetch playlist control; it is not a fetched snapshot or a completed import.*
+
+[![Crazy World album tracks beside selected LRC/TXT files in the album-local lyrics importer; matching alone saves nothing.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/lyrics-import-matching.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/lyrics-import-matching.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Crazy World album tracks beside selected LRC/TXT files in the album-local lyrics importer; matching alone saves nothing.*
+
+[![The Crazy World lyrics import review with per-track Ready and Before/After disclosures; it is not save progress or a confirmed result.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/lyrics-import-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/lyrics-import-review.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Crazy World lyrics import review with per-track Ready and Before/After disclosures; it is not save progress or a confirmed result.*
+
+[![The normal metadata review for The Everly Brothers with proposed album and track years; this is not Cleanup's year-choice interface.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-year-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-year-review.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The normal metadata review for The Everly Brothers with proposed album and track years; this is not Cleanup's year-choice interface.*
+
+[![The album More menu with Check album lyrics, Import lyrics, Download album, Split album and Move to trash choices.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-more-menu.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-more-menu.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The album More menu with Check album lyrics, Import lyrics, Download album, Split album and Move to trash choices.*
+
+[![Album download options and reviewed filenames/track count with an explicit Start downloads button; nothing has been downloaded yet.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/download-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/download-review.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Album download options and reviewed filenames/track count with an explicit Start downloads button; nothing has been downloaded yet.*
+
+[![Reviewed local music files marked Ready to upload and the explicit Start uploads button; the page states that no music has been uploaded.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/upload-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/upload-review.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Reviewed local music files marked Ready to upload and the explicit Start uploads button; the page states that no music has been uploaded.*
+
+[![The album Filter and sort disclosure with metadata-health filters and the album shelf behind it.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-filters.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-filters.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The album Filter and sort disclosure with metadata-health filters and the album shelf behind it.*
+
+[![The local 1001 Albums results with decade filters, search and In your library labels; no manual match is shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/1001-albums.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/1001-albums.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The local 1001 Albums results with decade filters, search and In your library labels; no manual match is shown.*
+
+[![Ellington at Newport's local album background with Wikipedia attribution and CC BY-SA 4.0 visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/1001-album-background.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/1001-album-background.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Ellington at Newport's local album background with Wikipedia attribution and CC BY-SA 4.0 visible.*
+
+[![Interface settings with language, the library information banner and metadata-editing preferences.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-interface.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-interface.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Interface settings with language, the library information banner and metadata-editing preferences.*
+
+[![Playback settings scrolled to streaming, listening history and devices/queue synchronisation; this is not the upper Gapless switch.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-playback.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-playback.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Playback settings scrolled to streaming, listening history and devices/queue synchronisation; this is not the upper Gapless switch.*
+
+[![Discovery settings with opt-in 1001 Albums and artist-biography controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-discovery.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-discovery.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Discovery settings with opt-in 1001 Albums and artist-biography controls.*
+
+[![Light appearance settings with custom-theme selection, import/export and the existing theme preview editor.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-appearance.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-appearance.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Light appearance settings with custom-theme selection, import/export and the existing theme preview editor.*
+
+[![Overview totals, service status and metadata health; the maintainer's existing redaction of account details is preserved unchanged.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/overview-redacted.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/overview-redacted.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Overview totals, service status and metadata health; the maintainer's existing redaction of account details is preserved unchanged.*
+
+[![The compact native Mini Player with artwork, transport, seek, pin and return-to-window controls in Light appearance.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/mini-player.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/mini-player.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The compact native Mini Player with artwork, transport, seek, pin and return-to-window controls in Light appearance.*
+
+[![A narrower Light album window for A Hard Day's Night; the supplied pixel dimensions do not establish a 420px mobile viewport.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-narrow.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-narrow.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. A narrower Light album window for A Hard Day's Night; the supplied pixel dimensions do not establish a 420px mobile viewport.*
+
+</details>
+
 <a id="interface-screenshots"></a>
 
 ## Tagcast 1.7.0 — browsing, editing and playback, 11 November 2026
@@ -51,7 +195,7 @@ remain visible. Image selection and metadata review are not completed saves.
 
 *Tagcast 1.7.0, 11 November 2026. Cover view and lyrics.*
 
-The [remaining capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/0f133ec799b805d06b5343bd573e24303e3493c9/docs/screenshot-checklist.md) separates the 19 supplied images from follow-up work for the complete Wiki and a future PDF. Earlier captures stay labelled in the history; the published PDF remains the 1.4.0 edition.
+The [remaining capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshot-checklist.md) separates the 19 supplied images from follow-up work for the complete Wiki and a future PDF. Earlier captures stay labelled in the history; the published PDF remains the 1.4.0 edition.
 
 <a id="visualization-screenshots"></a>
 <a id="music-visualizations--local-test-captures-10-november-2026"></a>

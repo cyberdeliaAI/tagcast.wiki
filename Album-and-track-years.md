@@ -53,10 +53,9 @@ The action opens the normal [metadata review](Editing-metadata). Check the exact
 before/after values, then explicitly confirm **Save N records to iBroadcast**.
 Only changed year fields are included. Other metadata remains unchanged.
 
-[![Normal before-and-after review changing the sample album from 2004 to 1958 and only its two tracks with different years](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-28-year-review/year-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-28-year-review/year-review.png)
+[![The normal metadata review for The Everly Brothers with proposed album and track years; this is not Cleanup's year-choice interface.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-year-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-year-review.png)
 
-*Development example with fictional metadata: three records need a change—the
-album and two tracks. The track already at 1958 is not rewritten.*
+*Tagcast 1.7.0 guide capture, 11 November 2026. A current normal metadata year review for The Everly Brothers. This is a different album from the earlier Cleanup comparison/choice example; it does not show that choice interface or a completed save.*
 
 The chosen action overrides the general [album-to-track year preference](Settings-and-help#metadata-editing)
 for this draft only. Your saved preference stays unchanged. One action supports

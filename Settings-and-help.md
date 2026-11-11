@@ -33,7 +33,11 @@ Discard changes or a failed server save does not undo those local choices.
 
 - Hide the library information banner with its **×**; restore it using **Show library information banner**. Save errors and review warnings remain visible.
 
-### Interface language
+#[![Interface settings with language, the library information banner and metadata-editing preferences.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-interface.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-interface.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Interface settings with language, the library information banner and metadata-editing preferences.*
+
+## Interface language
 
 **Since 1.4.0**, choose **English**, **Nederlands**, **Deutsch**, **Français**,
 **Español** or **日本語** using the small globe/language button in the header or
@@ -100,6 +104,10 @@ The top-bar **Theme** menu has independent **Appearance** and **Colour** choices
 
 <a id="complete-library-metadata-exports"></a>
 
+[![Light appearance settings with custom-theme selection, import/export and the existing theme preview editor.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-appearance.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-appearance.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Light appearance settings with custom-theme selection, import/export and the existing theme preview editor.*
+
 ## Export library metadata
 
 Choose optional included data, then **Prepare JSON export** or **Prepare CSV ZIP**. When ready, choose **Download**. It exports the complete loaded library rather than filtered results, excludes audio/images and has no restore function. See [the export guide](Exporting-library-metadata).
@@ -138,6 +146,10 @@ order, with a separate optional cover background. These browser/profile choices
 apply immediately and do not save lyrics. See [the lyrics guide](Lyrics#now-playing-lyrics).
 The optional live spectrum also belongs to Playback and can be switched off.
 
+[![Playback settings scrolled to streaming, listening history and devices/queue synchronisation; this is not the upper Gapless switch.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-playback.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-playback.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Playback settings scrolled to streaming, listening history and devices/queue synchronisation; this is not the upper Gapless switch.*
+
 ## Devices & queue synchronisation
 
 **Enable queue synchronisation and remote control** is off by default. Save first, then use **Reconnect iBroadcast** to approve queue permissions. **Devices** controls connection or remote-device choice; enabling the setting alone does not start local playback. Read the [experimental remote-control guide](Queue-synchronisation) before using it.
@@ -145,6 +157,10 @@ The optional live spectrum also belongs to Playback and can be switched off.
 ## Discovery
 
 **Enable 1001 Albums** shows its optional sidebar page after Save. Use **Open 1001 Albums**, then **Analyse my library** when you choose. Saving this switch does not start an analysis. Bundled album background texts remain available even with the discovery page disabled. See [1001 Albums](1001-Albums).
+
+[![Discovery settings with opt-in 1001 Albums and artist-biography controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-discovery.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-discovery.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Discovery settings with opt-in 1001 Albums and artist-biography controls.*
 
 ## Artist biographies
 

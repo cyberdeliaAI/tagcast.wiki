@@ -19,9 +19,9 @@ playlists **as an experimental test source**. Paste a full playlist link and cho
 is required. The Deezer prerequisite is shown above. Opening the dialog or Help does not
 contact either service; only Fetch requests playlist metadata, never audio or artwork.
 
-[![Public playlist URL dialog with a Deezer playlist address and the explicit Fetch playlist button](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-url.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/deezer-import-url.png)
+[![The public playlist URL input and explicit Fetch playlist control; it is not a fetched snapshot or a completed import.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-url.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-url.png)
 
-*Earlier development interface, 22 October (0.70.2): paste a public URL, then fetch explicitly. The example does not require a source login. Select a screenshot to open the full-size image.*
+*Tagcast 1.7.0 guide capture, 11 November 2026. The public playlist URL input and explicit Fetch playlist control; it is not a fetched snapshot or a completed import.*
 
 Fetched lists enter the existing column mapping, matching, copy preferences, manual
 choices and final private-playlist review. Title, performing artist and duration are

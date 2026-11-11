@@ -40,9 +40,9 @@ and online suggestions. The tracks tab shows an independently scrolling track
 list beside the selected track’s details, credits and lyrics; narrow screens stack
 the list above the form. Multi-disc sets retain their disc headings.
 
-[![Tagcast 0.80.0 Edit tracks tab with the selected track highlighted beside its fields and composer credit](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-tracks.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-tracks.jpg)
+[![The Edit tracks tab with album track selection and individual track fields; no save is shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/editor-tracks.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/editor-tracks.png)
 
-*0.80.0 sample album: select a track on the left to edit its own metadata and credits on the right. These changes join the same metadata review.*
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Edit tracks tab with album track selection and individual track fields; no save is shown.*
 
 Switching tabs keeps typed values, credit choices and drafts. It does not fetch
 metadata, save, change playback or add browser history. Arrow keys, Home and End

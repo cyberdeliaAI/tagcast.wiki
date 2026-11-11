@@ -17,9 +17,10 @@ Downloading or opening the guide does not connect your account or change your li
 
 ## Preparing the next illustrated edition
 
-The available [1.7.0 interface captures](Screenshots#interface-screenshots) and
-[eight visualizations](Screenshots#visualization-screenshots) provide 19 current
-images. The [complete capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/0f133ec799b805d06b5343bd573e24303e3493c9/docs/screenshot-checklist.md) identifies remaining workflow
+The [interface captures](Screenshots#interface-screenshots),
+[visualization set](Screenshots#visualization-screenshots) and
+[32 additional guide captures](Screenshots#guide-screenshots) provide 51 current
+originals for 1.7.0. The [complete capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshot-checklist.md) identifies remaining workflow
 illustrations and optional detail. No 1.7.0 PDF has been published yet; the 1.4.0
 download above remains correctly versioned until its replacement is prepared,
 rendered and checked.

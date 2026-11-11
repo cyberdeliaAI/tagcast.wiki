@@ -22,6 +22,10 @@ The playing queue and metadata drafts are independent. Downloading does not edit
 or delete anything in iBroadcast, change ratings/tags, or report a play.
 Downloads share Tagcast's account connection and token-refresh gate.
 
+[![Album download options and reviewed filenames/track count with an explicit Start downloads button; nothing has been downloaded yet.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/download-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/download-review.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Album download options and reviewed filenames/track count with an explicit Start downloads button; nothing has been downloaded yet.*
+
 ## Quality and embedded metadata
 
 Premium accounts can choose Original or MP3 at 96, 128, 192, 256 or 320 kbps.

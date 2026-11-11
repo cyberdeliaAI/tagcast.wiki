@@ -49,6 +49,10 @@ this extra Tab stop. Search, filtering and pagination keep their existing behavi
 
 *Tagcast 1.7.0, 11 November 2026. Browse your albums.*
 
+[![The album Filter and sort disclosure with metadata-health filters and the album shelf behind it.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-filters.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-filters.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The album Filter and sort disclosure with metadata-health filters and the album shelf behind it.*
+
 ## Continuous scroll
 
 **New in 1.7.0.** In the page-size selector, choose **Continuous scroll** instead of
@@ -225,7 +229,11 @@ Overview uses iBroadcast's album totals, while the sidebar/browser counts groupe
 For failed loads or confusing results, see [Troubleshooting](Troubleshooting).
 
 
-### iBroadcast Service Status
+#[![Overview totals, service status and metadata health; the maintainer's existing redaction of account details is preserved unchanged.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/overview-redacted.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/overview-redacted.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Overview totals, service status and metadata health; the maintainer's existing redaction of account details is preserved unchanged.*
+
+## iBroadcast Service Status
 
 Overview includes public status for **Streaming**, **API Server**, **Play Queue**, **Artwork** and **Library Generation**, using the [official status feed](https://status.ibroadcast.com/status.json). Operational, Degraded performance, Service disruption and Unknown states have readable labels alongside their colour indicators. Open the service details to see individual statuses and any reported issues.
 

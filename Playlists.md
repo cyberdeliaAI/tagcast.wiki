@@ -25,6 +25,10 @@ in your library and the current play queue keeps running. System playlists and
 folders are protected; a changed name or track list requires a new review. Deletion
 is read back, cannot be undone in Tagcast and is never retried automatically.
 
+[![The Jared Hess Soundtrack playlist with native track positions, playback, editing, reordering and creation controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-details.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-details.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. The Jared Hess Soundtrack playlist with native track positions, playback, editing, reordering and creation controls.*
+
 ## Appending and duplicate positions
 
 **Known 1.7.0 limitation (F2-02).** The current append verification and mock assume
@@ -150,6 +154,10 @@ Capture examples: [search at original position 33](https://raw.githubusercontent
 and [single-occurrence removal review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-remove-review.png).
 
 
+[![Add to playlist with New private playlist selected, empty name/description fields and zero tracks; no valid review or creation is shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-create-draft.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-create-draft.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Add to playlist with New private playlist selected, empty name/description fields and zero tracks; no valid review or creation is shown.*
+
 ## Playlist order
 
 Open a playlist and choose **Reorder tracks…**. Drag a handle to the insertion line
@@ -177,6 +185,10 @@ Earlier-interface examples show [original order](https://raw.githubusercontent.c
 [the resulting playlist](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/playlist-order-result.png). The checking capture
 alone is not a success confirmation; the later detail view shows the new first track.
 
+
+[![The playlist-order dialog with original positions, zero changed positions and the disabled Save order control; no unsaved move is shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-order.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-order.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. This capture shows the existing order and zero changes. Save order is disabled. The earlier unsaved-move example above illustrates a state not present in this new capture.*
 
 ## Playlist covers and folders
 

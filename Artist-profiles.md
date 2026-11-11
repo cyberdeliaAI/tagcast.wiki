@@ -11,9 +11,9 @@ Open an album artist to browse their albums using the usual search, filters, sor
 - Select albums to edit shared fields within this artist, or review complete albums for trash. Editing still uses [metadata review](Editing-metadata); trash has a [separate confirmation](Trash-and-duplicates).
 - Optional biographies are described below. They do not replace album browsing or start collection-wide lookups.
 
-[![Wes Montgomery's artist page with photograph, ratings and a continuous album shelf.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/artist-wes-montgomery.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/artist-wes-montgomery.png)
+[![Pet Shop Boys' artist page with About this artist expanded and TheAudioDB identified as the source.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/artist-biography.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/artist-biography.png)
 
-*Tagcast 1.7.0: the artist photograph and album shelf. About this artist is collapsed; this capture does not show biography text.*
+*Tagcast 1.7.0 guide capture, 11 November 2026. Pet Shop Boys' artist page with About this artist expanded and TheAudioDB identified as the source.*
 
 ## Optional artist biographies
 
