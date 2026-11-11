@@ -1,10 +1,31 @@
 # Illustrated PDF manual
 
+[**Download the Tagcast 1.7.0 user manual (PDF)**](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/manuals/Tagcast-1.7.0-User-Manual.pdf)
+
+An English, **52-page** illustrated guide with clickable contents and **51 bookmarks**. It covers installation and connection, continuous browsing and Random order, playback and recovery, Gapless, all eight visualizations and rotation, playlists, reviewed metadata/artwork/lyrics changes, cleanup, merging and splitting, transfers, settings, shutdown and safe recovery.
+
+This edition describes the **published Tagcast 1.7.0** release. It combines current screenshots, including the eight final supplied captures, with clearly labelled older interface examples. A draft, review, running operation and confirmed result are distinguished. The [online guide](Home) remains the place for later corrections.
+
+- Edition: **11 November 2026**, English; 52 A4 pages, about **20.0 MiB**.
+- File: `Tagcast-1.7.0-User-Manual.pdf` (20,986,722 bytes).
+- SHA-256: `14cd59bcfa8249d1a20c6ff220525b1e412e61c67af35c03eefe47ff7be707fb`.
+- Published app: `v1.7.0`, release commit `a2493c85639780a9ca2b2a7121db85605b659c92`.
+- Documentation/image source: `9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900`; Wiki text baseline: `14d3e9839bf83cf8029ad8fc0084255ed251e2c8`.
+- [Source inventory, original image hashes and validation record](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/manuals/Tagcast-1.7.0-source-manifest.json).
+
+All 52 rendered pages were visually checked. Automated checks cover page bounds, text encoding, contents destinations, bookmarks, source image integrity and the retained old edition. Screenshots illustrate interface states; they do not establish hardware compatibility or real-service playlist append semantics.
+
+Downloading this guide does not connect your account or change your library. No real iBroadcast writes were performed to prepare this edition. Application binaries and their checksums remain on [GitHub Releases](https://github.com/cyberdeliaAI/tagcast/releases).
+
+[Start here](Getting-started) · [Browse the online guide](Home) · [Troubleshooting](Troubleshooting)
+
+## Historical 1.4.0 edition
+
 [**Download the Tagcast 1.4.0 user manual (PDF)**](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/manuals/Tagcast-1.4.0-User-Manual.pdf)
 
 An English, 38-page guide with screenshots, clickable contents and bookmarks. It covers installation, connecting iBroadcast, browsing, playback and the optional CD view, playlists, metadata and artwork, lyrics, cleanup, album merging, uploads, downloads, settings and safe saving.
 
-The PDF is an offline companion to this Wiki. It describes **Tagcast 1.4.0**; use the [online guide](Home) for later updates. Earlier interface examples are identified in their captions. Interface languages and music metadata are separate; English control names are used throughout the manual.
+This historical PDF is an offline companion to the earlier Wiki. It describes **Tagcast 1.4.0**; use the [online guide](Home) for later updates. Earlier interface examples are identified in their captions. Interface languages and music metadata are separate; English control names are used throughout the manual.
 
 - Edition: 3 November 2026, based on source snapshot `d960633`.
 - File: `Tagcast-1.4.0-User-Manual.pdf` (about 8.7 MiB).
@@ -14,13 +35,8 @@ Downloading or opening the guide does not connect your account or change your li
 
 [Start here](Getting-started) · [Browse the online guide](Home) · [Troubleshooting](Troubleshooting)
 
+<a id="preparing-the-next-illustrated-edition"></a>
 
-## Preparing the next illustrated edition
+## Screenshot coverage and later refreshes
 
-The [interface captures](Screenshots#interface-screenshots),
-[visualization set](Screenshots#visualization-screenshots) and
-[32 additional guide captures](Screenshots#guide-screenshots) provide 51 current
-originals for 1.7.0. The [complete capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshot-checklist.md) identifies remaining workflow
-illustrations and optional detail. No 1.7.0 PDF has been published yet; the 1.4.0
-download above remains correctly versioned until its replacement is prepared,
-rendered and checked.
+The [current interface](Screenshots#interface-screenshots), [visualizations](Screenshots#visualization-screenshots), [guide captures](Screenshots#guide-screenshots) and [final manual captures](Screenshots#manual-screenshots) provide 59 current originals. Older images are retained when they explain an otherwise unillustrated workflow and their earlier interface is identified. Additional replacement photos are optional; no new capture round is required to use this PDF.

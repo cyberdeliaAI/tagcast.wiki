@@ -43,3 +43,11 @@ them. Existing IDs, order, roles and phrases are preserved until explicitly chan
 - All changes use the normal before/after review, current-value checks and read-back.
   Metadata changes have no automatic Undo; Change history records the actual saved
   credit IDs after confirmation.
+
+## Reviewing a composer change
+
+Composer metadata uses the ordinary metadata review. Inspect every affected track before saving; a review is not a confirmed result.
+
+[![Before/After composer review for 37 tracks; the Save button is still the explicit decision.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/composer-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/composer-review.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Before/After composer review for 37 tracks; the Save button is still the explicit decision.*

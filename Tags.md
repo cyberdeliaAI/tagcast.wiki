@@ -24,9 +24,9 @@ before you confirm. Assignments are limited to 500 tracks / 20 tags per review.
 
 *Tagcast 1.7.0 guide capture, 11 November 2026. The Emusic tag's album shelf with search and separate tag edit/delete controls; no mutation is shown.*
 
-[![Album tag manager with per-tag assignment counts and Keep as is choices before review](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-manager.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-manager.png)
+[![Alapalooza tag assignments with Keep as is; no changes are selected and Review tag changes is disabled.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/tag-manager.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/tag-manager.png)
 
-*Earlier interface: Keep as is preserves current assignments. This chooser is for one album; no tag changes are selected in this example. Select a screenshot to open the full-size image.*
+*1.7.0 maintainer capture, 11 November 2026. Alapalooza tag assignments with Keep as is; no changes are selected and Review tag changes is disabled.*
 
 [![Tag review listing Add Hoorspel on twelve tracks with Keep editing and Save tag changes buttons](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/tag-review.png)
 

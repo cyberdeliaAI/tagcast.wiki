@@ -123,3 +123,11 @@ open/closed state within the current page session. Nothing is written to
 iBroadcast. This uses the free API and does not add a Premium key.
 
 For edits, see [metadata](Editing-metadata), [Various Artists compilations](Various-Artists), [artwork](Artwork-and-artist-images), [lyrics](Lyrics) or [tags](Tags).
+
+## A narrow Light album window
+
+The cover stacks above the title and actions. The maintainer supplied this complete 840 × 1784-pixel capture; physical image dimensions alone are not a browser viewport measurement.
+
+[![Tagcast 1.7.0 in a narrow Light window: full-width cover above the album details and actions.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/album-mobile.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/album-mobile.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Tagcast 1.7.0 in a narrow Light window: full-width cover above the album details and actions.*

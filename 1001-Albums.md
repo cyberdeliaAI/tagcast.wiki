@@ -81,3 +81,15 @@ Background text: adapted from [Wikipedia contributors, *Ellington at Newport*](h
 license links are visible below the text; [capture attribution](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/1001-background-LICENSE.md) and [text-license notice](https://github.com/cyberdeliaAI/tagcast/blob/main/src/tagcast/static/1001-album-notes-LICENSE.txt).
 
 </details>
+
+## Not found and choosing a local match
+
+A manual match associates the reference entry with an album already in the loaded library. Inspect the artist, edition and track list; it does not modify iBroadcast metadata.
+
+[![1001 Albums filtered to Not found. The header Checking saves indicator belongs to a separate operation.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/1001-not-found.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/1001-not-found.png)
+
+*1.7.0 maintainer capture, 11 November 2026. 1001 Albums filtered to Not found. The header Checking saves indicator belongs to a separate operation.*
+
+[![Several candidate editions for The Beatles (White Album), before a local manual match is chosen.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/1001-manual-match.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/1001-manual-match.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Several candidate editions for The Beatles (White Album), before a local manual match is chosen.*

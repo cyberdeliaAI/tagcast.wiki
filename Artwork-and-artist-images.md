@@ -31,3 +31,11 @@ Images have their own comparison and explicit **Save to iBroadcast**, separate f
 **Playlist cover changes have no Change history entry or artwork Undo.** Compare carefully before saving. Check the current playlist if a result is uncertain rather than immediately sending another cover update.
 
 Read [save checks, retries and recovery](Saving-and-history#how-saving-stays-safe), [multi-disc sets](Saving-and-history#combine-multi-disc-album-sets) and [What is saved where](Whats-saved-where). Source keys and automatic image/metadata suggestions are explained in [Online sources](Online-sources).
+
+## An artwork save in progress
+
+The progress message and disabled button show an operation still running. Wait for its explicit result; do not resend merely because verification takes time.
+
+[![A separate artwork operation is Saving disc 2 of 2; Save is disabled while it runs. This is not a final confirmation.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/artwork-saving.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/artwork-saving.png)
+
+*1.7.0 maintainer capture, 11 November 2026. A separate artwork operation is Saving disc 2 of 2; Save is disabled while it runs. This is not a final confirmation.*

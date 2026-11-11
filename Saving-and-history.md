@@ -165,3 +165,11 @@ closes, **Checking saves…** shows the same activity cue until background read-
 finishes. Finished/error messages stay readable with the animation stopped.
 
 Reduced-motion preferences use a still indicator. The status text remains available when the animation stops; the indicator is not a percentage or a completion confirmation.
+
+## A confirmed composer save
+
+This supplied capture shows a checked result, unlike the earlier review. A failed or missing response must not be read as a confirmation; inspect history and read-back before repeating any operation.
+
+[![Track composer labels and the toast reporting Confirmed by iBroadcast: 37 records saved.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/composer-confirmed.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/composer-confirmed.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Track composer labels and the toast reporting Confirmed by iBroadcast: 37 records saved.*

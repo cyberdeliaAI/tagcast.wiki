@@ -2,7 +2,7 @@
 
 **Start**
 - [New in 1.7.0](Home#tagcast-170)
-- [PDF manual (1.4.0, English)](PDF-manual)
+- [PDF manual (1.7.0, English)](PDF-manual)
 - [Install and update](Getting-started)
 - [Connect iBroadcast](Connecting-to-iBroadcast)
 - [What is saved where](Whats-saved-where)
@@ -57,6 +57,6 @@
 - [Development and documentation](Development)
 - [Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)
 
-[Capture checklist for the next manual](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshot-checklist.md)
+[Optional screenshot refresh checklist](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshot-checklist.md)
 
 [Additional 1.7.0 guide captures](Screenshots#guide-screenshots)

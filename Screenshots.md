@@ -2,6 +2,49 @@
 
 [Documentation home](Home) · [Earlier captures and original inventories](Screenshot-history)
 
+<a id="manual-screenshots"></a>
+
+## Final 1.7.0 manual captures, 11 November 2026
+
+Eight further originals bring the current collection to **59 captures**. They are also used in the [new illustrated 1.7.0 PDF](PDF-manual). Older labelled illustrations remain useful where no replacement is needed. [Original filenames, exact states and hashes](https://github.com/cyberdeliaAI/tagcast/blob/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/README.md).
+
+<details>
+<summary>Show the eight final manual captures</summary>
+
+[![Tagcast 1.7.0 connection dialog before Sign in with iBroadcast; no active code or credentials are shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/connect-ibroadcast.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/connect-ibroadcast.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Tagcast 1.7.0 connection dialog before Sign in with iBroadcast; no active code or credentials are shown.*
+
+[![Before/After composer review for 37 tracks; the Save button is still the explicit decision.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/composer-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/composer-review.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Before/After composer review for 37 tracks; the Save button is still the explicit decision.*
+
+[![Track composer labels and the toast reporting Confirmed by iBroadcast: 37 records saved.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/composer-confirmed.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/composer-confirmed.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Track composer labels and the toast reporting Confirmed by iBroadcast: 37 records saved.*
+
+[![A separate artwork operation is Saving disc 2 of 2; Save is disabled while it runs. This is not a final confirmation.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/artwork-saving.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/artwork-saving.png)
+
+*1.7.0 maintainer capture, 11 November 2026. A separate artwork operation is Saving disc 2 of 2; Save is disabled while it runs. This is not a final confirmation.*
+
+[![Alapalooza tag assignments with Keep as is; no changes are selected and Review tag changes is disabled.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/tag-manager.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/tag-manager.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Alapalooza tag assignments with Keep as is; no changes are selected and Review tag changes is disabled.*
+
+[![1001 Albums filtered to Not found. The header Checking saves indicator belongs to a separate operation.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/1001-not-found.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/1001-not-found.png)
+
+*1.7.0 maintainer capture, 11 November 2026. 1001 Albums filtered to Not found. The header Checking saves indicator belongs to a separate operation.*
+
+[![Several candidate editions for The Beatles (White Album), before a local manual match is chosen.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/1001-manual-match.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/1001-manual-match.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Several candidate editions for The Beatles (White Album), before a local manual match is chosen.*
+
+[![Tagcast 1.7.0 in a narrow Light window: full-width cover above the album details and actions.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/album-mobile.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/album-mobile.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Tagcast 1.7.0 in a narrow Light window: full-width cover above the album details and actions.*
+
+</details>
+
 <a id="guide-screenshots"></a>
 
 ## Tagcast 1.7.0 — additional guide captures, 11 November 2026
@@ -10,8 +53,8 @@ The maintainer supplied 32 additional originals. Existing redactions and complet
 frames are preserved. The [inventory](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/README.md)
 records exact states, original filenames, dimensions and hashes. Some images show
 drafts or reviews; they are not evidence of a completed operation. The blank
-sign-in window belongs to iBroadcast itself. The [updated capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshot-checklist.md)
-records 51 available originals and what remains useful for the next PDF.
+sign-in window belongs to iBroadcast itself. The [updated capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshot-checklist.md)
+records that earlier 51-image round; the eight final manual captures above extend it to 59. Further photography is optional, not required for the published PDF.
 
 <details>
 <summary>Show the 32 current guide captures</summary>
@@ -195,7 +238,7 @@ remain visible. Image selection and metadata review are not completed saves.
 
 *Tagcast 1.7.0, 11 November 2026. Cover view and lyrics.*
 
-The [remaining capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshot-checklist.md) separates the 19 supplied images from follow-up work for the complete Wiki and a future PDF. Earlier captures stay labelled in the history; the published PDF remains the 1.4.0 edition.
+The [optional capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshot-checklist.md) records the archived sets and optional later replacements. Earlier captures stay labelled in the history; the illustrated 1.7.0 PDF is available alongside the historical 1.4.0 edition.
 
 <a id="visualization-screenshots"></a>
 <a id="music-visualizations--local-test-captures-10-november-2026"></a>

@@ -25,6 +25,10 @@ iBroadcast website; your password stays on iBroadcast.
    displayed code and browser link instead. For older custom registrations, see
    [Existing custom app registrations](#existing-custom-app-registrations).
 
+[![Tagcast 1.7.0 connection dialog before Sign in with iBroadcast; no active code or credentials are shown.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/connect-ibroadcast.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/connect-ibroadcast.png)
+
+*1.7.0 maintainer capture, 11 November 2026. Tagcast 1.7.0 connection dialog before Sign in with iBroadcast; no active code or credentials are shown.*
+
 [![The external iBroadcast sign-in window with empty email and password fields; this is not Tagcast's connection/code dialog.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/ibroadcast-sign-in.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/ibroadcast-sign-in.png)
 
 *iBroadcast sign-in capture, 11 November 2026. This is iBroadcast's own blank sign-in window. Passwords are entered on iBroadcast, not in Tagcast's settings; the Tagcast code fallback below is a different screen.*

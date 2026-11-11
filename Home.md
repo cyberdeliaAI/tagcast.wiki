@@ -23,7 +23,7 @@ See [release limits](#tagcast-170), especially the unverified playlist append co
 
 [See the 32 additional current guide captures](Screenshots#guide-screenshots), including imports, settings, Saved history and the Mini Player.
 
-[See current browsing, editing and playback screenshots](Screenshots#interface-screenshots). The [capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshot-checklist.md) records what is still needed for a fully refreshed guide and future PDF.
+[See current browsing, editing and playback screenshots](Screenshots#interface-screenshots). The [capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshot-checklist.md) records the 59 archived current originals and optional later replacements. The illustrated 1.7.0 PDF is now available.
 
 [See all eight visualization effects and an extra lyrics capture](Screenshots#visualization-screenshots), supplied by the maintainer on 11 November 2026.
 
@@ -72,7 +72,7 @@ Not sure what changes where? Read [What is saved where](Whats-saved-where). If s
 
 ## User guide
 
-Prefer an offline guide? [Download the illustrated Tagcast 1.4.0 PDF manual](PDF-manual) (English, 38 pages).
+Prefer an offline guide? [Download the illustrated Tagcast 1.7.0 PDF manual](PDF-manual) (English, 52 pages).
 
 Find your task below.
 
@@ -107,7 +107,7 @@ has not been verified against the real service; physical Linux Wayland coverage 
 incomplete; Windows downloads are unsigned; hardware audio compatibility cannot be
 exhaustively established. Existing moderate npm build-dependency findings remain
 documented in the release notes. Passing automated tests is not a guarantee for
-every device or provider. The illustrated PDF remains the labelled **1.4.0** edition.
+every device or provider. The illustrated **1.7.0 PDF** is available with current screenshots and labelled earlier examples.
 
 <a id="tagcast-150"></a>
 
@@ -120,7 +120,7 @@ or spacious player controls. Search/filter bars remain reachable, page changes r
 to the listing controls, and supported sorting choices and the account's local queue
 survive restarts. A restored queue waits for Play; elapsed time is not restored.
 [Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.5).
-The illustrated PDF manual remains the labelled **1.4.0** edition; screenshots will
+At that release, the illustrated PDF manual was the **1.4.0** edition; screenshots would
 be updated separately.
 
 ## Tagcast 1.4.0
