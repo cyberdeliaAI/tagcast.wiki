@@ -57,4 +57,4 @@
 - [Development and documentation](Development)
 - [Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)
 
-[Capture checklist for the next manual](https://github.com/cyberdeliaAI/tagcast/blob/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshot-checklist.md)
+[Capture checklist for the next manual](https://github.com/cyberdeliaAI/tagcast/blob/0f133ec799b805d06b5343bd573e24303e3493c9/docs/screenshot-checklist.md)

@@ -51,7 +51,7 @@ remain visible. Image selection and metadata review are not completed saves.
 
 *Tagcast 1.7.0, 11 November 2026. Cover view and lyrics.*
 
-The [remaining capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshot-checklist.md) separates the 19 supplied images from follow-up work for the complete Wiki and a future PDF. Earlier captures stay labelled in the history; the published PDF remains the 1.4.0 edition.
+The [remaining capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/0f133ec799b805d06b5343bd573e24303e3493c9/docs/screenshot-checklist.md) separates the 19 supplied images from follow-up work for the complete Wiki and a future PDF. Earlier captures stay labelled in the history; the published PDF remains the 1.4.0 edition.
 
 <a id="visualization-screenshots"></a>
 <a id="music-visualizations--local-test-captures-10-november-2026"></a>

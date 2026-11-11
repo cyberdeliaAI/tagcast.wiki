@@ -21,7 +21,7 @@ All six interface languages and existing editing tools remain included. macOS
 downloads are Developer ID signed and notarized by Apple; Homebrew offers 1.7.0 too.
 See [release limits](#tagcast-170), especially the unverified playlist append contract.
 
-[See current browsing, editing and playback screenshots](Screenshots#interface-screenshots). The [capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshot-checklist.md) records what is still needed for a fully refreshed guide and future PDF.
+[See current browsing, editing and playback screenshots](Screenshots#interface-screenshots). The [capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/0f133ec799b805d06b5343bd573e24303e3493c9/docs/screenshot-checklist.md) records what is still needed for a fully refreshed guide and future PDF.
 
 [See all eight visualization effects and an extra lyrics capture](Screenshots#visualization-screenshots), supplied by the maintainer on 11 November 2026.
 
