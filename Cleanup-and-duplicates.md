@@ -1,6 +1,6 @@
 # Cleanup and duplicates
 
-[Documentation home](Home)
+[Home](Home) › [Cleaning and organising](Home#cleaning-and-organising)
 
 Choose [metadata cleanup](Metadata-cleanup) for genres and combined artist labels, or [trash and duplicate copies](Trash-and-duplicates) for reviewed removals. Music goes to iBroadcast’s trash, never permanent deletion.
 

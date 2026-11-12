@@ -1,6 +1,6 @@
 # Ratings and favourites
 
-[Documentation home](Home)
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
 
 **Saved in iBroadcast:** stars, track hearts and track thumbs-down. **Saved only in Tagcast on this computer:** album hearts and album-artist hearts. Local hearts do not appear as favourites in other iBroadcast apps or on another computer. See [what is saved where](Whats-saved-where) or the separate [playlist guide](Playlists).
 

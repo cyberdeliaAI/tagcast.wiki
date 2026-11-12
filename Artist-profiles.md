@@ -2,7 +2,7 @@
 
 <a id="artist-profiles-and-biographies"></a>
 
-[Documentation home](Home)
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
 
 Open an album artist to browse their albums using the usual search, filters, sort and paging. The breadcrumb/Back returns to the collection you came from.
 

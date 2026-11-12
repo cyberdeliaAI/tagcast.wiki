@@ -1,6 +1,6 @@
 # Export library metadata
 
-[Documentation home](Home)
+[Home](Home) › [Advanced features](Home#advanced-features)
 
 Create an explicitly requested, read-only metadata snapshot from the loaded library in **Settings**. Audio and image files are not included.
 

@@ -1,6 +1,6 @@
 # Import public Deezer and ListenBrainz playlists
 
-[Documentation home](Home)
+[Home](Home) › [Advanced features](Home#advanced-features)
 
 Fetch a public playlist once, then match its records to your existing iBroadcast library. No source account is required and no audio is downloaded.
 

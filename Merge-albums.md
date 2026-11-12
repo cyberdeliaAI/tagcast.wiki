@@ -1,6 +1,6 @@
 # Merge album fragments
 
-[Documentation home](Home) · [Album pages](Album-details) · [Saving and recovery](Saving-and-history)
+[Home](Home) › [Managing your collection](Home#managing-your-collection) · [Album pages](Album-details) · [Saving and recovery](Saving-and-history)
 
 > **Included since Tagcast 1.0.0.** These screenshots show the local test build
 > validated on 27 October 2026, which may still display an earlier version badge.
@@ -11,7 +11,7 @@ an album, merge artist identities, delete duplicate tracks or alter local music 
 Identical titles or covers alone do not establish that entries belong together: check the tracks first.
 
 For the reverse task, see [Split an album](Split-albums): manually
-move selected tracks into a new album. Splitting is included since 1.6.0 and remains available in 1.7.0.
+move selected tracks into a new album. 
 
 ## Before you start
 
@@ -19,7 +19,7 @@ move selected tracks into a new album. Splitting is included since 1.6.0 and rem
 - Every entry must have the **same disc number**. Multi-disc sets cannot be merged here;
   this includes a selection containing only part of a displayed set.
 - Turn off **Combine Multi-Disc Album Sets** in iBroadcast and reload Tagcast before merging.
-  See [the multi-disc setting](Saving-and-history#combine-multi-disc-album-sets).
+  See [the multi-disc setting](Multi-disc-albums).
 - Decide which existing album should remain. Its title, album artists, release year,
   disc number and album rating are retained. Source album ratings and local album
   favourites are not transferred; the destination keeps its own rating and favourite.

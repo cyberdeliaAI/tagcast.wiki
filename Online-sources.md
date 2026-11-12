@@ -1,6 +1,6 @@
 # Online sources and keys
 
-[Documentation home](Home)
+[Home](Home) › [Advanced features](Home#advanced-features)
 
 Suggestions are optional. They fill the editor; they never save metadata automatically.
 
@@ -42,7 +42,7 @@ metadata is changed.
 
 ## Online lyrics
 
-Since 1.3.0, expanded Now playing can use optional **Unison → LRCLIB** lyrics.
+Expanded Now playing can use optional **Unison → LRCLIB** lyrics.
 Choose the source order in **Settings → Playback → Now playing lyrics**;
 iBroadcast only remains the default. The LRCLIB source switch also controls this
 fallback. Temporary display sends title, artist, album and known duration but

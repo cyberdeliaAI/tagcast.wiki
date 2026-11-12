@@ -1,6 +1,6 @@
 # Split an album
 
-[Documentation home](Home) · [Album pages](Album-details) · [Merge album fragments](Merge-albums) · [Saving and recovery](Saving-and-history)
+[Home](Home) › [Managing your collection](Home#managing-your-collection) · [Album pages](Album-details) · [Merge album fragments](Merge-albums) · [Saving and recovery](Saving-and-history)
 
 > **Available from Tagcast 1.6.0.** The screenshots show the successfully tested
 > pre-release build, whose badge still reads 1.5.5. The public 1.5.5 downloads do
@@ -16,7 +16,7 @@ Existing local music files are untouched.
 - Open an album containing **2–500 active tracks**. Select at least one track to
   move and leave at least one in the original album.
 - Turn off **Combine Multi-Disc Album Sets** in iBroadcast and reload Tagcast.
-  See [the multi-disc setting](Saving-and-history#combine-multi-disc-album-sets).
+  See [the multi-disc setting](Multi-disc-albums).
 - In a displayed multi-disc set, choose **one native source disc** at a time.
 - The new album keeps the source's primary album artist. Albums with additional
   album-artist credits are currently blocked; those credits must not be lost.

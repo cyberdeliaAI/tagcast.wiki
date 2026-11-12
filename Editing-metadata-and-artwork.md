@@ -1,6 +1,6 @@
 # Editing metadata and artwork
 
-[Documentation home](Home)
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
 
 Choose the task you want to perform. Detailed tasks have their own guides. Existing section links below continue to work.
 

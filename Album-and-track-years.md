@@ -1,8 +1,8 @@
 # Compare album and track years
 
-[Documentation home](Home) · [Metadata cleanup](Metadata-cleanup)
+[Home](Home) › [Cleaning and organising](Home#cleaning-and-organising) · [Metadata cleanup](Metadata-cleanup)
 
-**Available since Tagcast 1.1.0.** Older 1.0.0 downloads do not include this comparison.
+Requires Tagcast 1.1.0 or later.
 
 An album's release year and its track years can differ intentionally, especially
 on compilations and reissues. Tagcast shows the stored values and lets you decide
@@ -61,7 +61,7 @@ The chosen action overrides the general [album-to-track year preference](Setting
 for this draft only. Your saved preference stays unchanged. One action supports
 one complete displayed album/set, up to **20 native discs / 500 tracks**. With
 **Combine Multi-Disc Album Sets** enabled in iBroadcast, album-year actions are
-blocked; track-year actions remain available. See [the existing save restriction](Saving-and-history#combine-multi-disc-album-sets).
+blocked; track-year actions remain available. See [the existing save restriction](Multi-disc-albums).
 
 ## 4. Continue in the same comparison
 

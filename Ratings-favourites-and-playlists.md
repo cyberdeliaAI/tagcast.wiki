@@ -1,6 +1,6 @@
 # Ratings, favourites and playlists
 
-[Documentation home](Home)
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
 
 Choose a guide:
 

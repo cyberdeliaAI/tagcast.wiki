@@ -1,10 +1,10 @@
 # Reviewed metadata cleanup
 
-[Documentation home](Home)
+[Home](Home) › [Cleaning and organising](Home#cleaning-and-organising)
 
 Use Cleanup for explicitly reviewed label changes across the library. It remains separate from normal one-album metadata editing.
 
-**Before album-artist cleanup:** turn off **Combine Multi-Disc Album Sets** in iBroadcast and reload Tagcast. [Why this matters](Saving-and-history#combine-multi-disc-album-sets). This restriction concerns album-artist writes; it is not a blanket ban on genre/track cleanup.
+**Before album-artist cleanup:** turn off **Combine Multi-Disc Album Sets** in iBroadcast and reload Tagcast. [Why this matters](Multi-disc-albums). This restriction concerns album-artist writes; it is not a blanket ban on genre/track cleanup.
 
 A preview makes no changes. Review the selected albums and approve processing explicitly. Jobs are not transactional and have no automatic batch Undo. Export the report and read [recovery guidance](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted) before resuming an interrupted job.
 
@@ -37,9 +37,7 @@ album year to tracks, a known track year to the album, or a known track year to
 both. The existing review and save checks remain required. The comparison stays
 open and refreshes after confirmed read-back; other cleanup drafts stay separate.
 
-See the illustrated [album and track years guide](Album-and-track-years) and
-[availability note](Upcoming-changes#compare-album-and-track-years).
-This category is included in 1.1.0; older 1.0.0 downloads do not include it.
+See the illustrated [album and track years guide](Album-and-track-years).
 
 ## Split combined album artists in Cleanup
 

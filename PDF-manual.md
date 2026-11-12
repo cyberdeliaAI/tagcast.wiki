@@ -1,5 +1,7 @@
 # Illustrated PDF manual
 
+[Home](Home) › [Help and reference](Home#help-and-reference)
+
 [**Download the Tagcast 1.7.0 user manual (PDF)**](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/manuals/Tagcast-1.7.0-User-Manual.pdf)
 
 An English, **52-page** illustrated guide with clickable contents and **51 bookmarks**. It covers installation and connection, continuous browsing and Random order, playback and recovery, Gapless, all eight visualizations and rotation, playlists, reviewed metadata/artwork/lyrics changes, cleanup, merging and splitting, transfers, settings, shutdown and safe recovery.

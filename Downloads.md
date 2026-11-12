@@ -1,6 +1,6 @@
 # Album downloads
 
-[Documentation home](Home) · [Album pages](Album-details)
+[Home](Home) › [Advanced features](Home#advanced-features) · [Album pages](Album-details)
 
 Available in **Tagcast 1.1.0** and from source. Tagcast 1.0.0 does not include
 audio downloads.

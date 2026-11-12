@@ -1,6 +1,6 @@
 # Import playlists from CSV
 
-[Documentation home](Home)
+[Home](Home) › [Advanced features](Home#advanced-features)
 
 Import a track list by matching it to music already in your loaded iBroadcast library. Nothing downloads audio or changes track metadata. For a public URL, start with the [public playlist guide](Importing-public-playlists).
 

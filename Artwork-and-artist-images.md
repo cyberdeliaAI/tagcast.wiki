@@ -1,6 +1,6 @@
 # Artwork and artist images
 
-[Documentation home](Home)
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
 
 Images have their own comparison and explicit **Save to iBroadcast**, separate from a metadata draft. Opening a chooser or hovering over an image saves nothing.
 
@@ -30,7 +30,7 @@ Images have their own comparison and explicit **Save to iBroadcast**, separate f
 
 **Playlist cover changes have no Change history entry or artwork Undo.** Compare carefully before saving. Check the current playlist if a result is uncertain rather than immediately sending another cover update.
 
-Read [save checks, retries and recovery](Saving-and-history#how-saving-stays-safe), [multi-disc sets](Saving-and-history#combine-multi-disc-album-sets) and [What is saved where](Whats-saved-where). Source keys and automatic image/metadata suggestions are explained in [Online sources](Online-sources).
+Read [save checks, retries and recovery](Saving-and-history#how-saving-stays-safe), [multi-disc sets](Multi-disc-albums) and [What is saved where](Whats-saved-where). Source keys and automatic image/metadata suggestions are explained in [Online sources](Online-sources).
 
 ## An artwork save in progress
 

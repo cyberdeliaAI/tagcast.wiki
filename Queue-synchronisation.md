@@ -1,6 +1,6 @@
 # Optional queue synchronisation and remote control
 
-[Documentation home](Home)
+[Home](Home) › [Advanced features](Home#advanced-features)
 
 **Experimental interoperability.** This opt-in bridge is covered by simulated-service tests; compatibility with a particular real iBroadcast player still requires a live check and extra queue permissions. Keep it disabled if you only need local playback. If your device fails, [report the device and exact message](Troubleshooting#reporting-a-problem).
 

@@ -1,6 +1,6 @@
 # Music uploads
 
-[Documentation home](Home) · [Settings](Settings-and-help#music-uploads)
+[Home](Home) › [Advanced features](Home#advanced-features) · [Settings](Settings-and-help#music-uploads)
 
 Available in **Tagcast 1.2.0**, uploads add selected local music to your own
 iBroadcast library. This feature starts **off**. It does not watch folders,
