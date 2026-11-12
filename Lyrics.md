@@ -1,13 +1,13 @@
 # Track and album lyrics
 
-[Documentation home](Home)
+[Home](Home) › [Listening to music](Home#listening-to-music)
 
 Read saved lyrics, explicitly look up a track on LRCLIB, or use the separate reviewed lyrics editor. To bring your own files, see [LRC/TXT import](Importing-lyrics).
 
 ## Now playing lyrics
 
-**Since 1.3.0**, open expanded **Now playing → Lyrics** for optional online lyrics
-and timing. Since **1.5.5**, the dedicated listening page also has a focused lyrics
+Open expanded **Now playing → Lyrics** for optional online lyrics
+and timing. The dedicated [listening page](Now-playing#listening-page) also has a focused lyrics
 panel beside the artwork and track details. The existing side panel and album
 Lyrics labels remain available for known native text.
 
@@ -27,7 +27,7 @@ Line timing follows the active line; supported word/segment timing adds a moving
 underline. Plain lyrics remain readable without timing. Seeking, pause/resume,
 playback speed and compatible Gapless Playback follow the existing player clock.
 Scroll manually to stop following, then use the **Follow** switch to rejoin in the
-listening page or expanded view. Since 1.5.5, these views use artwork-derived
+listening page or expanded view. These views use artwork-derived
 background colours while respecting Light/Dark appearance. Active lines are brighter
 and heavier; surrounding lines fade towards the edges. The source footer remains
 visible. No Save to tags action is added to these display views.
@@ -69,28 +69,19 @@ separate window, without starting playback or requesting lyrics. Opening albums
 does not check every track. No label may mean that the track has not been checked
 yet; missing results and text from an older account/library are not marked.
 
-#[![The album More menu with Check album lyrics, Import lyrics, Download album, Split album and Move to trash choices.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-more-menu.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-more-menu.png)
+[![The album More menu with Check album lyrics, Import lyrics, Download album, Split album and Move to trash choices.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-more-menu.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-more-menu.png)
 
 *Tagcast 1.7.0 guide capture, 11 November 2026. The explicit album menu provides Check album lyrics and Import lyrics. Opening it performs no lyrics scan or save.*
 
 ## Check an album
 
-To check an album without starting playback, choose **… → Check album lyrics** on
-its album page. Tagcast checks the loaded album/disc set one track at a time and
-adds labels as text becomes available. Successful and empty native results are
-saved locally in `native-lyrics.sqlite3`, separately for each account and exact
-track/album identity. They survive restarts without a timed expiry. Opening an
-album restores known labels from this local cache, without iBroadcast requests.
-The cache keeps up to 5,000 tracks / 20 MiB of text plus SQLite overhead; older
-entries may be evicted when full. Use **Check iBroadcast again** on a track to
-explicitly refresh text changed elsewhere. Confirmed lyrics saves also refresh
-that track; uncertain saves invalidate its cached text. Checks cover up to 100
-distinct album tracks, within
-the existing bounded memory cache; larger albums can use individual track reads.
-**Stop checking** stops before the next request; the current read may finish.
-Navigation, library/account replacement or a request error also stop further reads.
-Already-read results remain available. This action makes no LRCLIB searches and is
-not offered for playlists. Opening an album or its menu does not start a check.
+To check an album without starting playback, choose **… → Check album lyrics** on its album page. Tagcast checks the loaded album or disc set one track at a time and adds a **Lyrics** label as text becomes available. Opening an album or its menu never starts a check. This action makes no LRCLIB searches and is not offered for playlists.
+
+- **Saved locally.** Successful and empty native results are stored in `native-lyrics.sqlite3`, separately for each account and exact track and album identity. They survive restarts without a timed expiry, and opening an album restores known labels from this cache without iBroadcast requests.
+- **Cache size.** The cache keeps up to 5,000 tracks and 20 MiB of text, plus SQLite overhead. Older entries may be evicted when it is full.
+- **Refresh.** Use **Check iBroadcast again** on a track to refresh text that changed elsewhere. Confirmed lyrics saves also refresh that track, and uncertain saves invalidate its cached text.
+- **Limits.** A check covers up to 100 distinct album tracks, within the existing bounded memory cache. Larger albums can use individual track reads.
+- **Stopping.** **Stop checking** stops before the next request, although the current read may finish. Navigation, a library or account replacement, or a request error also stops further reads. Results already read remain available.
 
 [![Album track list after an explicit lyrics check, with Lyrics labels beside known tracks and a seven-track status message](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-checked.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-checked.png)
 
@@ -98,22 +89,13 @@ not offered for playlists. Opening an album or its menu does not start a check.
 
 ### Find on LRCLIB
 
-When no native text is available, **Find lyrics on LRCLIB** explicitly sends the
-track's title, performing artist, album and known duration to the free public service.
-Since 1.3.0, bounded search requests try the full names and conservative variants,
-then an exact get request if needed. Known durations must be within two seconds;
-recognized release labels and whole artist credits may be matched while live,
-acoustic, remix and other recording distinctions stay meaningful. Unknown durations
-require full names, album identity and an unambiguous result. Temporary service
-failures offer recovery instead of being retained as a permanent missing match.
-A missing result is kept visible, and instrumental recordings are labelled.
-LRCLIB can be disabled under **Settings → Online sources & keys**. Public results
-are cached separately on this computer in `lyrics.sqlite3`, up to 1,000 entries /
-10 MB. Found text lasts 30 days; missing results last one day. Native lyrics take
-priority over a public cached result. The editor prefers ordinary text, or converts
-supported timed results to plain text; timecodes are never saved to iBroadcast.
-Finding does not fill the draft or save anything: **Use these lyrics → Review → Save**
-remains explicit. The separate Now playing display below can follow timing.
+When no native text is available, **Find lyrics on LRCLIB** explicitly sends the track's title, performing artist, album and known duration to the free public service. You can disable LRCLIB under **Settings → Online sources & keys**.
+
+- **Matching.** Bounded search requests try the full names and conservative variants, then an exact get request if needed. Known durations must be within two seconds. Recognised release labels and whole artist credits may be matched, while live, acoustic, remix and other recording distinctions stay meaningful. Unknown durations require full names, album identity and an unambiguous result.
+- **Results.** Temporary service failures offer recovery instead of being kept as a permanent missing match. A missing result stays visible, and instrumental recordings are labelled.
+- **Caching.** Public results are cached separately on this computer in `lyrics.sqlite3`, up to 1,000 entries and 10 MB. Found text lasts 30 days and missing results last one day. Native lyrics take priority over a public cached result.
+- **Plain text.** The editor prefers ordinary text, or converts supported timed results to plain text. Timecodes are never saved to iBroadcast.
+- **Nothing is saved by finding.** Finding does not fill the draft or save anything: **Use these lyrics → Review → Save** remains explicit. The separate Now playing display can follow timing.
 
 ### Edit and save lyrics
 

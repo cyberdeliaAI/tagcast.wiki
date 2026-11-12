@@ -1,94 +1,58 @@
-# Workspace navigation, sorting and side panel
+# Workspace controls
 
-These controls are included in Tagcast 1.8.0.
+<a id="workspace-navigation-sorting-and-side-panel"></a>
+
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
+
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
+
+The workspace has three controls that shape how you browse and listen: a collapsible sidebar, sort buttons above your albums and artists, and one side panel for the queue and the details of the current track.
+
+[Sidebar](#navigation) · [Sort buttons](#fixed-sort-buttons) · [Playlist and Details panel](#one-playlist--details-side-panel)
 
 ## Navigation
 
-The sidebar button in the desktop header hides or shows the left navigation.
-Navigation starts open. Its manual preference is local to this browser origin or Electron profile. The button
-remains outside the hidden sidebar so Settings and the connection controls stay
-reachable after reopening it. Narrow windows retain the existing mobile menu.
-Resizing between the two layouts never leaves mobile navigation hidden by a
-desktop preference. Opening Playlist or Details never collapses it automatically.
-Collapsing navigation does not change the page or playback.
+The sidebar button in the desktop header hides or shows the left navigation. Navigation starts open, and Tagcast remembers your choice for this browser address or Electron profile.
 
-Settings → Interface still controls which optional shortcuts are visible and
-their order. This is separate from collapsing the whole sidebar. Existing
-mandatory shortcuts, source permission gates and Restore defaults are retained.
+- The button stays outside the hidden sidebar, so **Settings** and the connection controls remain reachable when you reopen it.
+- Opening Playlist or Details never collapses the navigation, and collapsing it never changes the page or playback.
+- Narrow windows keep the mobile menu. Resizing between the two layouts never leaves the mobile navigation hidden by a desktop preference.
+- **Settings → Interface** still controls which optional shortcuts appear and in which order. That is separate from collapsing the whole sidebar. Required shortcuts, source permission gates and **Restore defaults** are unchanged.
 
 ## Fixed sort buttons
 
-Albums and Album artists have a second row beneath the search controls. It stays
-in the existing sticky toolbar during ordinary document scrolling. Very short
-windows retain the existing normal-scroll fallback.
+**Albums** and **Album artists** have a row of sort buttons below the search controls. The row stays in the sticky toolbar while you scroll. Very short windows fall back to normal scrolling.
 
-Albums offers Artist, Title, Year, Added, Rating and Random. For the first five,
-clicking a new choice selects its initial direction; clicking it again reverses
-that direction. Artist and Title
-start A–Z; Year and Added start newest first; Rating starts highest first. The
-pressed state and arrow identify the current ordering. Unknown dates and unrated
-albums keep their established ordering rules. Added means iBroadcast's stored
-upload date, not a new Tagcast import timestamp.
+**Albums** offers **Artist**, **Title**, **Year**, **Added**, **Rating** and **Random**. For the first five, click a button to select it, and click it again to reverse the direction. The pressed state and its arrow show the current order.
 
-Random shuffles the existing complete album shelf; another click reshuffles it.
-The active Random choice has a trailing shuffle icon in the same slot as the
-direction arrow, for both Albums and Album artists.
-Artist scope, search, filters and selection stay intact. It never starts playback
-or replaces the queue. The album browser no longer offers a separate Play random
-album shortcut; each album retains its explicit Play action. Random playback in
-discovery groups is unchanged. Album artists retains its existing Random ordering.
-Filters is a compact, single-column menu without duplicate headings or a close button. Close
-it through its trigger, an outside click or Escape; Escape returns keyboard focus
-to the trigger. All existing nonempty filters, counts and selected zero-result
-filters retain their behavior. Changing order preserves the independent filter,
-selection, playback and existing history/continuous-browsing state rules.
+| Button | Starts with |
+|---|---|
+| Artist, Title | A–Z |
+| Year, Added | Newest first |
+| Rating | Highest first |
+
+Unknown dates and unrated albums keep their usual ordering rules. **Added** is the upload date stored by iBroadcast, not a Tagcast import date.
+
+**Random** shuffles the whole album shelf. Click it again to reshuffle. While it is active, a shuffle icon replaces the direction arrow, in both Albums and Album artists. Random keeps your artist scope, search, filters and selection, and it never starts playback or changes the queue. The Albums page has no separate **Play random album** button; each album keeps its own **Play** action. Inside a group such as a genre, year or decade, the separate [random album playback](Browsing-and-discovery#random-album-playback) is unchanged.
+
+**Filters** is a compact single-column menu. Close it with its button, a click outside or **Escape**; Escape returns the keyboard focus to the button. Changing the order keeps the filter and your selection.
 
 ## One Playlist / Details side panel
 
-The right-panel button at the far right of the header, after Live, opens the existing
-side panel. Compact segmented Playlist/Details tabs keep larger touch targets on
-mobile. Playlist shows Tagcast's
-current local play queue, with the existing row actions and Save as playlist
-workflow. It is separate from the native Playlists page. The full Now playing
-page remains available, sharing the same queue and audio element. Devices now lives
-beside the Play queue heading in this shared view, including with an empty queue.
-It retains the existing queue-sync opt-in gate, dialog and account/session guards;
-moving it does not connect a device or start playback. It is also reachable in the
-full Now playing page. The header no longer contains a Devices shortcut.
+The panel button at the far right of the header, after **Live**, opens one side panel with two tabs: **Playlist** and **Details**. Use the arrow keys, **Home** and **End** to switch tabs, and **Escape** to close it.
 
-Details uses read-only Album and Track accordions for the player's current queued
-track and its original native album. Browsing or opening another album never
-changes this subject. Track transitions update both sections; pausing retains the
-current track. An empty or cleared queue shows a playback hint, even on an album
-page. There is no separate browsing-track selection in this panel.
-Only known, loaded fields are shown; opening Details never starts a provider
-lookup, a metadata fetch or a write. Opening an album itself retains its existing
-lazy detail/cache reads.
+**Playlist** shows Tagcast's current local play queue, with the usual row actions and **Save as playlist**. It is separate from the native Playlists page. The full [Now playing](Now-playing) page shares the same queue and audio. **Devices** sits beside the **Play queue** heading, including when the queue is empty. It keeps its opt-in setting and permission checks, and opening it never connects a device or starts playback. The header has no separate Devices button.
 
-The accordions include loaded artist credits, disc/track numbers, genres, tags and
-native ratings, with mixed disc ratings distinguished from unrated albums. Album
-duration and file-size totals appear only when every loaded track has a known
-value. Last upload means the latest track upload, not an album creation date;
-dates use the interface locale without inventing a timezone. Optional library
-size, play-count and stored ReplayGain values are bounded metadata only. ReplayGain
-is not applied to playback here. No bit depth or sample rate is inferred from a
-format label, and no audio is downloaded to inspect technical properties.
+**Details** shows read-only **Album** and **Track** sections for the track that is currently queued and its original native album. It follows playback, not browsing: opening another album does not change it. Pausing keeps the current track. An empty or cleared queue shows a hint instead.
 
-Restored local queues retain the requested tracks' public metadata in the existing
-account/session-bound restore response. This never expands all album tracks or
-adds upstream requests. Details combines that bounded, memory-only metadata with
-the current loaded album summary (count, native disc, genres, rating and last upload),
-so the album need not have been opened after restart. The metadata follows queued
-occurrences through a weak map and is excluded from playback storage and Queue Sync.
-A library/session replacement invalidates it; fresh cached membership takes priority.
-Unknown ratings are omitted; a confirmed zero remains Not rated. A partial queue,
-including repeated occurrences, never establishes complete-album duration or size.
+- Details shows what Tagcast already has loaded: artist credits, disc and track numbers, genres, tags and native ratings. Mixed disc ratings are distinguished from unrated albums, and a confirmed zero shows as **Not rated**. Unknown values are left out.
+- Album duration and file size appear only when every loaded track has a known value. A partly loaded queue, including repeated tracks, never claims complete-album totals.
+- **Last upload** means the latest track upload, not the date the album was created. Dates follow your interface language and do not invent a time zone.
+- Library size, play count and stored ReplayGain values are shown for information. ReplayGain is not applied to playback. No bit depth or sample rate is guessed from a format label, and no audio is downloaded to inspect it.
+- Opening Details never starts a provider lookup, a metadata fetch or a write.
 
-Arrow Left/Right and Home/End switch tabs. Escape closes the side panel and returns
-focus to the opening control. Accordion state survives read-only refreshes. A
-library or session replacement clears rendered old details,
-including while the panel is closed. Details does not introduce another editor,
-playback engine, source, library cache or account session.
+After a restart, Details works from the restored queue without opening the album first. It keeps only limited, temporary data for the queued tracks and does not store it with the playback state or send it to queue synchronisation. Replacing the library or session clears it, and the panel never shows old details from another account.
 
+Details is not another editor, player, library cache or account session.
 
-[Documentation home](Home) · [Tagcast 1.8.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0)
+[Home](Home) · [Tagcast 1.8.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0)
