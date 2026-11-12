@@ -1,5 +1,8 @@
 # Playback and queue
 
+
+**New in 1.8.0:** [Playlist and current-playback Details panel](Workspace-controls). Earlier screenshots below retain their captured version.
+
 [Documentation home](Home)
 
 Open an album and choose **Play album**, or use ▶ beside a track to start there and continue through the album. Playback continues while you browse or edit.

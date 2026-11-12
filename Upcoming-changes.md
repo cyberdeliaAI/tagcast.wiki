@@ -2,10 +2,16 @@
 
 [Documentation home](Home)
 
-The latest release is **[Tagcast 1.7.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.7.0)**.
-There are no additional unreleased main-branch features announced here at this
-release baseline. This page keeps its old address and historical section links;
-the entries below are released features, not promises of a future download.
+The latest release is **[Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0)**.
+The approved workspace, first-setup and MusicBrainz comparison/correction changes
+are released. This page retains its historical addresses; the entries below are
+released features, not promises of future downloads.
+
+## Tagcast 1.8.0
+
+See [workspace controls](Workspace-controls), [First setup](First-setup) and
+[comparing track lists and preparing reviewed corrections](Comparing-track-lists).
+The illustrated 1.7.0 manual and dated screenshots retain their original labels.
 
 ## Tagcast 1.7.0
 

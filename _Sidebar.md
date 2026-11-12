@@ -7,7 +7,10 @@
 - [Connect iBroadcast](Connecting-to-iBroadcast)
 - [What is saved where](Whats-saved-where)
 
+- [First setup](First-setup)
+
 **Browse and listen**
+- [Workspace controls and Details](Workspace-controls)
 - [Browsing and discovery](Browsing-and-discovery)
   - [Continuous scroll and Random order](Browsing-and-discovery#continuous-scroll)
   - [Upload folders and dates](Browsing-and-discovery#upload-folders-and-date-uploaded)
@@ -30,6 +33,7 @@
   - [Public playlist URLs](Importing-public-playlists)
 
 **Edit**
+- [Compare track lists](Comparing-track-lists)
 - [Metadata editor](Editing-metadata)
   - [Various Artists walkthrough](Various-Artists)
   - [Artist credits](Artists-and-credits)

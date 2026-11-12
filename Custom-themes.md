@@ -1,9 +1,21 @@
 # Custom themes
 
+
+**New in 1.8.0:** [Amber Midnight and workspace appearance](Workspace-controls). Earlier screenshots below retain their captured version.
+
 [Documentation home](Home) · [Settings and help](Settings-and-help#appearance)
 
 Available in **Tagcast 1.2.0**. Open **Settings → Appearance**, or
 **Theme → Edit themes…**, to create, preview and share your own colour themes.
+
+## Amber Midnight
+
+Amber · Midnight is a portable custom theme, rather than a new built-in palette.
+[Download its JSON](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/themes/tagcast-amber-midnight.json),
+then open **Settings → Appearance → Import JSON…**, check the preview and choose
+**Save & use**. It has separate Light and Dark variants; choose Dark for near-black
+surfaces, the subdued plum sidebar and gold navigation accents. Light/Dark/Auto
+remains independent. Importing never changes metadata, playback or account settings.
 
 ## Apple Music Classic
 

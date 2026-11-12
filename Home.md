@@ -2,24 +2,24 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged; optional album downloads create separate copies. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.7.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.7.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
 
-**[Tagcast 1.7.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.7.0) is the current stable release.**
+**[Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0) is the current stable release.**
 
-- Explore with optional [continuous scroll](Browsing-and-discovery#continuous-scroll)
-  and the [Random order button](Browsing-and-discovery#random-order-without-playback).
-  Ordinary browsing reuses your loaded library while explicit refresh and write checks stay fresh.
-- Choose [eight optional music visualizations](Playback-and-queue#eight-optional-music-visualizations),
-  or rotate through all eight after 30 seconds of visible playback.
-- Benefit from [safe settings saves](Settings-and-help#saving-settings-safely),
-  [uncertain-write read-back](Saving-and-history#read-back-after-an-uncertain-write),
-  [playback recovery](Playback-and-queue#playback-error-recovery),
-  [visible, safe shutdown](Getting-started#closing-and-restarting-safely) and
-  browser Content Security Policy protection.
+- Use the compact [workspace controls](Workspace-controls), Amber Midnight theme,
+  fixed sorting and one Playlist/Details panel. Details follows the current track;
+  Devices is in Playlist. Navigation starts open and is manually collapsible.
+- Discover playback quality, lyrics sources and other existing preferences in
+  [First setup](First-setup), also available from Settings on existing profiles.
+- [Compare an album track list](Comparing-track-lists) with a chosen MusicBrainz
+  edition and explicitly prepare selected title/artist corrections for the normal
+  metadata editor and before/after review. Comparison never writes automatically.
+- Continuous browsing, eight visualizations, recovery, CSP and all six interface
+  languages remain included. Existing write checks and read-back are preserved.
 
-All six interface languages and existing editing tools remain included. macOS
-downloads are Developer ID signed and notarized by Apple; Homebrew offers 1.7.0 too.
-See [release limits](#tagcast-170), especially the unverified playlist append contract.
+See the [1.8.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0)
+for downloads and limitations, including the still-unverified duplicate-position
+playlist append contract. The illustrated PDF remains the labelled 1.7.0 edition.
 
 [See the 32 additional current guide captures](Screenshots#guide-screenshots), including imports, settings, Saved history and the Mini Player.
 
@@ -65,7 +65,7 @@ You need an iBroadcast account to use your own library. You can browse the sampl
 
 1. [Install the package for your computer](Getting-started), or choose the Python/browser route.
 2. [Connect iBroadcast](Connecting-to-iBroadcast). Keep Tagcast open while you approve access on the iBroadcast website.
-3. Open **Album artists**, **Albums** or **Tracks** to find music, then choose **Play album** or ▶ beside a track. You can use Tagcast as a player without editing anything.
+3. Open **Album artists**, **Albums** or **Tracks** to find music, then choose **Play** or ▶ beside a track. You can use Tagcast as a player without editing anything.
 4. To edit, open an album and choose **Edit → Review draft →**. Check the before/after values before confirming **Save N records to iBroadcast**. First check the [multi-disc setting](Saving-and-history#combine-multi-disc-album-sets).
 
 Not sure what changes where? Read [What is saved where](Whats-saved-where). If something goes wrong, start with [Troubleshooting](Troubleshooting) or [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
@@ -93,6 +93,14 @@ Find your task below.
 | Add local music to iBroadcast | [Reviewed music uploads](Music-uploads) |
 | Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
 | See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
+
+## Tagcast 1.8.0
+
+Compact [workspace controls](Workspace-controls), [First setup](First-setup) and
+[track-list comparison with reviewed correction drafts](Comparing-track-lists)
+are included. macOS production packages are Developer ID signed and notarized;
+Windows signing, physical Wayland and exhaustive audio hardware coverage remain
+limitations. See [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0).
 
 ## Tagcast 1.7.0
 

@@ -1,5 +1,8 @@
 # Album pages, covers and background information
 
+
+**New in 1.8.0:** [Compact actions and track-list comparison](Comparing-track-lists). Earlier screenshots below retain their captured version.
+
 [Documentation home](Home)
 
 Open an album from your current browse view. Use the breadcrumb or Back to return with your previous filters and position.

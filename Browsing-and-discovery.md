@@ -1,5 +1,8 @@
 # Browsing and discovery
 
+
+**New in 1.8.0:** [Workspace controls and fixed sorting](Workspace-controls). Earlier screenshots below retain their captured version.
+
 [Documentation home](Home)
 
 Tagcast starts on **Album artists**. Choose an artist to see their albums, or use **Albums** to browse the whole collection. Search, filter, sort, and switch between covers and a compact list. Albums and Album artists offer **24, 50, 100 or 200 items per page**; Tracks, Favourites and Recently played offer 50, 100 or 200. 1001 Albums offers 24, 48 or 96.
@@ -11,7 +14,7 @@ this browser/desktop profile; they do not reorder your saved music metadata.
 
 | Page | What you can do |
 |---|---|
-| **Album artists** | Search artists, see their photos and album counts, or filter those without an image. Sort by name or choose **Random** for a shuffled list; its order stays the same while searching, paging and going Back. Choose a name sort and then Random again to reshuffle. Open an artist's albums and select several of their albums to edit together. |
+| **Album artists** | Search artists, see their photos and album counts, or filter those without an image. Sort by name or choose **Random** for a shuffled list; its order stays the same while searching, paging and going Back. Click Random again to reshuffle. Open an artist's albums and select several of their albums to edit together. |
 | **Track artists / Composers** | Find albums featuring a performer or composer, with album and track counts. Stored iBroadcast artist IDs determine membership. |
 | **Genres** | Browse main and additional genres. Click a genre on an album to open the same group. Combined labels such as `Pop;Rock` stay as stored until you choose to split them in the editor or reviewed cleanup. |
 | **Tags** | Browse custom iBroadcast labels, including empty tags. Manage assignments on albums or individual tracks, or create, rename and delete labels after review. |
@@ -28,7 +31,7 @@ Track artist, composer, genre and year cards open **matching albums**, rather th
 
 Use the page that matches what you know: **Albums** searches album titles/artists/genres; **Album artists** searches artists; **Tracks** searches song metadata across the library. Track results are capped at 1,000 and are not a full-library export.
 
-In **Albums → Filter and sort → Show**, choose **Missing year**, **Missing genre**, **Artist without image**, **Missing cover**, **Combined genres**, **Missing composer**, **1–2 tracks**, **Possibly incomplete**, **Duplicate tracks** or **Named editions**. **Possibly incomplete** detects gaps in stored numbering; it does not prove missing audio. **Next album** in the editor follows the filtered collection.
+In **Albums → Filters**, choose **Missing year**, **Missing genre**, **Artist without image**, **Missing cover**, **Combined genres**, **Missing composer**, **1–2 tracks**, **Possibly incomplete**, **Duplicate tracks** or **Named editions**. **Possibly incomplete** detects gaps in stored numbering; it does not prove missing audio. **Next album** in the editor follows the filtered collection.
 
 Browser **Back** and **Forward** restore the page you came from, including its search, filters and page. Back also preserves a decade's random selection. Collection and artist totals emphasize albums, with track counts below, using existing summaries. On a narrow screen, the hamburger menu keeps navigation, connection controls and source settings accessible.
 

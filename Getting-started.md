@@ -1,5 +1,8 @@
 # Getting started
 
+
+**New in 1.8.0:** [First setup](First-setup). Earlier screenshots below retain their captured version.
+
 [Documentation home](Home)
 
 ## Standalone downloads — no Python required

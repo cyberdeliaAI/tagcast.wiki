@@ -1,5 +1,8 @@
 # Editing metadata
 
+
+**New in 1.8.0:** [Compare track lists and prepare reviewed title/artist corrections](Comparing-track-lists). Earlier screenshots below retain their captured version.
+
 [Documentation home](Home)
 
 Edit one album, all discs of one set, or a selection within one album artist. Suggestions fill the draft; review and saving remain explicit.

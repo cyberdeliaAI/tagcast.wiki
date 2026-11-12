@@ -1,5 +1,8 @@
 # Settings and help
 
+
+**New in 1.8.0:** [First setup](First-setup). Earlier screenshots below retain their captured version.
+
 [Documentation home](Home)
 
 Open **Settings** at the bottom of the sidebar. Since 0.85.0 it is a normal page inside the existing application layout. Category links work with Back/Forward and remain usable on narrow screens. Existing saved preferences are retained.
