@@ -1,11 +1,10 @@
 # Upcoming changes (unreleased)
 
-[Documentation home](Home)
+[Home](Home) › [Help and reference](Home#help-and-reference)
 
-The latest release is **[Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0)**.
-The approved workspace, first-setup and MusicBrainz comparison/correction changes
-are released. This page retains its historical addresses; the entries below are
-released features, not promises of future downloads.
+> **There are no unreleased changes documented here.** This page is kept as an archive so that older links keep working. Every section below describes a feature that has already been released. For a summary by version, see [Release history](Release-history). For current instructions, use the guides linked from [Home](Home).
+
+The latest release is **[Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0)**. Sections are kept at their original addresses for shared links and state which release included them.
 
 ## Tagcast 1.8.0
 
@@ -23,7 +22,7 @@ The illustrated 1.7.0 manual and dated screenshots retain their original labels.
 [reliable shutdown/restart](Getting-started#closing-and-restarting-safely).
 The Python/browser interface now has CSP protection. Lyrics-import review is
 optimized without weakening fresh save checks; desktop packages use Electron 44.11.0.
-See the [current release summary and limits](Home#tagcast-170).
+See the [release summary and limits](Release-history#tagcast-170).
 
 
 ## Track years in trash selection

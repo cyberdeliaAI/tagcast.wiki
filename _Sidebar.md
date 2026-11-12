@@ -1,66 +1,52 @@
 **[Tagcast documentation](Home)**
 
-**Start**
-- [New in 1.7.0](Home#tagcast-170)
-- [PDF manual (1.7.0, English)](PDF-manual)
+**Getting started**
 - [Install and update](Getting-started)
 - [Connect iBroadcast](Connecting-to-iBroadcast)
-- [What is saved where](Whats-saved-where)
-
 - [First setup](First-setup)
+- [Python and browser version](Python-and-browser-version)
 
-**Browse and listen**
-- [Workspace controls and Details](Workspace-controls)
-- [Browsing and discovery](Browsing-and-discovery)
-  - [Continuous scroll and Random order](Browsing-and-discovery#continuous-scroll)
-  - [Upload folders and dates](Browsing-and-discovery#upload-folders-and-date-uploaded)
-  - [Album pages](Album-details)
-  - [Artist pages](Artist-profiles)
-  - [1001 Albums](1001-Albums)
+**Listening to music**
 - [Playback and queue](Playback-and-queue)
-  - [Eight music visualizations](Playback-and-queue#eight-optional-music-visualizations)
-  - [Visualization screenshots](Screenshots#visualization-screenshots)
-  - [Gapless album playback](Gapless-playback)
-  - [Remote control (experimental)](Queue-synchronisation)
+- [Now playing](Now-playing)
+- [Lyrics](Lyrics)
+- [Gapless playback](Gapless-playback)
 
-**Organise**
+**Managing your collection**
+- [Browsing and discovery](Browsing-and-discovery)
+- [Workspace controls](Workspace-controls)
+- [Album pages](Album-details) · [Artists](Artist-profiles)
 - [Ratings and favourites](Ratings-and-favourites)
 - [Tags](Tags)
-- [Merge album fragments](Merge-albums)
-- [Split an album](Split-albums)
 - [Playlists and folders](Playlists)
-  - [CSV import and matching](Importing-playlists)
-  - [Public playlist URLs](Importing-public-playlists)
-
-**Edit**
-- [Compare track lists](Comparing-track-lists)
 - [Metadata editor](Editing-metadata)
-  - [Various Artists walkthrough](Various-Artists)
-  - [Artist credits](Artists-and-credits)
-- [Online sources and keys](Online-sources)
-- [Artwork and artist images](Artwork-and-artist-images)
-- [Track and album lyrics](Lyrics)
-  - [Import LRC/TXT files](Importing-lyrics)
+- [Artwork and images](Artwork-and-artist-images)
+- [Merge](Merge-albums) · [Split](Split-albums) albums
 
-**Maintain**
+**Cleaning and organising**
+- [Overview and metadata health](Overview-and-metadata-health)
 - [Metadata cleanup](Metadata-cleanup)
-  - [Album and track years](Album-and-track-years)
-- [Trash and duplicate copies](Trash-and-duplicates)
-- [Saving, history and recovery](Saving-and-history)
-- [Download album audio](Downloads)
-- [Upload local music](Music-uploads)
-- [Export library metadata](Exporting-library-metadata)
+- [Trash and duplicates](Trash-and-duplicates)
+- [Multi-disc albums](Multi-disc-albums)
+- [Saving and recovery](Saving-and-history)
 
-**Settings and help**
-- [Settings](Settings-and-help)
-  - [Custom themes](Custom-themes)
+**Advanced features**
+- [Album downloads](Downloads)
+- [Music uploads](Music-uploads)
+- [Playlist imports](Importing-playlists)
+- [Export metadata](Exporting-library-metadata)
+- [Custom themes](Custom-themes)
+- [Online sources](Online-sources)
+- [Remote control](Queue-synchronisation)
+
+**Help and reference**
 - [Troubleshooting](Troubleshooting)
+- [What is saved where](Whats-saved-where)
+- [Privacy and security](Privacy-and-security)
+- [Settings and help](Settings-and-help)
+- [PDF manual](PDF-manual)
 - [Screenshots](Screenshots)
+- [Release history](Release-history)
+- [Development](Development)
 
-**Developers**
-- [Development and documentation](Development)
-- [Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)
-
-[Optional screenshot refresh checklist](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshot-checklist.md)
-
-[Additional 1.7.0 guide captures](Screenshots#guide-screenshots)
+[Download Tagcast](https://github.com/cyberdeliaAI/tagcast/releases/latest)

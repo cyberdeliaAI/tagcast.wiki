@@ -1,187 +1,84 @@
 # Tagcast documentation
 
-Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged; optional album downloads create separate copies. Choose the desktop app for macOS, Windows or Linux, or run the shared application from source in your browser.
+Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged. Choose the desktop app for macOS, Windows or Linux, or run the same application in your browser with Python. Tagcast is an independent application for iBroadcast.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
 
-**[Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0) is the current stable release.**
+<a id="tagcast-180"></a><a id="tagcast-170"></a><a id="tagcast-155"></a><a id="tagcast-150"></a><a id="tagcast-140"></a><a id="tagcast-130"></a><a id="tagcast-120"></a><a id="tagcast-110"></a><a id="tagcast-100"></a><a id="tagcast-0851"></a><a id="tagcast-0850"></a><a id="tagcast-0800"></a>
 
-- Use the compact [workspace controls](Workspace-controls), Amber Midnight theme,
-  fixed sorting and one Playlist/Details panel. Details follows the current track;
-  Devices is in Playlist. Navigation starts open and is manually collapsible.
-- Discover playback quality, lyrics sources and other existing preferences in
-  [First setup](First-setup), also available from Settings on existing profiles.
-- [Compare an album track list](Comparing-track-lists) with a chosen MusicBrainz
-  edition and explicitly prepare selected title/artist corrections for the normal
-  metadata editor and before/after review. Comparison never writes automatically.
-- Continuous browsing, eight visualizations, recovery, CSP and all six interface
-  languages remain included. Existing write checks and read-back are preserved.
-
-See the [1.8.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0)
-for downloads and limitations, including the still-unverified duplicate-position
-playlist append contract. The illustrated PDF remains the labelled 1.7.0 edition.
-
-[See the 32 additional current guide captures](Screenshots#guide-screenshots), including imports, settings, Saved history and the Mini Player.
-
-[See current browsing, editing and playback screenshots](Screenshots#interface-screenshots). The [capture checklist](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/screenshot-checklist.md) records the 59 archived current originals and optional later replacements. The illustrated 1.7.0 PDF is now available.
-
-[See all eight visualization effects and an extra lyrics capture](Screenshots#visualization-screenshots), supplied by the maintainer on 11 November 2026.
-
-<details>
-<summary>Highlights from earlier releases</summary>
-
-**Tagcast 1.5.5** adds a dedicated [Now playing listening page](Playback-and-queue#listening-page),
-a redesigned [fullscreen Cover/CD and Lyrics view](Playback-and-queue#fullscreen-now-playing),
-optional stereo VU meters and larger player controls. Search/filter bars stay reachable,
-paging returns to the listing controls, and queues and sorting choices are remembered.
-[Amber](Custom-themes#amber) joins the built-in palettes. All six interface languages,
-existing editing tools and experimental Gapless Playback remain included. Mac downloads
-are Developer ID signed and notarized by Apple.
-
-Version **1.5.5 replaces the withdrawn 1.5.0 release**, fixing header menu layering,
-visible playing-track indicators and full-width queue hover/focus highlights.
-
-**New in [Tagcast 1.6.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.0):**
-[Manually split an album](Split-albums), with reviewed track selection, optional
-upload-group suggestions and checks of both albums afterwards. Track metadata,
-artwork and playlist references stay intact. An empty Now playing workspace now
-shows a clear **Browse albums** action. Both additions are available in all six languages.
-
-**New in [Tagcast 1.6.5](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.6.5):**
-[Compare track years before trashing](Trash-and-duplicates#compare-track-years-before-trashing).
-Track years stay visible in the selection and review. Optional minority-year labels
-and a selection button help compare versions without selecting or removing anything
-automatically. All controls are translated into the six interface languages.
-
-</details>
-
-Linux users can choose a [Debian/Ubuntu DEB installer](Getting-started#standalone-downloads--no-python-required) as well as the portable archive.
-
-Watch the [2:42 feature walkthrough](https://tagcast.app/#walkthrough) for a quick tour.
+**Tagcast 1.8.0 is the current stable release.** Older versions are summarised in the [release history](Release-history). It adds compact [workspace controls](Workspace-controls), a guided [First setup](First-setup) and [track-list comparison](Comparing-track-lists). The guides describe this release; see the [1.8.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0) for downloads and known limitations.
 
 ## Start here
 
-You need an iBroadcast account to use your own library. You can browse the sample library and preview metadata drafts without connecting; sample edits are never sent to iBroadcast. [Lyrics saving and extra streaming qualities require Premium](Whats-saved-where#limits-to-know-before-editing).
+You need an iBroadcast account to use your own library. Without one you can browse a sample library and preview edits; sample edits are never sent to iBroadcast. Saving lyrics and the higher streaming qualities need Premium ([details](Whats-saved-where#limits-to-know-before-editing)).
 
-1. [Install the package for your computer](Getting-started), or choose the Python/browser route.
-2. [Connect iBroadcast](Connecting-to-iBroadcast). Keep Tagcast open while you approve access on the iBroadcast website.
-3. Open **Album artists**, **Albums** or **Tracks** to find music, then choose **Play** or ▶ beside a track. You can use Tagcast as a player without editing anything.
-4. To edit, open an album and choose **Edit → Review draft →**. Check the before/after values before confirming **Save N records to iBroadcast**. First check the [multi-disc setting](Saving-and-history#combine-multi-disc-album-sets).
+1. [Install Tagcast](Getting-started) for your computer.
+2. [Connect iBroadcast](Connecting-to-iBroadcast) and keep Tagcast open while you approve access on the iBroadcast website.
+3. Open **Album artists**, **Albums** or **Tracks** and press **Play**. You can use Tagcast purely as a player.
+4. To edit, open an album and choose **Edit → Review draft →**, then check the before and after values before you save. First read [Multi-disc albums](Multi-disc-albums).
 
-Not sure what changes where? Read [What is saved where](Whats-saved-where). If something goes wrong, start with [Troubleshooting](Troubleshooting) or [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
+Not sure what changes where? Read [What is saved where](Whats-saved-where). If something goes wrong, start with [Troubleshooting](Troubleshooting).
 
-## User guide
+<a id="user-guide"></a>
 
-Prefer an offline guide? [Download the illustrated Tagcast 1.7.0 PDF manual](PDF-manual) (English, 52 pages).
+## Getting started
 
-Find your task below.
+Install, connect and set up.
 
-| I want to… | Guide |
-| --- | --- |
-| Browse albums or read background information | [Album details](Album-details) · [Artist profiles](Artist-profiles) · [1001 Albums](1001-Albums) |
-| Play music or manage a queue | [Playback and queue](Playback-and-queue) · [Optional remote control](Queue-synchronisation) |
-| Organise my music | [Ratings and favourites](Ratings-and-favourites) · [Tags](Tags) · [Playlists and folders](Playlists) |
-| Import a playlist | [CSV and matching](Importing-playlists) · [Public Deezer/ListenBrainz URLs](Importing-public-playlists) |
-| Edit album or track metadata | [Metadata editor](Editing-metadata) · [Artist credits](Artists-and-credits) · [Various Artists walkthrough](Various-Artists) |
-| Find metadata or change images | [Online sources and keys](Online-sources) · [Artwork and artist images](Artwork-and-artist-images) |
-| Read or import lyrics | [Track and album lyrics](Lyrics) · [Import LRC/TXT files](Importing-lyrics) |
-| Clean up or remove copies | [Metadata cleanup](Metadata-cleanup) · [Trash and duplicates](Trash-and-duplicates) |
-| Save album audio to this computer | [Album downloads and ibfetch](Downloads) |
-| Check a save or export my metadata | [Saving and history](Saving-and-history) · [Metadata export](Exporting-library-metadata) |
-| Change settings or use the keyboard | [Settings and help](Settings-and-help) |
-| Create or share colour themes | [Custom themes and Amber Original JSON](Custom-themes) |
-| Add local music to iBroadcast | [Reviewed music uploads](Music-uploads) |
-| Find Overview, check stored data or solve a problem | [Overview](Browsing-and-discovery#overview-and-metadata-health) · [What is saved where](Whats-saved-where) · [Troubleshooting](Troubleshooting) |
-| See the interface or contribute | [Screenshots](Screenshots) · [Development](Development) |
+- [Getting started](Getting-started): download, install, update and close safely
+- [Connecting to iBroadcast](Connecting-to-iBroadcast): sign in and load your library
+- [First setup](First-setup): the guided choices for a new installation
+- [Python and browser version](Python-and-browser-version): run Tagcast in your own browser
 
-## Tagcast 1.8.0
+## Listening to music
 
-Compact [workspace controls](Workspace-controls), [First setup](First-setup) and
-[track-list comparison with reviewed correction drafts](Comparing-track-lists)
-are included. macOS production packages are Developer ID signed and notarized;
-Windows signing, physical Wayland and exhaustive audio hardware coverage remain
-limitations. See [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0).
+Play music, manage the queue and tune the sound.
 
-## Tagcast 1.7.0
+- [Playback and queue](Playback-and-queue): controls, queue, sound output, streaming quality and play reporting
+- [Now playing](Now-playing): listening page, fullscreen Cover or CD, visualizations and the Mini Player
+- [Lyrics](Lyrics): read, find and edit lyrics
+- [Gapless playback](Gapless-playback): optional and experimental
 
-The release combines continuous browsing, the Random order shortcut and eight
-visualizations with the completed settings, read-back, browsing-performance,
-shutdown, browser-security and audio-recovery corrections. Lyrics import review
-avoids redundant work without removing fresh save checks. Desktop packages use
-Electron 44.11.0. [Release notes, five platform downloads and SHA-256 checksums](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.7.0).
+## Managing your collection
 
-Known limits remain: [playlist append with existing repeated positions](Playlists#appending-and-duplicate-positions)
-has not been verified against the real service; physical Linux Wayland coverage is
-incomplete; Windows downloads are unsigned; hardware audio compatibility cannot be
-exhaustively established. Existing moderate npm build-dependency findings remain
-documented in the release notes. Passing automated tests is not a guarantee for
-every device or provider. The illustrated **1.7.0 PDF** is available with current screenshots and labelled earlier examples.
+Browse, rate, tag and edit what is in your library.
 
-<a id="tagcast-150"></a>
+- **Browse:** [Browsing and discovery](Browsing-and-discovery) · [Workspace controls](Workspace-controls) · [Album pages](Album-details) · [Artist pages](Artist-profiles) · [1001 Albums](1001-Albums)
+- **Organise:** [Ratings and favourites](Ratings-and-favourites) · [Tags](Tags) · [Playlists and folders](Playlists)
+- **Edit:** [Metadata editor](Editing-metadata) · [Artist credits](Artists-and-credits) · [Various Artists walkthrough](Various-Artists) · [Artwork and artist images](Artwork-and-artist-images) · [Compare track lists](Comparing-track-lists)
+- **Combine or divide albums:** [Merge album fragments](Merge-albums) · [Split an album](Split-albums)
 
-## Tagcast 1.5.5
+## Cleaning and organising
 
-A dedicated listening workspace combines artwork, track details, optional live
-visualisation, timed lyrics and the queue. Fullscreen offers Cover/CD and Lyrics
-independently, with a rotating printed disc beside its upright sleeve. Choose compact
-or spacious player controls. Search/filter bars remain reachable, page changes return
-to the listing controls, and supported sorting choices and the account's local queue
-survive restarts. A restored queue waits for Play; elapsed time is not restored.
-[Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.5.5).
-At that release, the illustrated PDF manual was the **1.4.0** edition; screenshots would
-be updated separately.
+Find and fix problems, remove duplicates and check results.
 
-## Tagcast 1.4.0
+- [Overview and metadata health](Overview-and-metadata-health): see what is missing
+- [Metadata cleanup](Metadata-cleanup) and [Album and track years](Album-and-track-years): reviewed changes across many albums
+- [Trash and duplicate copies](Trash-and-duplicates): move chosen tracks to iBroadcast's trash
+- [Multi-disc albums](Multi-disc-albums): the iBroadcast setting to check before editing
+- [Saving, history and recovery](Saving-and-history): read a save result and recover from an uncertain one
 
-Choose English, Dutch, German, French, Spanish or Japanese without changing music
-metadata. Optionally show a rotating CD in expanded Now playing, with or without
-lyrics; the usual album cover remains the default. Includes shorter navigation
-labels, sidebar scroll cues and improved Light-mode player contrast.
-[Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.4.0).
+## Advanced features
 
-## Tagcast 1.3.0
+Optional features, imports and exports.
 
-Optional Unison → LRCLIB lyrics in expanded Now playing, line/word highlighting
-where supplied, an optional cover-coloured background, improved explicit LRCLIB
-searches and a fifth built-in palette. Includes the optional player spectrum and
-focused security, queue, Cleanup, artwork and download fixes.
-[Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.3.0).
+- [Album downloads](Downloads): save local copies of album audio
+- [Music uploads](Music-uploads): add local music to iBroadcast after review
+- **Imports:** [Playlists from CSV](Importing-playlists) · [Public Deezer and ListenBrainz playlists](Importing-public-playlists) · [LRC and TXT lyrics](Importing-lyrics)
+- [Export library metadata](Exporting-library-metadata): JSON or CSV snapshots
+- [Custom themes](Custom-themes): colours, Amber Midnight and JSON import and export
+- [Online sources and keys](Online-sources): optional metadata, image and lyrics services
+- [Remote control and queue synchronisation](Queue-synchronisation): experimental
 
-## Tagcast 1.2.0
+## Help and reference
 
-Custom colour themes, JSON import/export, optional reviewed music uploads, faster
-repeated album summaries, dedicated desktop sign-in and remembered window sizes.
-The macOS packages are Developer ID signed and notarized; Windows signing is pending.
-[Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.2.0).
+- [Troubleshooting](Troubleshooting) · [What is saved where](Whats-saved-where) · [Privacy and security](Privacy-and-security)
+- [Settings and help](Settings-and-help): every setting, the Help menu and keyboard use
+- [Illustrated PDF manual](PDF-manual): offline, English, describes 1.7.0
+- [Screenshots](Screenshots) and [Screenshot history](Screenshot-history)
+- [Release history](Release-history): what each version added
+- [Development](Development): architecture, tests, documentation maintenance, media kit and licence
 
-## Tagcast 1.1.0
-
-Reviewed album downloads, practical release-year reconciliation, an optional
-album-to-track year default and better background-information matching for editions.
-[Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.1.0).
-
-## Tagcast 1.0.0
-
-A compact Mini Player, reviewed album merging, optional upload-folder/day browsing
-with album cards, safer interrupted saves and the patched Electron 44.9.3 runtime.
-Gapless remains experimental and off by default. [Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.0.0).
-
-## Tagcast 0.85.1
-
-Restores the official iBroadcast Service Status panel in the standalone app, while retaining all 0.85.0 features and preferences. [Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.1).
-
-## Tagcast 0.85.0
-
-Enable optional [experimental gapless album playback](Gapless-playback), find preferences on the dedicated [Settings page](Settings-and-help), and see official [iBroadcast service health on Overview](Browsing-and-discovery#ibroadcast-service-status). This release also includes selected-album tags, confirmed-selection clearing, Shuffle album, stable random browsing and clearer Various Artists drafts. [Release notes and standalone downloads](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.85.0).
-
-## Tagcast 0.80.0
-
-This release adds [album lyrics file import](Importing-lyrics#import-album-lyrics-from-lrc-or-txt-files)
-and a [choice of Now playing view](Playback-and-queue#fullscreen-now-playing),
-with focused improvements to browsing, editing and keyboard access. See the
-[release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v0.80.0)
-and [current screenshots](Screenshots#tagcast-0800--23-october-2026).
-Python/browser use remains available. Direct native AirPlay is not included;
-the macOS app continues to use system audio output.
+Older addresses such as [Editing metadata and artwork](Editing-metadata-and-artwork), [Ratings, favourites and playlists](Ratings-favourites-and-playlists), [Cleanup and duplicates](Cleanup-and-duplicates) and [Upcoming changes](Upcoming-changes) still work and point to the pages above.
 
 Tagcast is an independent project, not made or endorsed by iBroadcast. [Media kit](https://github.com/cyberdeliaAI/tagcast/tree/main/media) · [MIT license](https://github.com/cyberdeliaAI/tagcast/blob/main/LICENSE).
