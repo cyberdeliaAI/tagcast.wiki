@@ -6,9 +6,10 @@ Open **Settings** at the bottom of the sidebar. It is a normal page inside the a
 
 | Category | Main controls | When changes apply |
 | --- | --- | --- |
-| [Interface](#interface) | Language, library banner, metadata-editing preference, sidebar shortcuts and order, appearance | Immediate local choices; language also synchronises with server settings when available. |
+| [Interface](#interface) | Language, library banner, metadata-editing preference, sidebar shortcuts and order | Immediate local choices; language also synchronises with server settings when available. |
 | [Playback](#playback) | Compact-player labels, Now playing view, experimental Gapless, streaming quality, play reporting, queue synchronisation | Display and Gapless choices apply immediately or on the next opening or track. Server preferences need **Save changes**. |
 | [Discovery](#discovery) | 1001 Albums, artist biographies, album information | **Save changes**; analyses remain explicit. |
+| [Appearance](#appearance) | Light, Dark or Auto, colour palette, custom themes | Immediate local choices; a custom theme applies when you save it. |
 | [Sources & keys](#online-sources--keys) | Source selection, keys, automatic editor lookup | **Save changes**; removing a key submits the current server settings. |
 | [Data & exports](#data--exports) | Library metadata export, Change history export, music uploads | Explicit preparation, download and approval actions. |
 | [About & updates](#about--updates) | Community and update controls | Links and manual checks are explicit; the automatic-update switch needs Save. |
@@ -50,16 +51,6 @@ Sidebar choices are visible under Interface. Hide optional shortcuts or move the
 **Upload folders** and **Date uploaded** start hidden for every profile. Tick either to show it; Restore default sidebar hides both again. See [Upload folders and Date uploaded](Browsing-and-discovery#upload-folders-and-date-uploaded).
 
 The sidebar scrolls vertically without a horizontal scrollbar, and long labels wrap. On pointer devices the scrollbars appear on hover or keyboard focus, and a subtle fade at the bottom indicates more items. Keyboard navigation and touch scrolling remain available, and system accessibility settings can keep scrollbars visible. **Now playing** stays above the scrolling shortcuts, and **Sound** beside Settings opens the volume and output controls. The sidebar can also be collapsed; see [Workspace controls](Workspace-controls#navigation).
-
-### Appearance
-
-The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm**, **iBroadcast inspired**, **Apple Music Classic** and **Amber** choose the palette. Opening the menu changes nothing; Escape or a click outside closes it. These choices are remembered in this browser or profile and keep the current audio playing.
-
-The custom theme editor offers separate Light and Dark variants, a component preview and JSON import and export. Changes apply only when saved. See [Custom themes](Custom-themes) for the Amber Midnight and Amber Original themes and downloadable JSON files.
-
-[![Light appearance settings with custom-theme selection, import/export and the existing theme preview editor.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-appearance.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-appearance.png)
-
-*Tagcast 1.7.0 guide capture, 11 November 2026. Light appearance settings with custom-theme selection, import/export and the existing theme preview editor.*
 
 ## Playback
 
@@ -106,6 +97,16 @@ These are immediate local display preferences. Audio playback, streaming quality
 
 **Show album information from TheAudioDB** is off by default. After Save, a visited album can use its artist and full title for a strict lookup. Available local 1001 Albums text takes priority and does not contact TheAudioDB for that album. See [album information](Album-details#optional-album-information).
 
+## Appearance
+
+The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm**, **iBroadcast inspired**, **Apple Music Classic** and **Amber** choose the palette. Opening the menu changes nothing; Escape or a click outside closes it. These choices are remembered in this browser or profile and keep the current audio playing.
+
+The custom theme editor offers separate Light and Dark variants, a component preview and JSON import and export. Changes apply only when saved. See [Custom themes](Custom-themes) for the Amber Midnight and Amber Original themes and downloadable JSON files.
+
+[![Light appearance settings with custom-theme selection, import/export and the existing theme preview editor.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-appearance.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-appearance.png)
+
+*Tagcast 1.7.0 guide capture, 11 November 2026. Light appearance settings with custom-theme selection, import/export and the existing theme preview editor.*
+
 <a id="choose-online-sources"></a>
 
 ## Online sources & keys
@@ -148,7 +149,7 @@ The desktop app remembers the size of the resized main and Mini Player windows i
 
 ## Desktop Help menu
 
-In the desktop app, **Help → Tagcast Help**, **Tagcast on Reddit** and **Tagcast on GitHub** open the Wiki, the community and the project home in your system browser. They do not save settings or change playback.
+In the desktop app, **Help → Tagcast Help**, **Tagcast Website**, **Tagcast on Reddit** and **Tagcast on GitHub** open the Wiki, the website, the Reddit community or the project home on GitHub in your system browser. They do not save settings or change playback.
 
 ## Contextual help
 
