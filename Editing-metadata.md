@@ -1,11 +1,14 @@
 # Editing metadata
 
 
-**New in 1.8.0:** [Compare track lists and prepare reviewed title/artist corrections](Comparing-track-lists). Earlier screenshots below retain their captured version.
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
 
-[Documentation home](Home)
+Edit one album, all discs of one set, or a selection within one album artist. Suggestions fill the draft; review and saving remain explicit. Before your first album edit, check [Multi-disc albums](Multi-disc-albums).
 
-Edit one album, all discs of one set, or a selection within one album artist. Suggestions fill the draft; review and saving remain explicit.
+[Steps](#edit-an-album) · [Years](#default-for-applying-album-years-to-tracks) · [Editor tabs](#album-and-track-editor-tabs) · [Choose existing artists](#choose-existing-artists-while-editing) · [Genre validation](#genre-validation)
+
+## Edit an album
+
 
 1. Open an album and choose **Edit**. Edit its title, album artist, release year or disc number, and genres or composers for its tracks. Individual tracks can also have their own title, artist, year, track number, genres and composers.
 2. Use the online suggestions beside the form if helpful. Click a year or genre to fill the form, Shift-click a genre to add it, or choose **Use all** for the suggested genres. Suggestions do not save anything by themselves.
@@ -17,15 +20,15 @@ Edit one album, all discs of one set, or a selection within one album artist. Su
 
 To edit several albums, open **one album artist**, tick their album cards and edit the selection. Only the fields you enable are changed. Album year changes leave track years alone unless you tick **Also apply the release year to tracks**; individual track edits take precedence over album-wide edits.
 
-**Since 1.1.0**, a [Metadata editing preference in Settings](Settings-and-help#metadata-editing)
-can preselect this checkbox in new drafts. It starts off and can still be overridden
-per draft. It does not reconcile previous year differences or decide whether the
-album year or track year is correct.
+## Default for applying album years to tracks
 
-Also since 1.1.0, [Album and track years](Album-and-track-years) in
-Cleanup lets you compare existing values and prepare a reviewed year change in
-either direction, or apply one chosen track year to both the album and all tracks.
-It does not infer which date is correct or change years automatically.
+An album's release year and its track years can differ on purpose. A [Metadata editing preference in Settings](Settings-and-help#metadata-editing) can preselect the **Also apply the release year to tracks** checkbox in new drafts. It starts off, applies immediately, is remembered in this browser or app profile and needs no Save. You can untick the checkbox for each draft. Individual track edits keep priority, and changing the preference never alters an open draft.
+
+- For a selection of albums by one artist, the checkbox is preselected when you enable **Release year**. Disabling that field clears the checkbox.
+- A disc set with mixed album years starts unchecked, so its blank placeholder cannot clear track years because of this preference. Explicitly applying a blank year or **0** still clears track years in the reviewed selection.
+- The preference does not change saved years, reconcile earlier differences or decide which year is correct. To compare existing values and prepare a reviewed year change in either direction, use [Album and track years](Album-and-track-years) in Cleanup. It never infers which date is correct or changes years automatically.
+
+## Other things you can edit
 
 For compilations, tick **Various Artists** beneath **Album artist**. This uses iBroadcast's native Various Artists album artist and preserves every track's artist and additional credits. Untick it to enter an album artist again. The choice is included in the normal before/after review, also for all discs of a set; when editing a selection, first enable **Change Album artist**.
 
@@ -33,7 +36,9 @@ New album and track years must be **1800–2050**; use **0** or clear the field 
 
 Genres are separate labels: the first is the main genre, and the others become additional genres. **Split** or **Split combined genres** explicitly separates labels such as `Pop;Rock`. Composers are stored as composer credits; other credits, such as featured artists, are preserved.
 
-Choosing **Various Artists** also clears additional **album** artists in the review, while keeping track artists and track credits. Follow the illustrated [walkthrough](Various-Artists). Before album edits, check [Combine Multi-Disc Album Sets](Saving-and-history#combine-multi-disc-album-sets). For an incomplete save, use [recovery guidance](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
+Choosing **Various Artists** also clears additional **album** artists in the review, while keeping track artists and track credits. Follow the illustrated [walkthrough](Various-Artists). For an incomplete save, use [recovery guidance](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
+
+To compare an album with a MusicBrainz edition and prepare title or artist corrections, see [Compare track lists](Comparing-track-lists).
 
 ## Album and track editor tabs
 

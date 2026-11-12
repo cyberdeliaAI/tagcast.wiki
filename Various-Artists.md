@@ -1,6 +1,6 @@
 # Set a compilation album to Various Artists
 
-[Documentation home](Home)
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
 
 Use this when a compilation should appear under **Various Artists**, while its individual tracks keep their own performers. For an intentional collaboration between named album artists, keep the [separate artist credits](Artists-and-credits) instead.
 
@@ -26,11 +26,7 @@ Tick **Various Artists** beneath **Album artist**. Tagcast uses iBroadcast's nat
 
 **This choice clears additional album artists in the before/after review. Individual track artists and track credits stay unchanged.** In 0.80.0, the additional album artist rows can still remain visible in the editor after ticking the box. You do not need to remove those rows manually: check the proposed **Empty** value in the next step. The lower red arrow points to **Remove**, which is **not needed for this procedure**. Leave those controls alone and continue to Review.
 
-**Since 0.85.0:** the additional album-artist fields are
-hidden when selecting Various Artists, with an explicit explanation of what will
-be cleared on saving. Unticking restores the draft fields. See [Clearer Various
-Artists editing](Upcoming-changes#clearer-various-artists-editing). The screenshot
-below retains the earlier 0.80.0 presentation.
+**In current versions** the additional album-artist fields are hidden when you select Various Artists, with an explicit explanation of what will be cleared on saving. Unticking restores the draft fields. Ticking the box itself writes nothing; the usual before/after review and save confirmation remain required. The screenshot below keeps the earlier 0.80.0 presentation.
 
 Untick the checkbox to enter a named album artist again. When editing a selection within one album artist, enable **Change Album artist** first.
 

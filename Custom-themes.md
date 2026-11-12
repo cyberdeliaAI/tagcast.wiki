@@ -1,12 +1,11 @@
 # Custom themes
 
 
-**New in 1.8.0:** [Amber Midnight and workspace appearance](Workspace-controls). Earlier screenshots below retain their captured version.
+[Home](Home) › [Advanced features](Home#advanced-features)
 
-[Documentation home](Home) · [Settings and help](Settings-and-help#appearance)
+Open **Settings → Appearance**, or **Theme → Edit themes…**, to create, preview and share your own colour themes. Built-in palettes and the Light, Dark and Auto appearance are described in [Settings and help](Settings-and-help#appearance).
 
-Available in **Tagcast 1.2.0**. Open **Settings → Appearance**, or
-**Theme → Edit themes…**, to create, preview and share your own colour themes.
+[Amber Midnight](#amber-midnight) · [Apple Music Classic](#apple-music-classic) · [Amber](#amber) · [Download a theme](#download-a-theme) · [Import a theme](#import-the-example) · [Create your own](#create-and-share-your-own-theme)
 
 ## Amber Midnight
 
@@ -19,7 +18,7 @@ remains independent. Importing never changes metadata, playback or account setti
 
 ## Apple Music Classic
 
-**Since 1.3.0**, choose **Theme → Colour → Apple Music Classic** beside Forest,
+Choose **Theme → Colour → Apple Music Classic** beside Forest,
 Ocean, Warm and iBroadcast inspired. White/pale-grey Light colours and charcoal
 Dark colours use red/pink accents and sidebar icons. No JSON import is required.
 This is an independent Tagcast adaptation, not an Apple endorsement; Tagcast's
@@ -33,7 +32,7 @@ format unchanged. Light/Dark/Auto stays separate from palette selection.
 
 ## Amber
 
-**Since 1.5.5**, choose **Theme → Colour → Amber** without importing a file.
+Choose **Theme → Colour → Amber** without importing a file.
 This built-in adaptation of ibfetch's Amber Original uses charcoal surfaces and
 amber accents, with separate Light and Dark variants. Existing imported Amber
 Original themes remain available under My themes. All six built-in palettes keep

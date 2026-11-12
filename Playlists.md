@@ -1,52 +1,30 @@
 # Playlists and folders
 
-[Documentation home](Home)
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
 
 Play, organise and edit your iBroadcast playlists. For imports, see [CSV and matching](Importing-playlists) or [public Deezer/ListenBrainz URLs](Importing-public-playlists).
 
 [Browse](#playlist-list-view-and-text-only-edits) · [Play/shuffle](#shuffle-playlist) · [Edit tracks or text](#choose-the-right-edit) · [Remove one position](#search-and-remove-playlist-positions) · [Reorder](#playlist-order) · [Folders/covers](#playlist-covers-and-folders) · [Large playlists](#large-playlists)
 
-**Playlists** lists your editable iBroadcast playlists. Open one to play from its
-first track or any selected position, rename it or uncheck tracks in an edit.
-**Add to playlist…** on an album includes all of its discs in order. **Save as
-playlist…** in Now playing saves the entire queue; **Add this track to playlist…**
-adds only the currently playing track. A track's **+ ▾ → Add to playlist…** does the
-same for a selected track without loading its entire album. Choose a private new playlist
-or find an existing playlist by name; **Add current queue…** on a playlist page
-appends directly to that playlist after review. Selected track IDs are reduced to their first occurrence.
-Appending to a playlist with existing repeated positions has an [unverified service contract](#appending-and-duplicate-positions); do not assume append preserves those positions. System
-playlists cannot be edited; folders have separate reference-management controls. Nothing is sent until **Save to
-iBroadcast**, and a stale preview is rejected before writing. A failed/uncertain
-creation or append is never retried automatically; inspect Playlists first.
+**Playlists** lists your editable iBroadcast playlists. Open one to play from its first track or from any selected position, rename it, or uncheck tracks in an edit.
 
-Open a playlist and choose **Delete playlist…** to review its name and track count.
-Confirm **Delete playlist** to remove that playlist from iBroadcast. Its music stays
-in your library and the current play queue keeps running. System playlists and
-folders are protected; a changed name or track list requires a new review. Deletion
-is read back, cannot be undone in Tagcast and is never retried automatically.
+**Add music to a playlist**
+
+- **Add to playlist…** on an album includes all of its discs in order.
+- **Save as playlist…** in Now playing saves the entire queue, and **Add this track to playlist…** adds only the track that is playing. A track's **+ ▾ → Add to playlist…** adds that one track without loading its whole album.
+- Choose a new private playlist, or find an existing one by name. **Add current queue…** on a playlist page appends directly to that playlist after review. Selected track IDs are reduced to their first occurrence.
+- Appending to a playlist that already has repeated positions has an [unverified service contract](#appending-and-duplicate-positions); do not assume an append preserves those positions.
+
+**Good to know**
+
+- System playlists cannot be edited, and folders have their own reference-management controls.
+- Nothing is sent until **Save to iBroadcast**, and a stale preview is rejected before anything is written. A failed or uncertain creation or append is never retried automatically; inspect Playlists first.
+
+**Delete a playlist.** Open it and choose **Delete playlist…** to review its name and track count, then confirm **Delete playlist**. The playlist is removed from iBroadcast, but its music stays in your library and the current play queue keeps running. System playlists and folders are protected, and a changed name or track list needs a new review. Deletion is read back, cannot be undone in Tagcast and is never retried automatically.
 
 [![The Jared Hess Soundtrack playlist with native track positions, playback, editing, reordering and creation controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-details.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-details.png)
 
 *Tagcast 1.7.0 guide capture, 11 November 2026. The Jared Hess Soundtrack playlist with native track positions, playback, editing, reordering and creation controls.*
-
-## Appending and duplicate positions
-
-**Known 1.7.0 limitation (F2-02).** The current append verification and mock assume
-whole-list deduplication. The [official playlist guide](https://help.ibroadcast.com/en/developer/components/playlists) describes suppressing an incoming
-track already in the destination, but does not establish whether append preserves
-intentional repeated positions already stored there, or every repeated-input case.
-The mock is not proof of the real service's behavior. No real-account write test
-was performed for this release, and append semantics were not changed speculatively.
-
-If repeated positions matter, retain the original ordered list and avoid appending
-to that playlist until the contract is verified. Inspect fresh library data after
-an append, and do not repeat an uncertain mutation. Reordering or removing one
-stored position uses its separate reviewed path, not this append assumption.
-
-**Creation without an ID:** after a lost response, Tagcast refreshes Playlists but
-keeps the creation unknown if no trustworthy new ID was returned. A matching name
-or contents is not proof of that creation. Check the catalogue and iBroadcast
-before any new review; the old review is not offered as a resend. See [read-back and outcomes](Saving-and-history#read-back-after-an-uncertain-write).
 
 ## Choose the right edit
 
@@ -230,6 +208,23 @@ while saving/checking; this does not shorten the verification itself.
 
 *Earlier interface: Now shows no existing cover; New is the selected replacement. Save changes only this playlist’s cover, not its tracks or their artwork.*
 
+
+## Appending and duplicate positions
+
+**Known limitation, unchanged in 1.8.0.** Tagcast's append check assumes that duplicates are suppressed across the whole list. The [official playlist guide](https://help.ibroadcast.com/en/developer/components/playlists) describes suppressing an incoming
+track already in the destination, but does not establish whether append preserves
+intentional repeated positions already stored there, or every repeated-input case.
+Tagcast's tests use a simulated service, which is not proof of how the real service behaves. No real-account write test was performed, and append behaviour was not changed on speculation.
+
+If repeated positions matter, retain the original ordered list and avoid appending
+to that playlist until the contract is verified. Inspect fresh library data after
+an append, and do not repeat an uncertain mutation. Reordering or removing one
+stored position uses its separate reviewed path, not this append assumption.
+
+**Creation without an ID:** after a lost response, Tagcast refreshes Playlists but
+keeps the creation unknown if no trustworthy new ID was returned. A matching name
+or contents is not proof of that creation. Check the catalogue and iBroadcast
+before any new review; the old review is not offered as a resend. See [read-back and outcomes](Saving-and-history#read-back-after-an-uncertain-write).
 
 ## Large playlists
 

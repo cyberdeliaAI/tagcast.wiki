@@ -1,11 +1,13 @@
 # Album pages, covers and background information
 
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
 
-**New in 1.8.0:** [Compact actions and track-list comparison](Comparing-track-lists). Earlier screenshots below retain their captured version.
 
-[Documentation home](Home)
+[Home](Home) › [Managing your collection](Home#managing-your-collection)
 
 Open an album from your current browse view. Use the breadcrumb or Back to return with your previous filters and position.
+
+[Album pages](#album-pages) · [Playing](#playing-an-album) · [Tracklists](#compact-album-tracklists) · [Covers](#enlarging-covers) · [Background information](#optional-album-information)
 
 ## Album pages
 
@@ -24,19 +26,13 @@ order, page and scroll position; direct album links fall back to **Albums**.
 
 ## Playing an album
 
-**Since 0.85.0:** [Shuffle album](Upcoming-changes#shuffle-the-tracks-of-one-album)
-adds a separate button beside Play album, queuing this album's tracks in random
-order. Both playback actions replace the current queue. Optional [Gapless playback](Gapless-playback) applies only to Play album in normal album order.
+Album cards and list rows have a **Play** button beside the compact **+** menu. Play starts the complete album or set and replaces the queue without opening another page. The **+** menu keeps its queue actions, and **Add to playlist** is in **More album actions**.
 
-Album cards and list rows have a small **Play** button beside the compact **+**
-menu. Play starts the complete album/set and replaces the queue without opening
-another page. The + menu keeps its queue actions. **Play random album** remains
-available in All albums and discovery groups; cleanup filters and manual album
-selections hide it.
+On an album page, **Shuffle album** (the shuffle icon beside **Play album**) queues this album's tracks in random order and starts the first one. **Play album** keeps disc and track order. Both replace the current queue, and Shuffle leaves the stored album order and metadata unchanged. Optional [Gapless playback](Gapless-playback) applies only to **Play album** in normal album order.
 
-**Since 1.1.0:** use **⋯ → Download album…** to save separate local audio copies.
-See [album downloads](Downloads) for the reviewed workflow, quality choices and
-ibfetch companion. Playback and the iBroadcast library stay unchanged.
+To play a randomly chosen album instead, use **Play random album** inside a group such as a genre, year or decade; see [random playback](Browsing-and-discovery#random-order-and-random-playback).
+
+Use **⋯ → Download album…** to save separate local audio copies. See [album downloads](Downloads) for the reviewed workflow, quality choices and the ibfetch companion. Playback and the iBroadcast library stay unchanged. Other actions in the **⋯** menu include **Check album lyrics**, **Import lyrics**, **Compare track list…** (see [Compare track lists](Comparing-track-lists)), **Split album…** and **Move to trash…**.
 
 ## Compact album tracklists
 
@@ -56,9 +52,7 @@ heart controls. A filled favourite heart stays visible. Touch devices always sho
 actions. Cleanup mode retains upload advice, individual format labels and checkboxes.
 
 
-[![A narrower Light album window for A Hard Day's Night; the supplied pixel dimensions do not establish a 420px mobile viewport.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-narrow.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-narrow.png)
-
-*Tagcast 1.7.0 guide capture, 11 November 2026. A narrower Light album window for A Hard Day's Night; the supplied pixel dimensions do not establish a 420px mobile viewport.*
+A narrow window is shown [at the end of this page](#a-narrow-light-album-window).
 
 ## Enlarging covers
 
@@ -90,7 +84,7 @@ while preserving accents, punctuation, numbered volumes and edition/version text
 Uncertain matches are left unresolved; some albums have no English description.
 Check the source link, since names alone cannot prove the identity of a release.
 
-**Since 1.1.0:** recognised edition suffixes can be omitted in one second lookup
+Recognised edition suffixes can be omitted in one second lookup
 when the full title finds nothing. Examples include (Expanded Edition), (Mono
 Edition), (20th Anniversary Deluxe Edition) and (2011 Remastered Version). The
 stored title stays unchanged. Unknown subtitles, live/remix distinctions and
