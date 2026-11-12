@@ -1,43 +1,37 @@
 # First setup
 
-Introduced in Tagcast 1.8.0, this guided view reuses existing preferences.
-It does not change music metadata or the iBroadcast write protocol.
+[Home](Home) › [Getting started](Home#getting-started)
 
-## Flow and ownership
+First setup is a short guide that helps you find the most useful preferences when you start Tagcast for the first time. It only offers settings that already exist in **Settings**. It does not change your music metadata.
 
-A genuinely new server settings folder and browser profile opens Welcome once,
-after both startup status and settings have settled. Existing config, tokens,
-library cache or update cache excludes automatic onboarding. A later failed
-connection, disconnect or application update does not restart it. Existing users
-can open it from Settings → Interface → First setup.
+<a id="flow-and-ownership"></a>
 
-Welcome opens the existing device/custom-client OAuth dialog. Successful sign-in
-continues to Playback without introducing another login or library fetch. Users
-can explore the existing demo without connecting. Playback shows account-appropriate
-quality (Free remains 128 kbps), and the existing opt-in experimental gapless switch.
-Lyrics explains native-only, native-first and Unison-first, including the existing
-consented LRCLIB fallback. Workspace exposes language, appearance, built-in palette,
-continuous browsing/pages and the expanded player mode. Optional services exposes
-play reporting and device control; existing reconnect/scope rules still apply.
-The final summary links to all settings.
+## When it appears
 
-Every step applies only on Save and continue, using existing preference helpers and
-partial `/api/settings` bodies. Unchanged settings are not posted; source keys and
-unrelated preferences are never copied into a wizard form. All choices in a step
-are validated before applying it. Failed server persistence leaves the step and
-its inputs available, without applying following local choices. A failed language
-save restores the previous profile language. Account/session/capability replacement or changed
-baseline preferences blocks a stale save. An in-flight save prevents closing/advancing.
-Existing editor, Settings and theme drafts block opening the wizard.
+- **New installations.** Welcome opens once, after startup has finished, when Tagcast finds no earlier settings folder or browser profile.
+- **Existing installations.** Tagcast never starts it automatically if it already finds settings, sign-in data, a library cache or an update cache. A later failed connection, disconnect or app update does not start it again.
+- **On request.** Open **Settings → Interface → First setup** at any time. You cannot open it while an editor, Settings or theme draft is unsaved.
 
-Back and Set up later retain unapplied inputs in memory. Skip drops that step's
-unapplied choices. The profile stores only progress/version/status, never account
-data, credentials or drafts. After restart, paused setup is reopened explicitly
-from Settings and uses current saved preferences; unapplied choices from the prior
-process are not retained. A mid-step application exit resumes the step on restart.
-Saved steps are already normal settings; completion adds no second configuration.
-Defaults and optional services are not enabled by opening, skipping or finishing.
-Choosing gapless or a lyrics source has the same explicit effect as in Settings.
+## The steps
 
+| Step | What you can do |
+|---|---|
+| **Welcome** | Connect with the normal iBroadcast sign-in, or try the sample library without connecting. After a successful sign-in, setup continues without another login or library download. |
+| **Playback** | Choose streaming quality and the optional, experimental [Gapless playback](Gapless-playback). Free accounts stay at MP3 128 kbps. |
+| **Lyrics** | Choose where [Now playing lyrics](Lyrics#now-playing-lyrics) come from: iBroadcast only, iBroadcast first, or Unison and LRCLIB first. The online options include the usual LRCLIB fallback and its consent. |
+| **Workspace** | Choose the language, appearance, built-in colour palette, continuous browsing or page size, and how the expanded player opens. |
+| **Optional services** | Turn on play reporting or device control. Extra iBroadcast permissions still need the usual reconnect and approval. |
+| **Summary** | Shows what you chose and links to all settings. |
 
-[Documentation home](Home) · [Tagcast 1.8.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0)
+## How your choices are saved
+
+- A step applies **only when you choose Save and continue**. Opening, skipping or finishing setup does not turn on any optional service.
+- Choosing Gapless or a lyrics source has exactly the same effect as choosing it in Settings.
+- Tagcast saves only the settings you changed. It never copies source keys or unrelated preferences into the setup form.
+- If a save fails, the step and its inputs stay available, and the later choices are not applied. If the language cannot be saved, the previous language is restored.
+- If your account or its capabilities change during setup, Tagcast blocks the stale save so that nothing is applied to the wrong account.
+- **Back** and **Set up later** keep your unapplied inputs for the current session. **Skip** discards that step's unapplied choices.
+
+After a restart, a paused setup is reopened from Settings. It starts from your current saved preferences; unapplied choices from the earlier session are not kept. If the app closes in the middle of a step, setup resumes at that step. Tagcast stores only the progress, version and status of setup, never account data, credentials or drafts.
+
+See also [Settings and help](Settings-and-help) and the [1.8.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0).
