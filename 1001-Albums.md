@@ -5,43 +5,43 @@
 Based on [*1001 Albums You Must Hear Before You Die*](https://en.wikipedia.org/wiki/1001_Albums_You_Must_Hear_Before_You_Die),
 edited by **Robert Dimery**, with contributions from music critics.
 
-Enable **1001 Albums** in **Settings → Discovery** and save. The sidebar then shows
-the optional listening list. Press **Analyse my library** to compare it with your
-loaded albums. Enabling the feature or opening the page never starts an analysis.
+[Turn it on](#turn-it-on-and-analyse) · [Results](#results-and-display) · [Choose a match yourself](#choose-a-match-yourself) · [Album background text](#album-background-text) · [Coverage](#coverage-and-matching)
 
-The page separates **In your library**, **Possible matches** and **Not found**.
-Small decade buttons filter by the reference release year; **Year · oldest first**
-and **Year · newest first** sort the complete filtered selection before pagination.
-These choices combine with search and matching status and are restored on Back.
-Open or queue a found album as usual. Multiple discs/editions count once for each
-reference entry. Results are saved locally for your account; library changes are
-flagged and require **Analyse again**. No audio is scanned and nothing is written
-to iBroadcast.
+## Turn it on and analyse
 
-Uncheck **Show matching details**, next to **Analyse again**, to hide the match
-labels and the choose/change/undo link buttons on cards. Check it again to manage
-links. This display choice is saved on this computer, including after a restart
-or when Tagcast opens on a different local port or in another browser. Matches and links stay saved. Album names, editions, counts, filters and queue actions remain available.
+1. Enable **1001 Albums** in **Settings → Discovery** and save. The sidebar then shows the optional listening list.
+2. Press **Analyse my library** to compare the list with your loaded albums.
 
-Open an album to find **About this album** above its tracks when it uniquely
-matches the local reference or has an active manual link. This text works even
-when the discovery option is off or no analysis has been run. It takes priority
-over optional TheAudioDB text. Only the visited album identity is checked, without
-scanning the library or changing discovery counts. Expand it for a locally bundled
-background text, with Wikipedia attribution and license links. All 1,001 reference entries have a background text; reviewed title
-and credit variants keep their original reference IDs. Reading a text makes no request to
-Wikipedia or 1001 Albums Generator. See [offline texts and the capture tool](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md#offline-album-background)
-for the comparison report and adding reviewed source links.
+Enabling the feature or opening the page never starts an analysis. No audio is scanned and nothing is written to iBroadcast.
 
-Choose **Confirm match…** for a possible match, or **Choose album…** to search your
-loaded library and select the correct album yourself. Confirm with **Use this
-album**. It then counts as found and is marked **Linked by you**. Manual links stay
-local to your account and survive **Analyse again**. Use **Change link…** or **Undo
-link** to revise a choice; undo restores the automatic analysis result.
+## Results and display
 
-The bundled selection covers 1,001 reference albums from 1955–2007. Matching allows recognised remaster/deluxe suffixes while retaining live/remix distinctions. A match does not prove that every track is present. Choose 24, 48 or 96 items per page. See [reference and matching details](https://github.com/cyberdeliaAI/tagcast/blob/v0.80.0/docs/1001-albums.md) for provenance and reviewed variants.
+- The page separates **In your library**, **Possible matches** and **Not found**.
+- Small decade buttons filter by the reference release year. **Year · oldest first** and **Year · newest first** sort the complete filtered selection before pagination. These choices combine with search and matching status and are restored on Back.
+- Open or queue a found album as usual. Multiple discs or editions count once for each reference entry.
+- Results are saved locally for your account. Library changes are flagged and need **Analyse again**.
+- Uncheck **Show matching details**, next to **Analyse again**, to hide the match labels and the choose, change and undo link buttons on cards. Check it again to manage links. This display choice is saved on this computer, including after a restart or when Tagcast opens on a different local port or in another browser. Matches and links stay saved, and album names, editions, counts, filters and queue actions remain available.
 
-Local results/links and background-text behaviour are summarised in [What is saved where](Whats-saved-where). If a match looks wrong, use **Change link…** or **Undo link**, rather than editing your album merely to satisfy the reference.
+## Choose a match yourself
+
+Choose **Confirm match…** for a possible match, or **Choose album…** to search your loaded library and select the correct album yourself. Confirm with **Use this album**. It then counts as found and is marked **Linked by you**.
+
+- Manual links stay local to your account and survive **Analyse again**.
+- Use **Change link…** or **Undo link** to revise a choice. Undo restores the automatic analysis result.
+- If a match looks wrong, use **Change link…** or **Undo link** rather than editing your album to satisfy the reference.
+
+## Album background text
+
+Open an album to find **About this album** above its tracks when it uniquely matches the local reference or has an active manual link.
+
+- This text works even when the discovery option is off or no analysis has been run. It takes priority over optional TheAudioDB text.
+- Only the visited album's identity is checked, without scanning the library or changing discovery counts.
+- Expand it for a locally bundled background text, with Wikipedia attribution and license links. All 1,001 reference entries have a background text, and reviewed title and credit variants keep their original reference IDs.
+- Reading a text makes no request to Wikipedia or 1001 Albums Generator. See [offline texts and the capture tool](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md#offline-album-background) for the comparison report and for adding reviewed source links.
+
+## Coverage and matching
+
+The bundled selection covers 1,001 reference albums from 1955–2007. Matching allows recognised remaster and deluxe suffixes while keeping live and remix distinctions. A match does not prove that every track is present. Choose 24, 48 or 96 items per page. See [reference and matching details](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md) for provenance and reviewed variants. Local results, links and background-text behaviour are summarised in [What is saved where](Whats-saved-where).
 
 <details>
 <summary><b>1001 Albums: results and choosing your edition</b></summary>

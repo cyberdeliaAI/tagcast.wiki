@@ -6,29 +6,29 @@ Keep album-level artists separate from individual performers and other track cre
 
 ## Multiple album artists and track credits
 
-Open an album and choose **Edit**. Keep the primary **Album artist** in its existing
-field; use **Additional album artists → + Add album artist** for each other artist
-or band. Names stay separate, including names containing commas or semicolons.
-Each credited album artist has the album in their own artist view, with their own
-native stars, local favourite heart and artist image. Album pages and the player
-show the additional names as links.
+### Additional album artists
 
-Choose **Edit tracks**, select a track and open **Additional artists and credits**.
-Add one person or band per row, choose a role and optionally enter a credit phrase.
-The available track roles are Artist, Band, Composer, Lyricist, Conductor, Publisher,
-Involved person, Original lyricist and Original artist. Existing unfamiliar roles
-remain available on their original rows. Editing a name assigns another artist;
-leaving it unchanged preserves its native artist ID. Changing a credit does not
-rename that artist throughout the library.
+1. Open an album and choose **Edit**.
+2. Keep the primary **Album artist** in its existing field. Use **Additional album artists → + Add album artist** for each other artist or band.
+
+Names stay separate, including names that contain commas or semicolons. Each credited album artist has the album in their own artist view, with their own native stars, local favourite heart and artist image. Album pages and the player show the additional names as links.
+
+### Track credits
+
+1. Choose **Edit tracks**, select a track and open **Additional artists and credits**.
+2. Add one person or band per row, choose a role and optionally enter a credit phrase.
+
+- The available track roles are Artist, Band, Composer, Lyricist, Conductor, Publisher, Involved person, Original lyricist and Original artist. Existing unfamiliar roles stay available on their original rows.
+- Editing a name assigns another artist. Leaving it unchanged preserves its native artist ID. Changing a credit does not rename that artist throughout the library.
 
 [![Track editor showing a separate primary Track artist field and an additional Composer credit with its own role and phrase](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-tracks.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/editor-tracks.jpg)
 
 *0.80.0 sample track: the primary performer stays above Additional artists and credits; each added person or band has a separate role. Select a screenshot to open the full-size image.*
 
-There can be up to **100 additional credits per record**, with names and phrases
-up to **1,000 characters**. These are Tagcast safeguards, not confirmed iBroadcast
-service limits. New names are created only when a reviewed, allowed save needs
-them. Existing IDs, order, roles and phrases are preserved until explicitly changed.
+### Limits and rules
+
+- There can be up to **100 additional credits per record**, with names and phrases of up to **1,000 characters**. These are Tagcast safeguards, not confirmed iBroadcast service limits.
+- New names are created only when a reviewed, allowed save needs them. Existing IDs, order, roles and phrases are preserved until you change them explicitly.
 
 - The album-wide **Composers** shortcut remains available and preserves other roles.
   A track's individual full-credit edit takes precedence over that shortcut for

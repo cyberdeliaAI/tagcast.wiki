@@ -2,16 +2,11 @@
 
 [Home](Home) › [Managing your collection](Home#managing-your-collection) · [Album pages](Album-details) · [Saving and recovery](Saving-and-history)
 
-> **Included since Tagcast 1.0.0.** These screenshots show the local test build
-> validated on 27 October 2026, which may still display an earlier version badge.
+Use this action when one album has been split into several native iBroadcast album entries. It moves their existing tracks into **one of the selected albums**. It does not create an album, merge artist identities, delete duplicate tracks or alter local music files. Identical titles or covers alone do not establish that entries belong together, so check the tracks first.
 
-Use this action when one album has been split into several native iBroadcast album entries.
-It moves their existing tracks into **one of the selected albums**. It does not create
-an album, merge artist identities, delete duplicate tracks or alter local music files.
-Identical titles or covers alone do not establish that entries belong together: check the tracks first.
+Requires Tagcast 1.0.0 or later. The screenshots show the local test build validated on 27 October 2026, which may still display an earlier version badge. For the reverse task, see [Split an album](Split-albums): manually move selected tracks into a new album.
 
-For the reverse task, see [Split an album](Split-albums): manually
-move selected tracks into a new album. 
+[Before you start](#before-you-start) · [1. Select](#1-find-and-select-the-fragments) · [2. Destination](#2-choose-the-album-to-keep) · [3. Review](#3-review-all-tracks-and-confirm) · [4. Result](#4-wait-for-confirmation-and-open-the-result)
 
 ## Before you start
 

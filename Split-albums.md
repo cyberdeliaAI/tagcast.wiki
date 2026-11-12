@@ -2,14 +2,11 @@
 
 [Home](Home) › [Managing your collection](Home#managing-your-collection) · [Album pages](Album-details) · [Merge album fragments](Merge-albums) · [Saving and recovery](Saving-and-history)
 
-> **Available from Tagcast 1.6.0.** The screenshots show the successfully tested
-> pre-release build, whose badge still reads 1.5.5. The public 1.5.5 downloads do
-> not include this feature.
+Use **Split album…** when one native iBroadcast album contains tracks that should belong to separate album entries. Choose the tracks yourself, enter details for a new album and review before confirming. Tagcast never splits by year automatically, and your existing local music files are untouched.
 
-Use **Split album…** when one native iBroadcast album contains tracks that should
-belong to separate album entries. Choose the tracks yourself, enter details for a
-new album and review before confirming. Tagcast never automatically splits by year.
-Existing local music files are untouched.
+Requires Tagcast 1.6.0 or later. The screenshots show the successfully tested pre-release build, whose badge still reads 1.5.5.
+
+[Before you start](#before-you-start) · [1. Inspect](#1-inspect-the-album) · [2. Select](#2-select-tracks-and-enter-the-new-album-details) · [3. Review](#3-review-and-confirm) · [4. Read-back](#4-wait-for-read-back-and-inspect-both-albums) · [If it fails](#if-a-split-cannot-be-confirmed)
 
 ## Before you start
 

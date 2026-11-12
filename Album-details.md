@@ -72,52 +72,15 @@ cover. Playback, the queue and browser history stay unchanged.
 3. Open an album and expand **About this album · TheAudioDB** to read the
    available English background text and follow its source link.
 
-This option is **off by default** and independent of artist biographies and
-1001 Albums. Enabling it does not scan your collection or fetch any text by
-itself. Visiting an album first checks the local cache; only missing or expired
-information is fetched in the background. Only the stored primary album artist
-and full album title are sent to TheAudioDB, without credentials or track lists.
-Album controls and playback stay available while text loads or if a lookup fails.
+This option is **off by default** and independent of artist biographies and 1001 Albums.
 
-One exact artist/title match is required, allowing differences in case and spacing
-while preserving accents, punctuation, numbered volumes and edition/version text.
-Uncertain matches are left unresolved; some albums have no English description.
-Check the source link, since names alone cannot prove the identity of a release.
-
-Recognised edition suffixes can be omitted in one second lookup
-when the full title finds nothing. Examples include (Expanded Edition), (Mono
-Edition), (20th Anniversary Deluxe Edition) and (2011 Remastered Version). The
-stored title stays unchanged. Unknown subtitles, live/remix distinctions and
-numbered volumes remain significant; ambiguous matches stay unresolved.
-
-**1001 Albums texts take priority even when Settings → Discovery → 1001 Albums
-is off.** The setting controls the discovery page/shortcut, not album background
-texts. Opening an album checks only its own identity against the local reference;
-a unique exact artist/title match or an active manual link can supply its text
-without any previous analysis. It does not scan the library, change counts or
-read/write the full analysis report. Tagcast shows only that local text, retaining its
-Wikipedia attribution and license links. It does not read or request TheAudioDB
-text for that album. Tagcast waits for the local identity/text check before choosing
-a source; it never starts a 1001 Albums analysis automatically. Albums without an
-available unambiguous reference text can still use TheAudioDB.
-
-If the album exists on TheAudioDB but has no English description, Tagcast
-explains that the album was found and provides its source link. This is distinct
-from a missing match. A previous **Mambo!** by Yma Sumac lookup matched the title including its
-exclamation mark but returned no English background text. Provider content can change.
-
-Public text is stored in `album-information.sqlite3` in Tagcast's settings folder.
-Available text is reused for 30 days before checking again when the album is
-revisited. Missing or ambiguous results are remembered for one day. The cache
-holds at most 5,000 records / 20 MiB of content, plus SQLite overhead. Turning
-the option off stops lookups and retains the cache. A multi-disc album makes
-one lookup for its displayed identity.
-
-Cached text stays visible while refreshing. After a provider failure, **Try again
-at …** shows when a manual retry becomes available; Tagcast does not retry by
-itself. Expanding the text adds no history entry, and Back preserves the panel's
-open/closed state within the current page session. Nothing is written to
-iBroadcast. This uses the free API and does not add a Premium key.
+- **Privacy and lookup.** Enabling it does not scan your collection or fetch any text by itself. Visiting an album first checks the local cache, and only missing or expired information is fetched in the background. Only the stored primary album artist and full album title are sent to TheAudioDB, without credentials or track lists. Album controls and playback stay available while text loads or if a lookup fails.
+- **Matching.** One exact artist and title match is required. Differences in case and spacing are allowed, while accents, punctuation, numbered volumes and edition or version text are preserved. Uncertain matches are left unresolved, and some albums have no English description. Check the source link, since names alone cannot prove the identity of a release.
+- **Edition labels.** Recognised edition suffixes can be omitted in one second lookup when the full title finds nothing. Examples include (Expanded Edition), (Mono Edition), (20th Anniversary Deluxe Edition) and (2011 Remastered Version). The stored title stays unchanged. Unknown subtitles, live and remix distinctions and numbered volumes remain significant, and ambiguous matches stay unresolved.
+- **1001 Albums texts take priority**, even when Settings → Discovery → 1001 Albums is off. That setting controls the discovery page and shortcut, not album background texts. Opening an album checks only its own identity against the local reference: a unique exact artist and title match, or an active manual link, can supply its text without any earlier analysis. It does not scan the library, change counts or read or write the full analysis report. Tagcast then shows only that local text, with its Wikipedia attribution and license links, and does not read or request TheAudioDB text for that album. It waits for this local check before choosing a source and never starts a 1001 Albums analysis automatically. Albums without an unambiguous reference text can still use TheAudioDB.
+- **Found, but no description.** If the album exists on TheAudioDB but has no English description, Tagcast explains that the album was found and provides its source link. This is different from a missing match. A previous **Mambo!** by Yma Sumac lookup matched the title including its exclamation mark but returned no English background text. Provider content can change.
+- **Cache.** Public text is stored in `album-information.sqlite3` in Tagcast's settings folder. Available text is reused for 30 days before checking again when the album is revisited, and missing or ambiguous results are remembered for one day. The cache holds at most 5,000 records / 20 MiB of content, plus SQLite overhead. Turning the option off stops lookups and keeps the cache. A multi-disc album makes one lookup for its displayed identity.
+- **If a lookup fails.** Cached text stays visible while refreshing. After a provider failure, **Try again at …** shows when a manual retry becomes available; Tagcast does not retry by itself. Expanding the text adds no history entry, and Back keeps the panel's open or closed state within the current page session. Nothing is written to iBroadcast. This uses the free API and does not add a Premium key.
 
 For edits, see [metadata](Editing-metadata), [Various Artists compilations](Various-Artists), [artwork](Artwork-and-artist-images), [lyrics](Lyrics) or [tags](Tags).
 
