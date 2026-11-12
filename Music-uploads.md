@@ -2,36 +2,26 @@
 
 [Home](Home) › [Advanced features](Home#advanced-features) · [Settings](Settings-and-help#music-uploads)
 
-Available in **Tagcast 1.2.0**, uploads add selected local music to your own
-iBroadcast library. This feature starts **off**. It does not watch folders,
-synchronize deletions or change your local files.
+Uploads add selected local music to your own iBroadcast library. The feature starts **off**. It does not watch folders, synchronise deletions or change your local files. Requires Tagcast 1.2.0 or later.
+
+[Enable](#enable-and-authorize) · [Choose and review](#choose-prepare-and-review) · [Start](#start-and-follow-progress) · [Find the new music](#find-the-new-music) · [Privacy and recovery](#privacy-interruption-and-recovery)
 
 ## Enable and authorize
 
 1. Open **Settings → Data & exports → Music uploads**.
 2. Enable **Enable music uploads** and choose **Save changes**.
-3. If shown, choose **Approve upload permission…** and sign in on iBroadcast to
-   approve the additional upload permission. Existing preferences are retained.
+3. If it is shown, choose **Approve upload permission…** and sign in on iBroadcast to approve the extra upload permission. Your existing preferences are kept.
 4. Open **Uploads** in the sidebar, or choose **Open Uploads →** in Settings.
 
-Once permission is approved, its approval button is hidden. Enabling the setting,
-signing in or opening Uploads never sends music.
+Once the permission is approved, the approval button disappears. Enabling the setting, signing in or opening Uploads never sends music.
 
 ## Choose, prepare and review
 
-In the desktop app, use **Choose files…** or **Choose folder…**. For manual entry,
-expand **File and folder paths**. Browser users enter complete paths on the
-computer running Tagcast, one per line. A folder includes its non-hidden subfolders;
-hidden files and symbolic links are skipped.
+In the desktop app, use **Choose files…** or **Choose folder…**. To type paths, expand **File and folder paths**. Browser users enter complete paths on the computer running Tagcast, one per line. A folder includes its non-hidden subfolders; hidden files and symbolic links are skipped.
 
-Choose **Prepare & review**. Tagcast reads the selection and checks supported
-formats and iBroadcast's list of uploaded file hashes. Audio is not sent yet.
-The review supports up to 100 chosen paths, 1,000 discovered files and 1.5 GB per file.
+Choose **Prepare & review**. Tagcast reads your selection and checks the supported formats and iBroadcast's list of uploaded file hashes. Audio is not sent yet. The review supports up to 100 chosen paths, 1,000 discovered files and 1.5 GB per file.
 
-Review new files, identical copies already uploaded, duplicates within the selection
-and unreadable or unsupported files. **MD5 matching finds byte-identical files only**.
-Different tags, artwork or encoding make a different file even if the recording
-sounds the same. Tagcast does not infer audio identity.
+The review separates new files, identical copies that are already uploaded, duplicates within your selection, and unreadable or unsupported files. **MD5 matching finds byte-identical files only.** Different tags, artwork or encoding make a different file even if the recording sounds the same. Tagcast does not infer audio identity.
 
 [![Reviewed local music files marked Ready to upload and the explicit Start uploads button; the page states that no music has been uploaded.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/upload-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/upload-review.png)
 
@@ -39,53 +29,35 @@ sounds the same. Tagcast does not infer audio identity.
 
 ## Start and follow progress
 
-Only **Start uploads** sends files marked **Ready to upload**, one at a time.
-Results are grouped by source folder. The reviewed selection is locked until
-**Change selection**; reviews expire after 15 minutes or a library change.
+Only **Start uploads** sends the files marked **Ready to upload**, one at a time. Results are grouped by source folder. The reviewed selection is locked until you choose **Change selection**, and a review expires after 15 minutes or a library change.
 
 ![Tagcast 1.2.0 Uploads page in Amber Original, showing a FLAC file uploading, queued tracks grouped by album folder, a progress bar, Pause after this file and Stop controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/2858d30cce7420bc7dc94cc8db080a05c08f5ea4/docs/screenshots/2026-10-31-uploads/upload-progress.png)
 
 *Tagcast 1.2.0 with the Amber · Original custom theme. The current file uploads while the remaining tracks wait in the queue; Pause and Stop stay beside the progress information.*
 
-- **Pause after this file** pauses between files; Resume continues the current job.
-- **Stop** interrupts preparation or an active transfer where possible. A file
-  already sent may still arrive in iBroadcast.
-- **Uploaded** means the server acknowledged the upload or its hash was confirmed.
-  A delayed uploaded-file list entry is explained under **Details** and does not
-  undo a clear upload acknowledgement.
-- **Needs checking** means the outcome is genuinely uncertain. Check iBroadcast
-  before preparing those files again. Uncertain uploads are never retried automatically.
+- **Pause after this file** pauses between files. Resume continues the current job.
+- **Stop** interrupts preparation or an active transfer where possible. A file that was already sent may still arrive in iBroadcast.
+- **Uploaded** means the server acknowledged the upload or its hash was confirmed. A delayed entry in the uploaded-file list is explained under **Details** and does not undo a clear acknowledgement.
+- **Needs checking** means the outcome is genuinely uncertain. Check iBroadcast before you prepare those files again. Uncertain uploads are never retried automatically.
 
-After a fully successful upload, the old path selection clears. Results stay visible
-until **New upload**. Failed, uncertain or incomplete jobs retain their selection
-for inspection; choosing a new selection does not send anything automatically.
+After a fully successful upload the old path selection clears, and the results stay visible until **New upload**. Failed, uncertain or incomplete jobs keep their selection for inspection. Choosing a new selection never sends anything automatically.
 
 ## Find the new music
 
-iBroadcast processes the uploaded files and reads their embedded metadata. Use
-**Reload library** after processing to see the new albums in Tagcast. There is no
-automatic whole-library reload during an upload, so playback stays independent.
+iBroadcast processes the uploaded files and reads their embedded metadata. Choose **Reload library** after processing to see the new albums in Tagcast. Tagcast does not reload the whole library during an upload, so playback stays independent.
 
-Edits made earlier in Tagcast are not embedded in the original local files. Upload
-the files only when their existing embedded tags are the ones you want iBroadcast
-to read. Tagcast does not retag, move, delete or adopt those originals.
+Edits you made earlier in Tagcast are not embedded in your original local files. Upload files only when the tags already embedded in them are the ones you want iBroadcast to read. Tagcast does not retag, move, delete or adopt those originals.
 
 ## Privacy, interruption and recovery
 
-Only an explicit start sends selected audio and relative folder/filename labels to
-iBroadcast. Absolute local paths and the hash index stay in Tagcast's private
-settings directory. Credentials stay in the server. See the [Privacy policy](https://github.com/cyberdeliaAI/tagcast/blob/main/PRIVACY.md).
+- **What is sent.** Only an explicit start sends the selected audio and relative folder and file names to iBroadcast. Absolute local paths and the hash index stay in Tagcast's private settings directory, and credentials stay in the server. See the [privacy policy](https://github.com/cyberdeliaAI/tagcast/blob/main/PRIVACY.md).
+- **What is remembered.** Selections, reviews and results are held in memory and are not restored after the app closes. The local hash index persists, to speed up later preparation.
+- **What stops an upload.** Navigating away does not. Disabling uploads, disconnecting, changing account or quitting does; a request that was already accepted may still complete. Later files are not sent.
+- **Uncertain results.** An absent hash does not prove a failure, because iBroadcast may take time to list a new file. No uncertain write is sent again automatically. Inspect iBroadcast before you start another explicit review.
 
-Selections, reviews and results are held in memory and are not restored after the
-app closes. The local hash index persists to speed up later preparation. Navigating
-away does not stop an active upload. Disabling uploads, disconnecting, changing
-account or quitting stops it; a request already accepted may still complete.
-DNS lookup, connection and TLS setup cannot always be interrupted immediately.
-On Windows, Stop also cannot always interrupt a read already waiting for the
-server. It may stay pending until a reply, connection closure or the existing
-read timeout (up to 600 seconds per read operation). Later files are not sent.
+<details>
+<summary>Stopping an upload: network limits</summary>
 
-Do not assume that an absent hash proves failure: iBroadcast may take time to list
-a new file. No uncertain write is automatically sent again. Inspect iBroadcast
-before starting another explicit review. For technical details and tested limits,
-see [the implementation notes](https://github.com/cyberdeliaAI/tagcast/blob/v1.2.0/docs/music-uploads.md).
+DNS lookup, connection and TLS setup cannot always be interrupted immediately. On Windows, **Stop** also cannot always interrupt a read that is already waiting for the server. It may stay pending until a reply, a closed connection or the existing read timeout (up to 600 seconds per read operation). Later files are not sent. For technical details and tested limits, see the [implementation notes](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/music-uploads.md).
+
+</details>
