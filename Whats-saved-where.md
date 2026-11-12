@@ -41,7 +41,7 @@ What Tagcast sends to iBroadcast, metadata sources, lyrics services and GitHub, 
 ### iBroadcast account and service limits
 
 iBroadcast determines storage, bandwidth, track visibility and streaming
-entitlements. Its [announced subscription changes](https://news.ibroadcast.com/an-important-update-on-ibroadcast-s-pricing)
+entitlements. Its [announced subscription changes](https://news.ibroadcast.com/pricing-update)
 introduce different account limits; plan names alone do not establish a capability.
 Tagcast uses the account capabilities returned by iBroadcast and cannot remove
 provider limits or reveal unavailable tracks. Missing music is not automatically
