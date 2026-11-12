@@ -2,7 +2,7 @@
 
 [Home](Home) › [Cleaning and organising](Home#cleaning-and-organising)
 
-Check this setting **before your first album edit**. iBroadcast has a **Combine Multi-Disc Album Sets** option. Tagcast works best with it **off**, because it groups the discs itself while keeping the separate album records it needs to save changes.
+Check this setting **before your first album edit**. iBroadcast has a **Combine Multi-Disc Album Sets** option, and **you should keep it off**. Tagcast groups the discs itself while keeping the separate album records it needs to save changes.
 
 You can change the setting on [media.ibroadcast.com](https://media.ibroadcast.com/). You can see its current state in Tagcast under **Overview → iBroadcast settings**. After changing it, reload your library in Tagcast.
 
