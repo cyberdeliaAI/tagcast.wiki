@@ -1,6 +1,6 @@
 # Trash and duplicate copies
 
-[Documentation home](Home)
+[Home](Home) › [Cleaning and organising](Home#cleaning-and-organising)
 
 Trash operations require their own review. Metadata can suggest copies; it cannot establish audio identity or sound quality. Tagcast moves music to iBroadcast's trash, never permanent deletion.
 
@@ -8,7 +8,7 @@ Trash operations require their own review. Metadata can suggest copies; it canno
 
 ## Move tracks to trash
 
-Open an album to remove selected tracks, including unwanted copies. To find candidates, use **Albums → Filter and sort → Show → Duplicate tracks**. It detects repeated positive track numbers on one disc, such as `1, 1, 2, 3, 4, 4`, even when titles differ. Then follow these three reviewed steps:
+Open an album to remove selected tracks, including unwanted copies. To find candidates, use **Albums → Filters → Duplicate tracks**. It detects repeated positive track numbers on one disc, such as `1, 1, 2, 3, 4, 4`, even when titles differ. Then follow these three reviewed steps:
 
 1. **Open the album and choose ⋯ → Move to trash…** **Duplicated** appears on album
    cards, list rows and tracks with repeated positive track numbers on the same
@@ -94,7 +94,7 @@ review and confirmation steps remain the same.
 
 ## Compare track years before trashing
 
-**New in 1.6.5.** The track's own stored release year appears beside its upload
+The track's own stored release year appears beside its upload
 date in the selection and final review. Unknown or invalid years stay unknown;
 the album year is never substituted.
 

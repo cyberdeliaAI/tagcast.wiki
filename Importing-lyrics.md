@@ -1,6 +1,6 @@
 # Import album lyrics from LRC or TXT files
 
-[Documentation home](Home)
+[Home](Home) › [Advanced features](Home#advanced-features)
 
 Import ordinary lyrics text from your own files into the album’s iBroadcast tracks. Saving requires Premium; local audio files stay unchanged.
 
@@ -44,7 +44,7 @@ leave later tracks unsent. Uncertain saves are never automatically retried.
 
 5. Check the confirmed/kept/unchanged/blocked/not-sent/unconfirmed result for each track. Follow [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted) before preparing another save.
 
-**In 1.7.0**, import review avoids redundant reads by reusing reviewed snapshots.
+Import review avoids redundant reads by reusing reviewed snapshots.
 Fresh save guards, account/session/album checks, preservation of unrelated native
 userdata and per-track read-back remain in force. The optimization does not skip
 review or retry an uncertain save.

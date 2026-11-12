@@ -1,6 +1,6 @@
 # Screenshot history
 
-[Documentation home](Home) · [Current screenshots](Screenshots)
+[Home](Home) › [Help and reference](Home#help-and-reference) · [Current screenshots](Screenshots)
 
 Older contributor-supplied captures are preserved below. Version badges and layouts may differ from 0.80.0; a screenshot is an illustration, not evidence that a background save or upload completed. Personal Overview account fields were redacted by the contributor. Original images and attribution remain unchanged.
 
@@ -540,3 +540,9 @@ The same album controls with light content surfaces and the independent sidebar.
 <img src="https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/album-artists-mobile.png" width="390" alt="Narrow Album artists view with the mobile menu button, wrapping filters and two artist cards per row">
 
 </details>
+
+## Connection dialog, Tagcast 1.2.0
+
+![Earlier Tagcast connection dialog with the code sign-in fallback and no client ID setup](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/connect-ibroadcast.png)
+
+*Earlier-interface example: 1.2.0 offers Sign in with iBroadcast first and keeps the code and browser link as a fallback. The current dialog is shown in [Connecting to iBroadcast](Connecting-to-iBroadcast).*

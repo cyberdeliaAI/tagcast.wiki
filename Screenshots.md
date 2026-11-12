@@ -1,6 +1,8 @@
 # Screenshots
 
-[Documentation home](Home) · [Earlier captures and original inventories](Screenshot-history)
+[Home](Home) › [Help and reference](Home#help-and-reference) · [Earlier captures and original inventories](Screenshot-history)
+
+This gallery collects the screenshots used in the guides, newest first. Every caption names the version and date of its capture. Guides keep older examples where they explain a workflow that has no newer capture, and label them as earlier interfaces. A screenshot shows an interface state; a visible review or progress bar is not evidence that a save completed. The original images are preserved in the repository.
 
 <a id="manual-screenshots"></a>
 

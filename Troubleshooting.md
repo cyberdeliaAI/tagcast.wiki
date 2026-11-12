@@ -1,8 +1,10 @@
 # Troubleshooting
 
-[Documentation home](Home)
+[Home](Home) › [Help and reference](Home#help-and-reference)
 
 Start with the exact message and the version beside **Settings**. The checks below do not require deleting your settings folder. If an action may have been sent, read [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted) before repeating it.
+
+[Sign-in and loading](#sign-in-or-library-loading) · [Saves, duplicates and counts](#saves-duplicates-and-counts) · [Playback and lyrics](#playback-and-lyrics) · [Closing and restarting](#closing-and-restarting) · [Missing data or an older interface](#missing-local-data-or-an-older-interface) · [Reporting a problem](#reporting-a-problem)
 
 ## Sign-in or library loading
 
@@ -16,16 +18,16 @@ Start with the exact message and the version beside **Settings**. The checks bel
 ## Saves, duplicates and counts
 
 - **A save is checking, failed or not confirmed:** use [the result table](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted). Do not assume a network error means nothing changed.
-- **An album edit says Not sent · setting:** turn off **Combine Multi-Disc Album Sets** in iBroadcast, reload, inspect the [per-disc rules](Saving-and-history#combine-multi-disc-album-sets), then review only the remaining changes.
+- **An album edit says Not sent · setting:** turn off **Combine Multi-Disc Album Sets** in iBroadcast, reload, inspect the [per-disc rules](Multi-disc-albums), then review only the remaining changes.
 - **An album appears twice, or discs appear together:** Tagcast groups compatible discs using title, album artists, album year, upload-date sets and distinct disc numbers. Different editions/dates or duplicate disc numbers can keep cards separate. This display does not split or combine your local files.
-- **Overview totals differ from sidebar album counts:** Overview uses iBroadcast's totals; browsing counts Tagcast's grouped displayed albums. See [multi-disc counts](Saving-and-history#combine-multi-disc-album-sets).
+- **Overview totals differ from sidebar album counts:** Overview uses iBroadcast's totals; browsing counts Tagcast's grouped displayed albums. See [multi-disc counts](Multi-disc-albums#how-albums-are-counted).
 - **Tracks moved to trash are missing:** restore them in iBroadcast's trash, then reload Tagcast. Tagcast cannot restore them. [Trash and duplicate-copy reports](Trash-and-duplicates) are separate from a general Undo.
 - **Deleting a tag or playlist:** Tagcast has no Undo for that deletion. A deleted playlist does not delete its music. This guide does not promise that iBroadcast can recover a deleted label or playlist definition.
 
 ## Playback and lyrics
 
-- **Audio is reconnecting or cannot reconnect:** 1.7.0 permits one bounded automatic
-  recovery for a transient failure. Check the connection and exact message, then
+- **Audio is reconnecting or cannot reconnect:** Tagcast makes one bounded automatic
+  recovery attempt after a transient failure. Check the connection and exact message, then
   press Play explicitly if needed. Pause, seeking or a changed track/account takes
   precedence over stale recovery; read [playback recovery](Playback-and-queue#playback-error-recovery).
 - **An effect shows artwork instead:** check reduced-motion settings and browser
@@ -61,7 +63,7 @@ See [closing and restarting safely](Getting-started#closing-and-restarting-safel
 ## Missing local data or an older interface
 
 - **Album/artist hearts are absent on another computer:** these hearts are saved in Tagcast's account-specific settings files. Track hearts are iBroadcast ratings. See [what is saved where](Whats-saved-where).
-- **The queue disappeared after reload or restart:** since 1.5.5 it is remembered per account, browser/desktop profile and local address, subject to storage limits and tracks still present in the loaded library. Check the same account/profile/port and whether site data was cleared. Restored queues wait for Play and do not restore elapsed time. **Save as playlist…** keeps a native list across devices; [queue memory and sync](Playback-and-queue#keeping-a-queue) are separate.
+- **The queue disappeared after reload or restart:** it is remembered per account, browser/desktop profile and local address, subject to storage limits and tracks still present in the loaded library. Check the same account/profile/port and whether site data was cleared. Restored queues wait for Play and do not restore elapsed time. **Save as playlist…** keeps a native list across devices; [queue memory and sync](Playback-and-queue#keeping-a-queue) are separate.
 - **Change history is empty or different:** check the browser/desktop profile and local port. Site-data clearing and the 300-entry saved-history limit also matter. Exported history is a record, not a restore file.
 - **Tagcast shows an older version:** quit older Tagcast instances and their source/terminal servers, then start the complete new package. Closing only a browser tab does not stop its server. Check the footer version. For source use, reload an already-open page after updating; save or explicitly pause work first because a reload discards temporary drafts; any restored queue waits for Play.
 - **A system warning blocks installation:** use the [official download and checksum steps](Getting-started#verify-and-open-the-download). Do not treat a checksum or an unsigned-app exception as proof that an arbitrary download is safe.

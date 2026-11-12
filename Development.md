@@ -1,6 +1,6 @@
 # Development
 
-[Documentation home](Home)
+[Home](Home) › [Help and reference](Home#help-and-reference)
 
 The application uses a Python server and plain JavaScript. Standalone packaging and release checks are described in [native builds](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/native-builds.md).
 
@@ -66,14 +66,15 @@ git clone https://github.com/cyberdeliaAI/tagcast.wiki.git
 
 Edit the relevant page, check relative Wiki links and use repository/raw URLs for source documents and existing screenshots. Wiki-owned capture assets may live in the Wiki repository. Keep the repository README concise.
 
-- Guides describe current operation in the present tense. Keep release history in release notes; retain version labels when they explain a real compatibility difference or an older screenshot.
-- Use **Upcoming changes (unreleased)** only for confirmed user-facing changes on `main` that are not in the latest release. Preserve its address, but omit it from primary navigation while empty. Local experimental branches are not released functionality.
-- Keep one canonical explanation for save/retry/recovery rules, and link from each affected action. Preserve operation-specific exceptions and limits.
-- Keep Home and `_Sidebar.md` aligned; preserve old page URLs and heading anchors when moving or renaming sections. Check all pages, fragments, assets and external links after editing.
-- For screenshots, label the interface version/capture context, use useful alt text and preserve licence attribution. Use one stable snapshot for a before/after demonstration; otherwise identify unrelated count changes. Never recapture personal account details just for documentation.
-- At release time, recheck all download tables, OS/CPU requirements, Premium-dependent controls, Settings labels, empty Upcoming links and old "this update" wording. Screenshot changes should teach a task rather than document every control.
+- **Structure.** [Home](Home) is the navigation hub, with six pathways: Getting started, Listening to music, Managing your collection, Cleaning and organising, Advanced features, and Help and reference. `_Sidebar.md` mirrors them in short form. Each guide starts with a breadcrumb back to its pathway. Keep Home, `_Sidebar.md` and the README links aligned when you add or rename a page.
+- **Style.** Guides describe current operation in the present tense and put the task first. Keep release history in release notes and in [Release history](Release-history); retain a version label only when it explains a real compatibility difference or an older screenshot. Put implementation detail in a collapsed `<details>` block, not in the instructions.
+- **Canonical explanations.** Keep one canonical explanation for save, retry and recovery rules ([Saving and recovery](Saving-and-history)), the multi-disc setting ([Multi-disc albums](Multi-disc-albums)), and data and network behaviour ([What is saved where](Whats-saved-where), [Privacy and security](Privacy-and-security)). Link to them from each affected action, and preserve operation-specific exceptions and limits.
+- **Unreleased changes.** Use [Upcoming changes](Upcoming-changes) only for confirmed user-facing changes on `main` that are not in the latest release. It is an archive while empty and stays out of primary navigation. Local experimental branches are not released functionality.
+- **Addresses.** Preserve old page URLs and heading anchors when moving or renaming sections. Leave a short section with the old heading, or an `<a id>` alias, that points to the new location. Check all pages, fragments, assets and external links after editing.
+- **Screenshots.** Label the interface version and capture context, use useful alt text and preserve licence attribution. Use one stable snapshot for a before and after demonstration; otherwise identify unrelated count changes. Never recapture personal account details just for documentation.
+- **At release time.** Update the pinned version links in the README, Home and the footer, and recheck OS and CPU requirements, Premium-dependent controls, Settings labels and the PDF manual note. The download table in [Getting started](Getting-started) uses the latest release, so it does not need a version change.
 
-The [0.80.0 repository maintenance policy](https://github.com/cyberdeliaAI/tagcast/blob/v0.80.0/docs/documentation.md) remains the source/project convention. This review changes only the Wiki. The full pre-Wiki guide remains in the [0.60.0 README](https://github.com/cyberdeliaAI/tagcast/blob/v0.60.0/README.md).
+The [0.80.0 repository maintenance policy](https://github.com/cyberdeliaAI/tagcast/blob/v0.80.0/docs/documentation.md) remains the source/project convention, and [documentation maintenance](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/documentation.md) in the repository covers the README and checks. The full pre-Wiki guide remains in the [0.60.0 README](https://github.com/cyberdeliaAI/tagcast/blob/v0.60.0/README.md).
 
 ## Media and press
 
@@ -83,7 +84,7 @@ preview. [Download all media as a ZIP](https://github.com/cyberdeliaAI/tagcast/r
 
 ## Development credits
 
-Developed by Cyberdelia, with AI-assisted development using Claude (Anthropic) and ChatGPT / Codex (OpenAI).
+Developed by Cyberdelia, with AI-assisted development using Claude (Anthropic), ChatGPT / Codex (OpenAI) and Mistral (Mistral AI).
 
 ## License
 
@@ -91,4 +92,4 @@ Developed by Cyberdelia, with AI-assisted development using Claude (Anthropic) a
 
 ### Existing bookmarks
 
-The former combined guides remain as navigation pages so older links still work: [Editing metadata and artwork](Editing-metadata-and-artwork), [Ratings, favourites and playlists](Ratings-favourites-and-playlists), and [Cleanup and duplicates](Cleanup-and-duplicates). The [former Upcoming changes page](Upcoming-changes) retains its historical section links; it does not announce an unreleased feature.
+Older page addresses keep working. The former combined guides remain as short navigation pages: [Editing metadata and artwork](Editing-metadata-and-artwork), [Ratings, favourites and playlists](Ratings-favourites-and-playlists) and [Cleanup and duplicates](Cleanup-and-duplicates). [Upcoming changes](Upcoming-changes) is an archive of historical section links. It does not announce an unreleased feature.
