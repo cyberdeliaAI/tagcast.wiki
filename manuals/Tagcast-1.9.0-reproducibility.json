@@ -1,0 +1,32 @@
+{
+  "independent_builds": [
+    {
+      "pdf": "0704b3ae09734689bceee3e67cf56044ceac7b508e4fd56f6f5def51c96a30d4",
+      "manifest": "bf151696e8fabc436c76f15c6be79da6b903172558c2e0fb1f4ff5bd4cd9be6c"
+    },
+    {
+      "pdf": "0704b3ae09734689bceee3e67cf56044ceac7b508e4fd56f6f5def51c96a30d4",
+      "manifest": "bf151696e8fabc436c76f15c6be79da6b903172558c2e0fb1f4ff5bd4cd9be6c"
+    }
+  ],
+  "network_disabled": true,
+  "changed_environment": [
+    "working directory",
+    "PYTHONHASHSEED",
+    "TZ",
+    "SOURCE_DATE_EPOCH"
+  ],
+  "validation": {
+    "edition": "1.9.0",
+    "pages": 56,
+    "bookmarks": 55,
+    "internal_links": 108,
+    "external_links": 119,
+    "image_placements": 47,
+    "source_content_checked": true,
+    "pdf_sha256": "0704b3ae09734689bceee3e67cf56044ceac7b508e4fd56f6f5def51c96a30d4",
+    "pages_rendered": true,
+    "visual_baseline": "tests/reference/1.9.0/layout.json.gz",
+    "errors": []
+  }
+}

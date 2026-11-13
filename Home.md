@@ -75,7 +75,7 @@ Optional features, imports and exports.
 
 - [Troubleshooting](Troubleshooting) · [What is saved where](Whats-saved-where) · [Privacy and security](Privacy-and-security)
 - [Settings and help](Settings-and-help): every setting, the Help menu and keyboard use
-- [Illustrated PDF manual](PDF-manual): offline, English, describes 1.7.0
+- [Illustrated PDF manual](PDF-manual): offline, English, 56 pages, describes 1.9.0
 - [Screenshots](Screenshots) and [Screenshot history](Screenshot-history)
 - [Release history](Release-history): what each version added
 - [Development](Development): architecture, tests, documentation maintenance, media kit and licence

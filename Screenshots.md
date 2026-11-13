@@ -89,7 +89,7 @@ Fourteen maintainer captures, preserved without cropping or retouching. Select a
 
 </details>
 
-[Source filenames and original captures](https://github.com/cyberdeliaAI/tagcast/tree/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0). These images can also be used for the next illustrated manual; existing PDF editions remain unchanged.
+[Source filenames and original captures](https://github.com/cyberdeliaAI/tagcast/tree/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0). Selected captures appear in the [1.9.0 illustrated manual](PDF-manual). Earlier PDF editions remain unchanged.
 
 ## Amber Midnight in 1.8.0, 13 November 2026
 

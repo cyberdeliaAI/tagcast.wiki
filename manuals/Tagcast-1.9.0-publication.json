@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "application": "Tagcast",
+  "application_version": "1.9.0",
+  "document_revision": 1,
+  "language": "en",
+  "document_date": "2026-11-13",
+  "pdf": {
+    "bytes": 22754811,
+    "file": "Tagcast-1.9.0-User-Manual.pdf",
+    "sha256": "0704b3ae09734689bceee3e67cf56044ceac7b508e4fd56f6f5def51c96a30d4"
+  },
+  "release_commit": "440199a359fd2df2fd615e3222fb36afbc13427c",
+  "wiki_text_commit": "095b8c1f1189a4cb5237d3d3cd9089924a8caefa",
+  "manual_repository": "https://github.com/cyberdeliaAI/tagcast-manual",
+  "manual_base_commit": "f67c8d061bd1f3b12a3e3512141159e623b2432e",
+  "manual_source_state": "1.9.0 source changes are uncommitted in the supplied worktree; they were not modified or committed by this publication.",
+  "source_manifest_sha256": "bf151696e8fabc436c76f15c6be79da6b903172558c2e0fb1f4ff5bd4cd9be6c",
+  "publication_scope": "Publish the maintainer-supplied PDF unchanged; retain older manuals and application release assets.",
+  "validation": {
+    "edition": "1.9.0",
+    "pages": 56,
+    "bookmarks": 55,
+    "internal_links": 108,
+    "external_links": 119,
+    "image_placements": 47,
+    "source_content_checked": true,
+    "pdf_sha256": "0704b3ae09734689bceee3e67cf56044ceac7b508e4fd56f6f5def51c96a30d4",
+    "pages_rendered": true,
+    "visual_baseline": "tests/reference/1.9.0/layout.json.gz",
+    "errors": []
+  },
+  "local_reproducibility": "The supplied report records two identical independent offline builds; publication independently revalidated this exact PDF and all 201 source input hashes."
+}

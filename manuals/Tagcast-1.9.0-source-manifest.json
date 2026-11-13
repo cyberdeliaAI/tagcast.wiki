@@ -1,0 +1,600 @@
+{
+  "bookmarks": {
+    "1001-albums-and-local-matching": 15,
+    "a-narrow-window": 16,
+    "about-this-edition": 56,
+    "choose-the-right-view": 10,
+    "close-and-restart-safely": 8,
+    "compare-artwork-and-artist-images": 35,
+    "compare-track-lists": 32,
+    "connect-your-account": 6,
+    "contents": 2,
+    "continuous-scroll-and-random-order": 13,
+    "download-album-copies": 46,
+    "download-and-install-updates": 5,
+    "download-sources-and-file-integrity": 47,
+    "duplicate-copies-and-trash": 42,
+    "edit-album-information": 31,
+    "eight-music-visualizations": 22,
+    "expanded-now-playing-and-cd-view": 19,
+    "experimental-gapless-playback": 21,
+    "export-metadata-and-keep-records": 52,
+    "favourites-and-native-ratings": 30,
+    "find-edit-or-import-saved-lyrics": 38,
+    "find-your-way-around": 9,
+    "first-setup": 7,
+    "follow-a-checked-save": 36,
+    "import-a-playlist": 27,
+    "install-and-update": 4,
+    "keep-import-progress-and-review-order": 28,
+    "keyboard-limits-and-terminology": 55,
+    "language-and-sidebar": 48,
+    "lyrics-that-follow-the-music": 37,
+    "merge-album-fragments": 43,
+    "mini-player-sound-and-quality": 20,
+    "overview-and-discovery": 11,
+    "play-music-and-manage-the-queue": 17,
+    "playback-preferences": 49,
+    "playlist-and-details": 18,
+    "playlist-positions-and-uncertain-results": 29,
+    "playlists-and-folders": 26,
+    "read-an-album-page": 12,
+    "reconcile-album-and-track-years": 41,
+    "recover-from-an-audio-interruption": 24,
+    "review-linked-lyrics-separately": 39,
+    "review-metadata-cleanup": 40,
+    "review-save-and-confirm": 34,
+    "settings-reference": 51,
+    "split-an-album-deliberately": 44,
+    "storage-privacy-and-safe-recovery": 53,
+    "tags-ratings-and-favourites": 25,
+    "themes-and-custom-colours": 50,
+    "tracks-credits-and-compilations": 33,
+    "troubleshooting": 54,
+    "upload-local-music": 45,
+    "use-the-cache-and-refresh-deliberately": 14,
+    "visualization-controls-and-rotation": 23,
+    "your-first-session": 3
+  },
+  "edition": {
+    "app_version": "1.9.0",
+    "contents_lead": "Start with the first session, or jump directly to a task. Every entry below is clickable.",
+    "contents_note": {
+      "text": "Text describes version 1.9.0. Captions identify earlier interfaces and illustrative version numbers. Counts and metadata belong to the pictured library. Screenshots show examples, not additional compatibility tests.",
+      "title": "Read screenshots as examples"
+    },
+    "cover": {
+      "asset": "shot-cc5327a449a2592c",
+      "caption": "Now playing with lyrics, queue and the same shared playback controls.",
+      "date": "Documentation snapshot  /  13 November 2026",
+      "description": "Practical instructions, screenshots and safe saving workflows.",
+      "edition": "Version 1.9.0  /  English edition",
+      "image_y_offset": -12,
+      "kicker": "YOUR COLLECTION. YOUR CHOICES.",
+      "strapline": "Browse \u00b7 Listen \u00b7 Organise \u00b7 Edit",
+      "title": "The illustrated user manual"
+    },
+    "document_date": "2026-11-13",
+    "document_revision": 1,
+    "documentation_commit": "440199a359fd2df2fd615e3222fb36afbc13427c",
+    "filename": "Tagcast-1.9.0-User-Manual.pdf",
+    "language": "en",
+    "release_commit": "440199a359fd2df2fd615e3222fb36afbc13427c",
+    "subject": "Browsing, playback, metadata, lyrics and library organisation",
+    "title": "Tagcast 1.9.0 - Illustrated User Manual",
+    "wiki_commit": "095b8c1f1189a4cb5237d3d3cd9089924a8caefa"
+  },
+  "image_uses": [
+    {
+      "asset": "shot-f9e0d2815bffe547",
+      "crop": null,
+      "id": "figure-102",
+      "original_sha256": "f9e0d2815bffe547f5474146a7884edf863db4bc955fd39fc8a5514222d8357f"
+    },
+    {
+      "asset": "shot-049aafcc2b4472a1",
+      "crop": null,
+      "id": "figure-001",
+      "original_sha256": "049aafcc2b4472a1212770b37d63f5fc92f56861e1e9d30acddc93bab6631be9"
+    },
+    {
+      "asset": "shot-92a88f4c7179ef3b",
+      "crop": null,
+      "id": "figure-101",
+      "original_sha256": "92a88f4c7179ef3bc727b3743ada80314008989aa835ae74f8525895b274d35d"
+    },
+    {
+      "asset": "shot-004a2b83e252b6a5",
+      "crop": null,
+      "id": "figure-002",
+      "original_sha256": "004a2b83e252b6a56a626f75007781296ee438511c16ebe2e3a3b810bc45e369"
+    },
+    {
+      "asset": "shot-b7e1072c5e9da394",
+      "crop": null,
+      "id": "figure-003",
+      "original_sha256": "b7e1072c5e9da3949dcde4f94740a73eca976d64907f8e26aa0920aa8d546400"
+    },
+    {
+      "asset": "shot-c39210c08c0fbd2f",
+      "crop": null,
+      "id": "figure-027",
+      "original_sha256": "c39210c08c0fbd2f568303403433d95535eecd5c27cbb7d1c7d4d4c5b8e18bb7"
+    },
+    {
+      "asset": "shot-14c9c453f9218c8c",
+      "crop": null,
+      "id": "figure-028",
+      "original_sha256": "14c9c453f9218c8cf6189fbd69247c33e2823a4612e539fcb0da219d398aff73"
+    },
+    {
+      "asset": "shot-18e252fe0fd02ac2",
+      "crop": null,
+      "id": "figure-029",
+      "original_sha256": "18e252fe0fd02ac232d473a4c54c4bf85b2d08cd39b828b07db948c9c73a931a"
+    },
+    {
+      "asset": "shot-c09a7f4ebea90b57",
+      "crop": null,
+      "id": "figure-030",
+      "original_sha256": "c09a7f4ebea90b57ff3283d627abce7d6ea26c49dcf719cf688ff9a1325b16a8"
+    },
+    {
+      "asset": "shot-4fcbdb84239ffad7",
+      "crop": null,
+      "id": "figure-031",
+      "original_sha256": "4fcbdb84239ffad78021ea70d47849f3ee8995ab332c7fb915184adcdf0b1f22"
+    },
+    {
+      "asset": "shot-cc5327a449a2592c",
+      "crop": null,
+      "id": "figure-024",
+      "original_sha256": "cc5327a449a2592c04c4a6348cff79e2fd90ce6b5646c79ff5349717291a825f"
+    },
+    {
+      "asset": "shot-eb2c5802a99b1f4c",
+      "crop": null,
+      "id": "figure-025",
+      "original_sha256": "eb2c5802a99b1f4ce2f86650e29689da17eb62fa10ce13d4b2932a88fcdd72ef"
+    },
+    {
+      "asset": "shot-f74f62edf3a5f3a9",
+      "crop": null,
+      "id": "figure-005",
+      "original_sha256": "f74f62edf3a5f3a918a16dbf028397c0d4b8aa4e4b149be89623775f064e2ff7"
+    },
+    {
+      "asset": "shot-c8b1ea49e7a73ba4",
+      "crop": null,
+      "id": "figure-032",
+      "original_sha256": "c8b1ea49e7a73ba4b8aca1f4e336fa0e227963511b8cca939a6bddad5dfde198"
+    },
+    {
+      "asset": "shot-45ed3429f0c33c1e",
+      "crop": null,
+      "id": "figure-033",
+      "original_sha256": "45ed3429f0c33c1efad0424a10f96d8f00180574429c6e229a6e83ddfb2e6b7c"
+    },
+    {
+      "asset": "shot-d9e7021bf3b8fd78",
+      "crop": null,
+      "id": "figure-034",
+      "original_sha256": "d9e7021bf3b8fd781a7b2a958a3be05c71a27f859c291e874f7dd0f78b660252"
+    },
+    {
+      "asset": "shot-7be24295e18243ec",
+      "crop": null,
+      "id": "figure-035",
+      "original_sha256": "7be24295e18243ec809b308beebf3f850dcdc638a845b49e786c178f7fb08c89"
+    },
+    {
+      "asset": "shot-74f852a45fe829b3",
+      "crop": null,
+      "id": "figure-036",
+      "original_sha256": "74f852a45fe829b370486c652860e3b98b1984fc37a438e2a5436ec09c64919c"
+    },
+    {
+      "asset": "shot-a9e1d715b89aea8d",
+      "crop": null,
+      "id": "figure-037",
+      "original_sha256": "a9e1d715b89aea8da1c88f3604492ab6991f0a5308e9916e3331256ba8a4f9b6"
+    },
+    {
+      "asset": "shot-6ebfd09895b9ebf1",
+      "crop": null,
+      "id": "figure-038",
+      "original_sha256": "6ebfd09895b9ebf1f2f1982340eb7a172a125aeed516213d222c8c977e1b9535"
+    },
+    {
+      "asset": "shot-d0f0560662cf4145",
+      "crop": null,
+      "id": "figure-039",
+      "original_sha256": "d0f0560662cf41456029a800c12bc7ffa8ad0a77a961785a83a5a1a254e78ae7"
+    },
+    {
+      "asset": "shot-922eb860c1077c87",
+      "crop": null,
+      "id": "figure-006",
+      "original_sha256": "922eb860c1077c87e7a8e943ee53c63c981d00b8126adbe4dcc2a8c0c966fb4e"
+    },
+    {
+      "asset": "shot-b7a6c1a6c1a0cd5d",
+      "crop": null,
+      "id": "figure-007",
+      "original_sha256": "b7a6c1a6c1a0cd5dc7146eb61167d44b9dc09277d8895e544443651dedaa01f1"
+    },
+    {
+      "asset": "shot-00d10a65a8b54f27",
+      "crop": null,
+      "id": "figure-008",
+      "original_sha256": "00d10a65a8b54f27175ce944dfb5ad7482099039471cc6a23f37de3c767f3a01"
+    },
+    {
+      "asset": "shot-12ff82458113edaf",
+      "crop": null,
+      "id": "figure-009",
+      "original_sha256": "12ff82458113edaf0877fa49cf9b7caeba05c80f3fba7ee953b6a0a204313b41"
+    },
+    {
+      "asset": "shot-1ca70493c2c74b49",
+      "crop": null,
+      "id": "figure-044",
+      "original_sha256": "1ca70493c2c74b4961c0f458c94bf2c4ff317a7ce5bc7862e41c186d15bff8c4"
+    },
+    {
+      "asset": "shot-edc6611c13afab74",
+      "crop": null,
+      "id": "figure-046",
+      "original_sha256": "edc6611c13afab745577658180fd559e35cb0f1734c95aea6c7d56f2c8baa405"
+    },
+    {
+      "asset": "shot-28899997d95e1a69",
+      "crop": null,
+      "id": "figure-010",
+      "original_sha256": "28899997d95e1a6979bc1c3c9c44f5fa2b3f1684c3c2c08222c14f12abec7c37"
+    },
+    {
+      "asset": "shot-30f14c140af1c957",
+      "crop": null,
+      "id": "figure-011",
+      "original_sha256": "30f14c140af1c957ab4a9c089314ecf5d44e2d11b8dab9a78eb6e7bce61f3656"
+    },
+    {
+      "asset": "shot-6aed833d144eca09",
+      "crop": null,
+      "id": "figure-012",
+      "original_sha256": "6aed833d144eca0970b8f1a68ab24f9ebf7005463167ee4a0709bc68eebef558"
+    },
+    {
+      "asset": "shot-c425be414c7cdefc",
+      "crop": null,
+      "id": "figure-013",
+      "original_sha256": "c425be414c7cdefcdf270f8618691fe93c443d3482070ce8bc15f5375fc4230d"
+    },
+    {
+      "asset": "shot-ea56e214882e50f7",
+      "crop": null,
+      "id": "figure-040",
+      "original_sha256": "ea56e214882e50f7a76c2dc42c59bd75d24b2d0b6ac64644e92da443d1d34967"
+    },
+    {
+      "asset": "shot-935f51ac5ddb4bb2",
+      "crop": null,
+      "id": "figure-041",
+      "original_sha256": "935f51ac5ddb4bb26f83ed681b478ce211448ab643c0b65a4ea0ef6aa0b22cb6"
+    },
+    {
+      "asset": "shot-cc5327a449a2592c",
+      "crop": null,
+      "id": "figure-026",
+      "original_sha256": "cc5327a449a2592c04c4a6348cff79e2fd90ce6b5646c79ff5349717291a825f"
+    },
+    {
+      "asset": "shot-dd6a7f880aadba60",
+      "crop": null,
+      "id": "figure-015",
+      "original_sha256": "dd6a7f880aadba601d9e9aa286123da22793c8490dd17673a1e1315f43582fdd"
+    },
+    {
+      "asset": "shot-e2db50ce9d3ff4b5",
+      "crop": null,
+      "id": "figure-042",
+      "original_sha256": "e2db50ce9d3ff4b5812594c7b457de4fb4e6be7855292631c1f9bf138a360416"
+    },
+    {
+      "asset": "shot-3ff4bc7fe01f1b43",
+      "crop": [
+        0.11,
+        0.06,
+        0.91,
+        0.95
+      ],
+      "id": "figure-016",
+      "original_sha256": "3ff4bc7fe01f1b43d7f7db201ca4b934b723f28715e2131be22a5c4c14f184f4"
+    },
+    {
+      "asset": "shot-4beb87f804c20fec",
+      "crop": [
+        0.1,
+        0.05,
+        0.89,
+        0.955
+      ],
+      "id": "figure-017",
+      "original_sha256": "4beb87f804c20fecb37b23e8d5f56563ca68bb83caf3ee9cafec0e6591c84f62"
+    },
+    {
+      "asset": "shot-53380e335d8db62d",
+      "crop": [
+        0.17,
+        0.19,
+        0.98,
+        0.93
+      ],
+      "id": "figure-018",
+      "original_sha256": "53380e335d8db62d6df712d5b2fc1f9b72453d912b6052e8ab53939861472a45"
+    },
+    {
+      "asset": "shot-733fdb16204399c8",
+      "crop": null,
+      "id": "figure-019",
+      "original_sha256": "733fdb16204399c8c2de33c54f2bb575295f5a703b820dadf1a042a8de489f54"
+    },
+    {
+      "asset": "shot-ef0ed24bf1888e47",
+      "crop": null,
+      "id": "figure-043",
+      "original_sha256": "ef0ed24bf1888e472daa245626920035b30d6ac9b94225a6f67c11f83e49ccbe"
+    },
+    {
+      "asset": "shot-6bc242429938b5dd",
+      "crop": null,
+      "id": "figure-020",
+      "original_sha256": "6bc242429938b5dd090196dd5ac0251c235b7a64864041a614e08de9d7edd3a0"
+    },
+    {
+      "asset": "shot-244bb021650e39c1",
+      "crop": null,
+      "id": "figure-045",
+      "original_sha256": "244bb021650e39c12f54ebb3a44d4f5725917cb0303400b7c10c3d5a3aa280c2"
+    },
+    {
+      "asset": "shot-71837cadebf83389",
+      "crop": null,
+      "id": "figure-021",
+      "original_sha256": "71837cadebf83389d98f500bb7401fae75caa97ebd4fe459a448b5c899aeb1bd"
+    },
+    {
+      "asset": "shot-85f963f9384dfe3b",
+      "crop": null,
+      "id": "figure-022",
+      "original_sha256": "85f963f9384dfe3b4f921212f550d25e8993a29405c2295e080e4442281cf38d"
+    },
+    {
+      "asset": "shot-143e7984c6362e9f",
+      "crop": null,
+      "id": "figure-023",
+      "original_sha256": "143e7984c6362e9fb1cb747e6c34d99c6f9c5b1b76606a97094cb10aa2f4bee2"
+    }
+  ],
+  "inputs": {
+    ".python-version": "f50159fad3f4319868eb38717b91d55843c41e9803014c8de05e116a6d0bcfdc",
+    "LICENSE": "af0c9c631529e8944099309d865a7c9980902f52614382029658fd4f471fc85c",
+    "assets/attribution/1001-album-notes-LICENSE.txt": "b98fa62e836437de878ef489cea52aef6d68539e632f9de194771eafbecc0bef",
+    "assets/attribution/1001-background-LICENSE.txt": "22ca70b09d12ef756064431e781fc3f66411d1bae7540f53372aef7d509b29ac",
+    "assets/attribution/2026-10-22/inventory.txt": "4577f454c54c718520ad049bc620b671c49e9b87368cb98fef6b098f9f20c163",
+    "assets/attribution/2026-10-27-album-merge/inventory.txt": "1840d4ba057efe0ce5cf7ac08491fc3e369ac0b95c0b829047432106b009fd81",
+    "assets/attribution/2026-11-07-album-split/inventory.txt": "3d174dad9cc79a78ed34b0e8bb158d93e636b7fcbe431c4e9df35701e93d006a",
+    "assets/attribution/2026-11-11-guide/inventory.txt": "2924bbcdb0c6b248ab0e33800e5f8d71cbe86a2d8148efa5b51eacb1521e0cbc",
+    "assets/attribution/2026-11-11-interface/inventory.txt": "fdf8885479c40cd5998508f06be3c511dfce48520fb900681d3b91d757531a55",
+    "assets/attribution/2026-11-11-manual/inventory.txt": "8c8b88acfb9531ed7e21d5b3e5390904006b8346e4a2415d0254acc9991447a7",
+    "assets/attribution/2026-11-11-visualizations/inventory.txt": "bb0563c13fd439db7d752159147c93cd63bfa58fec29d98bbcaeec6b46416777",
+    "assets/attribution/2026-11-13-1.9.0.json": "34239097fa380fb0fd18d170c32337ab3c4ac65d5d710bc855b80a7257827ddb",
+    "assets/attribution/README.md": "24342b6e5b09b83b94e189965da370d9c1f1f54e5567e9c4db4914f11a30583b",
+    "assets/attribution/themes-ATTRIBUTION.txt": "4a1b5baf4b900e38638bb21239af3f764cee03027d1f887bda693b08c212a4f3",
+    "assets/fonts/LiberationSans-Bold.ttf": "361c61b82d575c5c35fd9157fda8b0194bcfcd0d88ea8521a4fb5dd53d33dddc",
+    "assets/fonts/LiberationSans-BoldItalic.ttf": "a224075ac17495ad0a3af3bc0a419ac0704a8b3fd1095456201fb9b095fc281d",
+    "assets/fonts/LiberationSans-Italic.ttf": "832b4406dbef23628800d3aaad21048534ac84d7e3ad955be83b8172ed8ef512",
+    "assets/fonts/LiberationSans-Regular.ttf": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f",
+    "assets/fonts/OFL.txt": "93fed46019c38bbe566b479d22148e2e8a1e85ada614accb0211c37b2c61c19b",
+    "assets/screenshots/2026-10-22/cleanup-genre-labels.png": "3ff4bc7fe01f1b43d7f7db201ca4b934b723f28715e2131be22a5c4c14f184f4",
+    "assets/screenshots/2026-10-27-album-merge/destination-album.png": "733fdb16204399c8c2de33c54f2bb575295f5a703b820dadf1a042a8de489f54",
+    "assets/screenshots/2026-10-28-year-review/year-comparison.png": "4beb87f804c20fecb37b23e8d5f56563ca68bb83caf3ee9cafec0e6591c84f62",
+    "assets/screenshots/2026-11-07-album-split/split-selection.png": "ef0ed24bf1888e472daa245626920035b30d6ac9b94225a6f67c11f83e49ccbe",
+    "assets/screenshots/2026-11-11-guide/album-cover-review.png": "c425be414c7cdefcdf270f8618691fe93c443d3482070ce8bc15f5375fc4230d",
+    "assets/screenshots/2026-11-11-guide/download-review.png": "244bb021650e39c12f54ebb3a44d4f5725917cb0303400b7c10c3d5a3aa280c2",
+    "assets/screenshots/2026-11-11-guide/editor-tracks.png": "30f14c140af1c957ab4a9c089314ecf5d44e2d11b8dab9a78eb6e7bce61f3656",
+    "assets/screenshots/2026-11-11-guide/favourites-light.png": "edc6611c13afab745577658180fd559e35cb0f1734c95aea6c7d56f2c8baa405",
+    "assets/screenshots/2026-11-11-guide/lyrics-import-matching.png": "dd6a7f880aadba601d9e9aa286123da22793c8490dd17673a1e1315f43582fdd",
+    "assets/screenshots/2026-11-11-guide/lyrics-import-review.png": "e2db50ce9d3ff4b5812594c7b457de4fb4e6be7855292631c1f9bf138a360416",
+    "assets/screenshots/2026-11-11-guide/mini-player.png": "f74f62edf3a5f3a918a16dbf028397c0d4b8aa4e4b149be89623775f064e2ff7",
+    "assets/screenshots/2026-11-11-guide/overview-redacted.png": "14c9c453f9218c8cf6189fbd69247c33e2823a4612e539fcb0da219d398aff73",
+    "assets/screenshots/2026-11-11-guide/playlist-details.png": "b7a6c1a6c1a0cd5dc7146eb61167d44b9dc09277d8895e544443651dedaa01f1",
+    "assets/screenshots/2026-11-11-guide/playlist-import-choose.png": "12ff82458113edaf0877fa49cf9b7caeba05c80f3fba7ee953b6a0a204313b41",
+    "assets/screenshots/2026-11-11-guide/playlist-import-columns.png": "00d10a65a8b54f27175ce944dfb5ad7482099039471cc6a23f37de3c767f3a01",
+    "assets/screenshots/2026-11-11-guide/playlist-order.png": "1ca70493c2c74b4961c0f458c94bf2c4ff317a7ce5bc7862e41c186d15bff8c4",
+    "assets/screenshots/2026-11-11-guide/settings-appearance.png": "88f0b1c7c522486f2afaa9fb238656cafc737233b4a958e8d2984d44b266a831",
+    "assets/screenshots/2026-11-11-guide/settings-interface.png": "71837cadebf83389d98f500bb7401fae75caa97ebd4fe459a448b5c899aeb1bd",
+    "assets/screenshots/2026-11-11-guide/settings-playback.png": "85f963f9384dfe3b4f921212f550d25e8993a29405c2295e080e4442281cf38d",
+    "assets/screenshots/2026-11-11-guide/upload-review.png": "6bc242429938b5dd090196dd5ac0251c235b7a64864041a614e08de9d7edd3a0",
+    "assets/screenshots/2026-11-11-interface/album-full-house.png": "e2ed73c70bfd6f58dd49a71e3e9e1d95c363f60eacd692da67c22a4ec7972a32",
+    "assets/screenshots/2026-11-11-interface/albums-continuous-random.png": "12b011a6f463f740da4204595eb00090114af52281129febabc8f4c9dc540145",
+    "assets/screenshots/2026-11-11-interface/editor-album.png": "28899997d95e1a6979bc1c3c9c44f5fa2b3f1684c3c2c08222c14f12abec7c37",
+    "assets/screenshots/2026-11-11-interface/fullscreen-cd-lyrics.png": "eb2c5802a99b1f4ce2f86650e29689da17eb62fa10ce13d4b2932a88fcdd72ef",
+    "assets/screenshots/2026-11-11-interface/fullscreen-cover-lyrics.png": "27dd9b64a7866141acd2fbb7f1c26d0c08573e65d6de1cf46c75e58a46a0874e",
+    "assets/screenshots/2026-11-11-interface/now-playing-lyrics-queue.png": "62f3f7d4fcfcd99dee5461e9087e81be68e9c023c6b2c25a71e35c34557dd6c3",
+    "assets/screenshots/2026-11-11-manual/1001-manual-match.png": "2eb670cded16d25e9873fef23c897e5ebd53811ae8d5c79d98e9f0a64db237e5",
+    "assets/screenshots/2026-11-11-manual/1001-not-found.png": "27f75d869d126e5e71352c8093cde0e72974eaa3243e70b89803ce6246e30299",
+    "assets/screenshots/2026-11-11-manual/album-mobile.png": "4fcbdb84239ffad78021ea70d47849f3ee8995ab332c7fb915184adcdf0b1f22",
+    "assets/screenshots/2026-11-11-manual/artwork-saving.png": "4c147e15841e3629602d96b0a8c2ca38cedf60b93088f0b63e44fafd79939170",
+    "assets/screenshots/2026-11-11-manual/composer-confirmed.png": "ea56e214882e50f7a76c2dc42c59bd75d24b2d0b6ac64644e92da443d1d34967",
+    "assets/screenshots/2026-11-11-manual/composer-review.png": "6aed833d144eca0970b8f1a68ab24f9ebf7005463167ee4a0709bc68eebef558",
+    "assets/screenshots/2026-11-11-manual/connect-ibroadcast.png": "049aafcc2b4472a1212770b37d63f5fc92f56861e1e9d30acddc93bab6631be9",
+    "assets/screenshots/2026-11-11-manual/tag-manager.png": "922eb860c1077c87e7a8e943ee53c63c981d00b8126adbe4dcc2a8c0c966fb4e",
+    "assets/screenshots/2026-11-11-visualizations/led-spectrum.png": "7be24295e18243ec809b308beebf3f850dcdc638a845b49e786c178f7fb08c89",
+    "assets/screenshots/2026-11-11-visualizations/milkdrop-aurora.png": "c8b1ea49e7a73ba4b8aca1f4e336fa0e227963511b8cca939a6bddad5dfde198",
+    "assets/screenshots/2026-11-11-visualizations/milkdrop-orbit.png": "45ed3429f0c33c1efad0424a10f96d8f00180574429c6e229a6e83ddfb2e6b7c",
+    "assets/screenshots/2026-11-11-visualizations/milkdrop-ribbons.png": "6e011d78801b82572e50a4c609ff6c61be9c86c2323c3d4ceba145c8039b12a8",
+    "assets/screenshots/2026-11-11-visualizations/neon-ring.png": "a9e1d715b89aea8da1c88f3604492ab6991f0a5308e9916e3331256ba8a4f9b6",
+    "assets/screenshots/2026-11-11-visualizations/oscilloscope.png": "74f852a45fe829b370486c652860e3b98b1984fc37a438e2a5436ec09c64919c",
+    "assets/screenshots/2026-11-11-visualizations/starfield.png": "6ebfd09895b9ebf1f2f1982340eb7a172a125aeed516213d222c8c977e1b9535",
+    "assets/screenshots/2026-11-11-visualizations/waterfall.png": "d0f0560662cf41456029a800c12bc7ffa8ad0a77a961785a83a5a1a254e78ae7",
+    "assets/screenshots/2026-11-13-1.9.0/1001-albums-link.png": "c09a7f4ebea90b57ff3283d627abce7d6ea26c49dcf719cf688ff9a1325b16a8",
+    "assets/screenshots/2026-11-13-1.9.0/1001-albums.png": "18e252fe0fd02ac232d473a4c54c4bf85b2d08cd39b828b07db948c9c73a931a",
+    "assets/screenshots/2026-11-13-1.9.0/album-artists.png": "004a2b83e252b6a56a626f75007781296ee438511c16ebe2e3a3b810bc45e369",
+    "assets/screenshots/2026-11-13-1.9.0/album-details.png": "b7e1072c5e9da3949dcde4f94740a73eca976d64907f8e26aa0920aa8d546400",
+    "assets/screenshots/2026-11-13-1.9.0/albums-list.png": "c39210c08c0fbd2f568303403433d95535eecd5c27cbb7d1c7d4d4c5b8e18bb7",
+    "assets/screenshots/2026-11-13-1.9.0/change-history.png": "935f51ac5ddb4bb26f83ed681b478ce211448ab643c0b65a4ea0ef6aa0b22cb6",
+    "assets/screenshots/2026-11-13-1.9.0/first-setup-playback.png": "92a88f4c7179ef3bc727b3743ada80314008989aa835ae74f8525895b274d35d",
+    "assets/screenshots/2026-11-13-1.9.0/milkdrop-ribbon.png": "d9e7021bf3b8fd781a7b2a958a3be05c71a27f859c291e874f7dd0f78b660252",
+    "assets/screenshots/2026-11-13-1.9.0/now-playing-lyrics.png": "cc5327a449a2592c04c4a6348cff79e2fd90ce6b5646c79ff5349717291a825f",
+    "assets/screenshots/2026-11-13-1.9.0/theme-menu.png": "143e7984c6362e9fb1cb747e6c34d99c6f9c5b1b76606a97094cb10aa2f4bee2",
+    "assets/screenshots/2026-11-13-1.9.0/update-dialog.png": "f9e0d2815bffe547f5474146a7884edf863db4bc955fd39fc8a5514222d8357f",
+    "assets/screenshots/duplicate-tracks-upload-suggestions.png": "53380e335d8db62d6df712d5b2fc1f9b72453d912b6052e8ab53939861472a45",
+    "content/editions/1.7.0/en/chapters.json": "55fd7a36cdc05e77225c621798d3b7daf76770e4e380aec8f353879d6be7afe8",
+    "content/editions/1.7.0/en/chapters/01-your-first-session.md": "5108fc044be8508d9637532b753244bb471aea2e0ec60684a23f2a2a8ef58d00",
+    "content/editions/1.7.0/en/chapters/02-install-and-update.md": "b96b994cec83eb45c6ebc4f0761e94d068aa6cb449b46b6d4a340f6b471f2bb3",
+    "content/editions/1.7.0/en/chapters/03-connect-your-account.md": "7d871a307f8859ebcd91e4300a96209583aecb63f943e71e068107cba9c92acb",
+    "content/editions/1.7.0/en/chapters/04-close-and-restart-safely.md": "21d87533f1a809c1bcb8673c85d18c986a5f182c261a7591e7a84d9d8f0470ec",
+    "content/editions/1.7.0/en/chapters/05-find-your-way-around.md": "f73aa5e7113ebdae23e4de70c37b76222d7c35a154d15680e77941587b90d580",
+    "content/editions/1.7.0/en/chapters/06-choose-the-right-view.md": "adce4765b6c1cebbe2344576a458fbfa00ea5478f41db77af0cacb3750d6310e",
+    "content/editions/1.7.0/en/chapters/07-overview-and-discovery.md": "72c24b9ebcec0d9d7c5ca858cdcaaa62db55e86c19692590db537ae4a6eb15a3",
+    "content/editions/1.7.0/en/chapters/08-read-an-album-page.md": "17f60e0a694e49f73c647f924bb39696b13a570864da86b3a680023fec1a987f",
+    "content/editions/1.7.0/en/chapters/09-continuous-scroll-and-random-order.md": "936c0fffdabb02c7f532c9feb6d73bd3cf91203606942ba21dc70007d928e16a",
+    "content/editions/1.7.0/en/chapters/10-use-the-cache-and-refresh-deliberately.md": "37c4e6e83c8fc71acc8fb29b83172eecbea4a9daa151d0707e3ff0ada18709a7",
+    "content/editions/1.7.0/en/chapters/11-1001-albums-and-local-matching.md": "b3e4b79cf90d35bbe75f7716f77688c1d168879ededea39e9986d21f7ab051bf",
+    "content/editions/1.7.0/en/chapters/12-a-narrow-window.md": "77eb4ba3dd83ced607056ea990e10bfcc8fb0de40406173a50e057b0ce31da0b",
+    "content/editions/1.7.0/en/chapters/13-play-music-and-manage-the-queue.md": "bd0038ec4cf0038d58620d535d81420e85416c3252e7bc2aa0f5273d63422b46",
+    "content/editions/1.7.0/en/chapters/14-expanded-now-playing-and-cd-view.md": "5433711348c59f219a9f161b2ad3f9674915d23014c5681a14af65120e51afe7",
+    "content/editions/1.7.0/en/chapters/15-mini-player-sound-and-quality.md": "01687109f472549810f3fc9f0e1e4469e87bf15e1a51d754d72307817c024e06",
+    "content/editions/1.7.0/en/chapters/16-experimental-gapless-playback.md": "f23246b3f3d27503be96378b64659e9433f4683762a552b0a104741869c3d08f",
+    "content/editions/1.7.0/en/chapters/17-eight-music-visualizations.md": "0670fd94ffefb1e734726b9f6b79f6a86c4e4e6df241d8f0d71e36b9da57f7aa",
+    "content/editions/1.7.0/en/chapters/18-visualization-controls-and-rotation.md": "c6d8179940d560d7968aed0e8c7d979997611137c6a9a118ca143960af2bbbe0",
+    "content/editions/1.7.0/en/chapters/19-recover-from-an-audio-interruption.md": "ed72db96a4741eee4eb40f2516232da258a60ef0f36cbcaf74e0afcf32b877ab",
+    "content/editions/1.7.0/en/chapters/20-tags-ratings-and-favourites.md": "44ff7abc85b690af84848b57fa0a5e0e38a38557a4a5d6c4b45bc55bc5fcd4c4",
+    "content/editions/1.7.0/en/chapters/21-playlists-and-folders.md": "e49a6ed969dd401174b014d70530e0657e28d0b99dda88c662b17d6cf69314b2",
+    "content/editions/1.7.0/en/chapters/22-import-a-playlist.md": "40015f8e07f96fb9b0bff463636351ed7aa9c40bec029756f64df09439e54d3b",
+    "content/editions/1.7.0/en/chapters/23-keep-import-progress-and-review-order.md": "735c97da50b9f87cff839d8c0dd391e101387cc1dfd238b8313d5764d0ffc981",
+    "content/editions/1.7.0/en/chapters/24-playlist-positions-and-uncertain-results.md": "daa926cf8ecc75bcda25397197b776bd64fd342f29a30134ebe12eb3612b4c0d",
+    "content/editions/1.7.0/en/chapters/25-favourites-and-native-ratings.md": "53166a9449f9b5c787073607566092f4f2511f36b61eab183eb68b66eee02754",
+    "content/editions/1.7.0/en/chapters/26-edit-album-information.md": "e16342ced82ec8dc838d224ce7a170ad44b185d99322561a11a70ba90ab1466e",
+    "content/editions/1.7.0/en/chapters/27-tracks-credits-and-compilations.md": "effb3ac96b8798efa18bf31b92de1b41e004ea56cf7fb9c8b8fdf4e0f0468e41",
+    "content/editions/1.7.0/en/chapters/28-review-save-and-confirm.md": "a8d351d9607c84a474928d2d7d4c99cb1606c5605ba1a29dccd368480c878408",
+    "content/editions/1.7.0/en/chapters/29-compare-artwork-and-artist-images.md": "ff0220c072f8081ed1086daf6d7d7ebbe023f7992528576b7f72db3c867c6cec",
+    "content/editions/1.7.0/en/chapters/30-follow-a-checked-save.md": "1844fee33ab8d7cd42c8c7e7de3c9165119f98bd329e6c8d85819f5b3a048449",
+    "content/editions/1.7.0/en/chapters/31-lyrics-that-follow-the-music.md": "a641bdadfafea30a4f26deac66344d5130d30e0422ae9967df1c66958196818e",
+    "content/editions/1.7.0/en/chapters/32-find-edit-or-import-saved-lyrics.md": "f29e0b51aaac193140b35c04aefac01f4e6e906e4019d9e73b27027ef52a10b3",
+    "content/editions/1.7.0/en/chapters/33-review-linked-lyrics-separately.md": "0d397a8c0e5eb1aa36ea8f02f1a6eb0cf8190d85ad9bf714695634ac1a26ca0e",
+    "content/editions/1.7.0/en/chapters/34-review-metadata-cleanup.md": "639fc9ae8f9a4bb1633232040e01afc557558c225223058300969fe60f675ee6",
+    "content/editions/1.7.0/en/chapters/35-reconcile-album-and-track-years.md": "28ace111adf90a26022ebfcc40bb4a3caf0bba89c54f7102d3008d2b1034186a",
+    "content/editions/1.7.0/en/chapters/36-duplicate-copies-and-trash.md": "b6070c4436b549b36fc8197ff78e32c23e0cc3e7eb9021cb98f4ca6ea766751e",
+    "content/editions/1.7.0/en/chapters/37-merge-album-fragments.md": "35522df4e07b4cbe143aa4345222744605f9b1c511206e612fedf9cd6a5aa134",
+    "content/editions/1.7.0/en/chapters/38-split-an-album-deliberately.md": "3cc43daf02aa4c3194e874132731b1291220e41d5fad229dffa8b5e14ac0bf05",
+    "content/editions/1.7.0/en/chapters/39-upload-local-music.md": "470498200d6d0f08e12a8217b15c0051a7f1a5a24288da5d75fe9fb8031a1074",
+    "content/editions/1.7.0/en/chapters/40-download-album-copies.md": "ee5198d8ca67e2171b748f442c2d8f9b9164688e281696f6b921af77701829ff",
+    "content/editions/1.7.0/en/chapters/41-download-sources-and-file-integrity.md": "bf70d39282243d202367c5e9712e0bb18f799ace531806980b1bd6008d3c0a83",
+    "content/editions/1.7.0/en/chapters/42-language-and-sidebar.md": "08387eddaddb0b969af19da3175cd929491fd731b9470ffedb63c7567b0aebeb",
+    "content/editions/1.7.0/en/chapters/43-playback-preferences.md": "18ae427e91339871cffffa78ca1d1c7e5c6cd8c8c17947426e62674dc1291c44",
+    "content/editions/1.7.0/en/chapters/44-themes-and-custom-colours.md": "4e1354bba1885fceae3a26a4afc4a5d907c2097868baf88de64a3b7b619f0b6e",
+    "content/editions/1.7.0/en/chapters/45-settings-reference.md": "c97ea06317daa976d333b7ee39ac7dd55931d49038c9b73310a33e97fd68970f",
+    "content/editions/1.7.0/en/chapters/46-export-metadata-and-keep-records.md": "075810873c154e1e80a033546d7869f9b1303b95c0fba91a358a3f500d1da6b5",
+    "content/editions/1.7.0/en/chapters/47-storage-privacy-and-safe-recovery.md": "afbec552f32210396fe0c0ec416318eee3e1b9ef65d02180167bd2dc1800025c",
+    "content/editions/1.7.0/en/chapters/48-troubleshooting.md": "a47f76b3363426c817eaa8b2a1d182de0517569c226f9e09625659de3a5e8fa7",
+    "content/editions/1.7.0/en/chapters/49-keyboard-limits-and-terminology.md": "408da626568bbc77958cb35ef24a654dbb7b48e7c0b455711ba96ef37ae76801",
+    "content/editions/1.7.0/en/chapters/50-about-this-edition.md": "96c351486d80c4614430c6ee021144fb438fcad3b70675474d4d64cbd8c5ba20",
+    "content/editions/1.7.0/en/edition.json": "7d2f01f1525e785f9569df1f160e60ba625bdd8b1bf6ea2e6dbf941ec05fe061",
+    "content/editions/1.9.0/en/chapters.json": "bee72a6415442298ae9e1043b299d47093b3be29f3aea944221c3c2e623e8ef1",
+    "content/editions/1.9.0/en/chapters/01-your-first-session.md": "e94e6a6658e4eb315c105d92f0b62ae507f5fd1b67128b7edd3216a2a2b93b7d",
+    "content/editions/1.9.0/en/chapters/02-install-and-update.md": "1ebb0bf2018cc4df8dacc5d945c9582d08076f92a52785fb42aadf92f51a95ac",
+    "content/editions/1.9.0/en/chapters/03-connect-your-account.md": "7d871a307f8859ebcd91e4300a96209583aecb63f943e71e068107cba9c92acb",
+    "content/editions/1.9.0/en/chapters/04-close-and-restart-safely.md": "2ae224d0d3a4b78974ddad349a81e30c00a799e8c29e30d65cdcaad47f235966",
+    "content/editions/1.9.0/en/chapters/05-find-your-way-around.md": "3db0607fc07092f08f255953633a8601c095894f0ed7c3ef5391ca8e3a6db5f5",
+    "content/editions/1.9.0/en/chapters/06-choose-the-right-view.md": "adce4765b6c1cebbe2344576a458fbfa00ea5478f41db77af0cacb3750d6310e",
+    "content/editions/1.9.0/en/chapters/07-overview-and-discovery.md": "d7e3764a27b2eeebb59393d17a949f702a1c4c35760b25e363ae3612d9df1e98",
+    "content/editions/1.9.0/en/chapters/08-read-an-album-page.md": "80f3c1039a31ebe1810530f2520602b991cd1c5384f46951208f7ee648ef08da",
+    "content/editions/1.9.0/en/chapters/09-continuous-scroll-and-random-order.md": "3a531b957b6f5f329497c2cc6efdd622906e4bcfc6c17b7cd30225fc5b41bc45",
+    "content/editions/1.9.0/en/chapters/10-use-the-cache-and-refresh-deliberately.md": "37c4e6e83c8fc71acc8fb29b83172eecbea4a9daa151d0707e3ff0ada18709a7",
+    "content/editions/1.9.0/en/chapters/11-1001-albums-and-local-matching.md": "a42e95c233c4fe9b43a2bf62fb0a110caaeb5fe062b4bb9da908e3b69d2a5c8b",
+    "content/editions/1.9.0/en/chapters/12-a-narrow-window.md": "77eb4ba3dd83ced607056ea990e10bfcc8fb0de40406173a50e057b0ce31da0b",
+    "content/editions/1.9.0/en/chapters/13-play-music-and-manage-the-queue.md": "399225dcd19a2d9d36bbe40fad2a915e7205a2976e52f7a64a5bc0404b25eb13",
+    "content/editions/1.9.0/en/chapters/14-expanded-now-playing-and-cd-view.md": "2977b94676ebe35c5042b38aed5997ed9683a53a7113b5ccc9e619202910b5c4",
+    "content/editions/1.9.0/en/chapters/15-mini-player-sound-and-quality.md": "99924a2c3cdd2b380d48da57fa4c2728f53642647c41f9e6cc04082602f71d78",
+    "content/editions/1.9.0/en/chapters/16-experimental-gapless-playback.md": "948ede9211b6c8a9d7870474d6de8fbb1227e146d1594d33234bcca3c8022c11",
+    "content/editions/1.9.0/en/chapters/17-eight-music-visualizations.md": "3e7fd3e9cb376a43cee3f8cc83a2110c0a6b4856c45ed6639a06384f6d40b59c",
+    "content/editions/1.9.0/en/chapters/18-visualization-controls-and-rotation.md": "52ad08015f166f00c742c9184a4da8c00898d05bed7cb4f553411435e4167f1f",
+    "content/editions/1.9.0/en/chapters/19-recover-from-an-audio-interruption.md": "ed72db96a4741eee4eb40f2516232da258a60ef0f36cbcaf74e0afcf32b877ab",
+    "content/editions/1.9.0/en/chapters/20-tags-ratings-and-favourites.md": "44ff7abc85b690af84848b57fa0a5e0e38a38557a4a5d6c4b45bc55bc5fcd4c4",
+    "content/editions/1.9.0/en/chapters/21-playlists-and-folders.md": "28a19f99b95d5341b90787ea04b12358b3c279b47392d445f25d66b5c035a9ea",
+    "content/editions/1.9.0/en/chapters/22-import-a-playlist.md": "40015f8e07f96fb9b0bff463636351ed7aa9c40bec029756f64df09439e54d3b",
+    "content/editions/1.9.0/en/chapters/23-keep-import-progress-and-review-order.md": "735c97da50b9f87cff839d8c0dd391e101387cc1dfd238b8313d5764d0ffc981",
+    "content/editions/1.9.0/en/chapters/24-playlist-positions-and-uncertain-results.md": "daa926cf8ecc75bcda25397197b776bd64fd342f29a30134ebe12eb3612b4c0d",
+    "content/editions/1.9.0/en/chapters/25-favourites-and-native-ratings.md": "53166a9449f9b5c787073607566092f4f2511f36b61eab183eb68b66eee02754",
+    "content/editions/1.9.0/en/chapters/26-edit-album-information.md": "567407fe1e5c9003bb4119564caeaf72b6828e3291dfa15c922a5ef551d3f376",
+    "content/editions/1.9.0/en/chapters/27-tracks-credits-and-compilations.md": "efa7da2953acc6c98486e8dfd7c130c2c134139bb50997b5422220e0879d8107",
+    "content/editions/1.9.0/en/chapters/28-review-save-and-confirm.md": "2092642d807d4f0fb09c041fff4ddfddc08caf08878c62daad5e9128a03ece6a",
+    "content/editions/1.9.0/en/chapters/29-compare-artwork-and-artist-images.md": "ff0220c072f8081ed1086daf6d7d7ebbe023f7992528576b7f72db3c867c6cec",
+    "content/editions/1.9.0/en/chapters/30-follow-a-checked-save.md": "f3bb6de10ec5040cf4eea72ef7c7b90e9795bc0b97e2b7dd8bdda174f29eca2b",
+    "content/editions/1.9.0/en/chapters/31-lyrics-that-follow-the-music.md": "a03e0e0c76f3ba23776cf487063707a70bd0c647f8c75a0834348d44f15f47dc",
+    "content/editions/1.9.0/en/chapters/32-find-edit-or-import-saved-lyrics.md": "5f6a2ff0ff26362b58889f33173bf78f8a5ad9ffd0f970dd9798ba7818c456e5",
+    "content/editions/1.9.0/en/chapters/33-review-linked-lyrics-separately.md": "0d397a8c0e5eb1aa36ea8f02f1a6eb0cf8190d85ad9bf714695634ac1a26ca0e",
+    "content/editions/1.9.0/en/chapters/34-review-metadata-cleanup.md": "639fc9ae8f9a4bb1633232040e01afc557558c225223058300969fe60f675ee6",
+    "content/editions/1.9.0/en/chapters/35-reconcile-album-and-track-years.md": "28ace111adf90a26022ebfcc40bb4a3caf0bba89c54f7102d3008d2b1034186a",
+    "content/editions/1.9.0/en/chapters/36-duplicate-copies-and-trash.md": "a80edc75f853bb4fe0d8433227db052f44bda6deca5ed02513d0f968deaf1748",
+    "content/editions/1.9.0/en/chapters/37-merge-album-fragments.md": "35522df4e07b4cbe143aa4345222744605f9b1c511206e612fedf9cd6a5aa134",
+    "content/editions/1.9.0/en/chapters/38-split-an-album-deliberately.md": "19fbfb94dab7406f6039a861d73f37bc9119c99dcf00f7abbd94bccf03bf39d1",
+    "content/editions/1.9.0/en/chapters/39-upload-local-music.md": "470498200d6d0f08e12a8217b15c0051a7f1a5a24288da5d75fe9fb8031a1074",
+    "content/editions/1.9.0/en/chapters/40-download-album-copies.md": "ee5198d8ca67e2171b748f442c2d8f9b9164688e281696f6b921af77701829ff",
+    "content/editions/1.9.0/en/chapters/41-download-sources-and-file-integrity.md": "bf70d39282243d202367c5e9712e0bb18f799ace531806980b1bd6008d3c0a83",
+    "content/editions/1.9.0/en/chapters/42-language-and-sidebar.md": "1417c7b050bdaa1b66473c9b3b38d5e7393d7503a3faca608b9f06cae2e7d909",
+    "content/editions/1.9.0/en/chapters/43-playback-preferences.md": "5cc69c3314d9d2ad7b14ec0edc5840121af886ee2afa1d5a2b37f596d60a6911",
+    "content/editions/1.9.0/en/chapters/44-themes-and-custom-colours.md": "2c4ec26aba9ef614128b1f4c1df988b63aed58ebc51cb8a7101cd4e725a9689c",
+    "content/editions/1.9.0/en/chapters/45-settings-reference.md": "9f3f8a0a425a16ee30e2347f560a08b726be67a7ab4673016bb4365b6e278e7c",
+    "content/editions/1.9.0/en/chapters/46-export-metadata-and-keep-records.md": "47c90c97367a2d6c17ccc1f429b703dfe8ad7561b904d645ec4a2777891b26cf",
+    "content/editions/1.9.0/en/chapters/47-storage-privacy-and-safe-recovery.md": "3972424f2e8916b654641412f06e4ee4097218d55ddf3cb5b52834174b963388",
+    "content/editions/1.9.0/en/chapters/48-troubleshooting.md": "df3a3dd7982b7ab15a9ef72a0608a34a8ca3fb9f1c329a5c9c5ea5ec2b161b1b",
+    "content/editions/1.9.0/en/chapters/49-keyboard-limits-and-terminology.md": "c6a81aae069a4453609cbd86f413c09afe28bab78f6c66d966c57455e54222bb",
+    "content/editions/1.9.0/en/chapters/50-about-this-edition.md": "63ae01f449e4f25c3dede7a4b5752eab07ddc84f6a38729ac5baacc98a4caef5",
+    "content/editions/1.9.0/en/chapters/new-compare-track-lists.md": "434401c0809b7c7e807664532181590e843dbc29c54ab1fdfda42d7616737227",
+    "content/editions/1.9.0/en/chapters/new-download-and-install-updates.md": "0cf804b5dc065d0db6319a77db34f6bc169869a05936bd55584f86c461906e55",
+    "content/editions/1.9.0/en/chapters/new-first-setup.md": "a33fcf03f1da9f4fbcab0517492bb9b6a5e6fd150f4a3404481068182473ed55",
+    "content/editions/1.9.0/en/chapters/new-playlist-and-details.md": "1eda47eb4981c713ae389f5e05ff757816b5b661123b3d8f07c524b61ca9d92a",
+    "content/editions/1.9.0/en/edition.json": "c10ebd4f323f159abd9316e50f2479b5a4a442508ba756486892575663ba4304",
+    "legacy/1.7.0/build_manual.py": "4748d79b6f6974100bf4f3fbed8572ce6d3f93cc0909165fa866c21db120fabd",
+    "legacy/1.7.0/current_topics.py": "5cd470426ab09ef2104c131e6797dc05e1d6500a54026f3d4b9f1675fd916c36",
+    "legacy/1.7.0/manifest.json": "a40af5a318ae64c0f6786614c8a407cf6018bd9fc6680f3bf58168677dc14508",
+    "legacy/1.7.0/published-manifest.json": "39aa450ee54f993589bd9527bc98703296331a2f9a1dca75577aa1167f8a278a",
+    "manifests/1.9.0/figures.json": "db4a2caacf6e4a39edfbcadac414af473a3d71606b80b838fcf1146392fdb299",
+    "manifests/1.9.0/screenshots.json": "e3f60f3c6596f756c472508e1576dc84af829499063128d1836c7275811f0bc8",
+    "manifests/figures.json": "ed88592b16e46605bd8b241242b5f6cb8c7c1e42ab117ba0d5d63390ac92f59f",
+    "manifests/fonts.json": "254475582994c92fb6a59f23f7eeaed4b5de10a5c30637b9c65699bdf435c82b",
+    "manifests/legacy.json": "2bd1727a661478b247623a4ae1530c8e3ce8e690208dea10095358a7c43c7205",
+    "manifests/screenshots.json": "b95484e5ed03a2392d1ad1969eef6dadb326ff7e8f20a2de52edecc2da862df3",
+    "pyproject.toml": "8d88c4dd1299d65b3341161f993c4f84ec3791cf7b15e786230ad684b2426b51",
+    "src/tagcast_manual/__init__.py": "7de7b6689c3701e2fa6b7dc11b12a61ae7d1cd188ca206557e4d6729a9fdccf0",
+    "src/tagcast_manual/__main__.py": "6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279",
+    "src/tagcast_manual/cli.py": "7da5098c5128ab1d38ac99af4252ac0882b9c7155090f629d94a3bb60db58665",
+    "src/tagcast_manual/content.py": "d3855f7dcc4acc036c47db91172056c1c48d987d570055ddd699768a8f0d3cc0",
+    "src/tagcast_manual/provenance.py": "9781603082c65896f99bf751535b6bedc2ac9b04a7d7d1d6dc83b530512a4e1c",
+    "src/tagcast_manual/render.py": "f3975faddaae335d95e3d3a9ea7726f6e90403396d0d192e4f17e8bae8e981f3",
+    "src/tagcast_manual/validate.py": "6587be6e9f10e633fe92a5de8f765d21084663cd43af20e7e87eee4d27910431",
+    "templates/tagcast/theme.json": "9b07f20b517427fa67b36dc8d1698b0d8e191640f8e5052606740e2136353bf7",
+    "uv.lock": "4a683c83721360135cf68a9e5a2421c9dae4679d9e1fc8dc107ec31e99582011"
+  },
+  "pages": 56,
+  "pdf": {
+    "bytes": 22754811,
+    "file": "Tagcast-1.9.0-User-Manual.pdf",
+    "sha256": "0704b3ae09734689bceee3e67cf56044ceac7b508e4fd56f6f5def51c96a30d4"
+  },
+  "runtime": {
+    "packages": {
+      "markdown-it-py": "4.0.0",
+      "pdfplumber": "0.11.9",
+      "pillow": "13.0.0",
+      "pypdf": "6.21.4",
+      "pypdfium2": "5.13.0",
+      "reportlab": "4.4.9"
+    },
+    "python": "3.12.14"
+  }
+}
