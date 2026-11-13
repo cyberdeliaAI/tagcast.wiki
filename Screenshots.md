@@ -4,11 +4,23 @@
 
 This gallery collects the screenshots used in the guides, newest first. Every caption names the version and date of its capture. Guides keep older examples where they explain a workflow that has no newer capture, and label them as earlier interfaces. A screenshot shows an interface state; a visible review or progress bar is not evidence that a save completed. The original images are preserved in the repository.
 
+## Amber Midnight in 1.8.0, 13 November 2026
+
+The [Amber Midnight theme](Custom-themes#amber-midnight) includes Light and Dark
+variants. These are local browser-demo captures with sample records and placeholder
+artwork, without a connected account. They show the released 1.8.0 interface.
+
+| Dark | Light |
+|---|---|
+| [![Tagcast 1.8.0 local demo with Amber Midnight's near-black Dark appearance, plum sidebar and gold icons.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/amber-midnight-dark.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/amber-midnight-dark.png) | [![Tagcast 1.8.0 local demo with Amber Midnight's warm Light appearance, plum sidebar and gold icons.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/amber-midnight-light.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/amber-midnight-light.png) |
+
+Select an image for full size. [Download and import the theme](Custom-themes#amber-midnight).
+
 <a id="manual-screenshots"></a>
 
 ## Final 1.7.0 manual captures, 11 November 2026
 
-Eight further originals bring the current collection to **59 captures**. They are also used in the [new illustrated 1.7.0 PDF](PDF-manual). Older labelled illustrations remain useful where no replacement is needed. [Original filenames, exact states and hashes](https://github.com/cyberdeliaAI/tagcast/blob/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/README.md).
+Eight further originals bring the 1.7.0 collection to **59 captures**. They are also used in the [illustrated 1.7.0 PDF](PDF-manual). Older labelled illustrations remain useful where no replacement is needed. [Original filenames, exact states and hashes](https://github.com/cyberdeliaAI/tagcast/blob/9b47dae9ba917da0bcdfc93b8d6fa52c0c23c900/docs/screenshots/2026-11-11-manual/README.md).
 
 <details>
 <summary>Show the eight final manual captures</summary>

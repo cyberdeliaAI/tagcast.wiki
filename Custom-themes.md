@@ -10,11 +10,20 @@ Open **Settings → Appearance**, or **Theme → Edit themes…**, to create, pr
 ## Amber Midnight
 
 Amber · Midnight is a portable custom theme, rather than a new built-in palette.
-[Download its JSON](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/themes/tagcast-amber-midnight.json),
-then open **Settings → Appearance → Import JSON…**, check the preview and choose
-**Save & use**. It has separate Light and Dark variants; choose Dark for near-black
+[Download the ZIP](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/tagcast-amber-midnight.zip)
+or [just the JSON](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/tagcast-amber-midnight.json).
+The ZIP contains only `tagcast-amber-midnight.json`; extract it before importing.
+In Tagcast 1.8.0, open **Settings → Appearance → Import JSON…**, check the preview
+and choose **Save & use**. It has separate Light and Dark variants; choose Dark for near-black
 surfaces, the subdued plum sidebar and gold navigation accents. Light/Dark/Auto
 remains independent. Importing never changes metadata, playback or account settings.
+
+| Dark | Light |
+|---|---|
+| [![Amber Midnight in Dark appearance: near-black album shelf, plum sidebar and gold icons in the Tagcast 1.8.0 local demo.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/amber-midnight-dark.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/amber-midnight-dark.png) | [![Amber Midnight in Light appearance: warm pale album shelf with the same plum sidebar and gold icons in the Tagcast 1.8.0 local demo.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/amber-midnight-light.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/amber-midnight-light.png) |
+
+*Tagcast 1.8.0 browser demo, 13 November 2026. Both captures use sample records and
+placeholder artwork, without a connected account. Select an image for full size.*
 
 ## Apple Music Classic
 
