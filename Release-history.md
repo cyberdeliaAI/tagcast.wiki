@@ -4,7 +4,11 @@
 
 A short summary of each public release, newest first, with links to the full release notes and to the guides that describe the feature today. The guides always describe the **current** release. The release notes on GitHub list downloads, checksums and known limitations for each version.
 
-[1.8.0](#tagcast-180) · [1.7.0](#tagcast-170) · [1.6.5](#tagcast-165) · [1.6.0](#tagcast-160) · [1.5.5](#tagcast-155) · [1.4.0](#tagcast-140) · [1.3.0](#tagcast-130) · [1.2.0](#tagcast-120) · [1.1.0](#tagcast-110) · [1.0.0](#tagcast-100) · [0.85](#tagcast-0851) · [0.80.0](#tagcast-0800)
+[1.9.0](#tagcast-190) · [1.8.0](#tagcast-180) · [1.7.0](#tagcast-170) · [1.6.5](#tagcast-165) · [1.6.0](#tagcast-160) · [1.5.5](#tagcast-155) · [1.4.0](#tagcast-140) · [1.3.0](#tagcast-130) · [1.2.0](#tagcast-120) · [1.1.0](#tagcast-110) · [1.0.0](#tagcast-100) · [0.85](#tagcast-0851) · [0.80.0](#tagcast-0800)
+
+## Tagcast 1.9.0
+
+[Desktop update downloads and confirmed installation](Updating-Tagcast) for supported signed macOS and installed Debian/Ubuntu copies. Windows remains unsigned and uses manual updates; Homebrew and portable/source installations keep their own routes. **1.8.0 users install 1.9.0 manually once.** Downloads are optional, ordinary Quit never installs an update, and accepted saves/read-back finish before installation. The [Change history actions](Saving-and-history#overview-and-change-history) now sit above the entries. Includes a Windows per-user installer alongside the portable ZIP, and [fourteen new screenshots](Screenshots#tagcast-190--13-november-2026). [Release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.0).
 
 ## Tagcast 1.8.0
 

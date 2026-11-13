@@ -10,13 +10,13 @@ Install Tagcast, connect your iBroadcast account and open your first album. The 
 
 ## Download the desktop app
 
-Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the file for your computer under **Assets**. Replace `VERSION` below with the release number, for example `1.8.0`.
+Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the file for your computer under **Assets**. Replace `VERSION` below with the release number, for example `1.9.0`.
 
 | System | File | Requirement |
 |---|---|---|
 | macOS, Apple Silicon | `tagcast-VERSION-macos-arm64.zip` | macOS 13 Ventura or newer |
 | macOS, Intel | `tagcast-VERSION-macos-x64.zip` | macOS 13 Ventura or newer |
-| Windows, x64 | `tagcast-VERSION-windows-x64.zip` | 64-bit Windows |
+| Windows, x64 | `tagcast-VERSION-windows-x64-setup.exe` or portable `tagcast-VERSION-windows-x64.zip` | 64-bit Windows |
 | Debian / Ubuntu, x64 | `tagcast-VERSION-linux-amd64.deb` | Graphical desktop, glibc 2.35 or newer |
 | Other Linux, x64 | `tagcast-VERSION-linux-x64.tar.gz` | Graphical desktop, glibc 2.35 or newer |
 
@@ -29,7 +29,7 @@ Tagcast opens in its own window. No separate Python, Node.js or browser installa
 | System | Steps |
 |---|---|
 | **macOS** | Extract the ZIP, move `Tagcast.app` to **Applications** and open it. Keep the app's contents intact. |
-| **Windows** | Extract the **whole** archive, then open `Tagcast.exe` in the extracted folder. Windows may show **More info → Run anyway** because the download is not yet signed; see [Verify the download](#verify-and-open-the-download). |
+| **Windows** | Run the per-user installer, or extract the **whole** ZIP and open `Tagcast.exe` in the extracted folder. Windows may show **More info → Run anyway** because the download is not yet signed; see [Verify the download](#verify-and-open-the-download). |
 | **Debian / Ubuntu** | Run `sudo apt install ./tagcast-VERSION-linux-amd64.deb`, then open Tagcast from the applications menu. The package also installs `tagcast-cli`. Removing it keeps your settings in `~/.tagcast/`. |
 | **Other Linux** | Extract with `tar -xzf tagcast-VERSION-linux-x64.tar.gz` so permissions stay intact, then run `./Tagcast` inside the extracted `Tagcast` folder. |
 
@@ -41,7 +41,7 @@ Keep the complete extracted Windows or Linux package together.
 
 1. Download only from the [official Tagcast releases](https://github.com/cyberdeliaAI/tagcast/releases), together with the file's `.sha256` companion. GitHub's **Source code** archives are for the [Python and browser version](Python-and-browser-version).
 2. Compare your file's SHA-256 with the companion. A checksum detects a corrupt or different file. It does not authenticate a download from an untrusted source.
-3. Extract the complete archive, or install the DEB, before opening it.
+3. Extract the complete archive, or run the Windows/DEB installer, before opening it.
 
 ```sh
 # macOS
@@ -79,13 +79,13 @@ The Python route serves the same editor and player in your own browser. Use the 
 
 ## Updating Tagcast
 
-Tagcast checks GitHub for a newer **stable release** at startup, at most once a day, and shows a notification that links to the release page. Use **Settings → About & updates** to check immediately or to turn the automatic check off. No account credentials or library data are sent. Updates are installed manually.
+Tagcast checks GitHub for a newer **stable release** at startup, at most once a day. Use **Settings → About & updates** to check immediately or turn automatic checks off. No iBroadcast credentials or library data are sent.
 
-1. **Quit the old Tagcast first.** Quit the desktop app, or stop a terminal server with Ctrl+C. Closing only a browser tab is not enough.
-2. Download and extract the new package, then replace the old application or folder. Source users update their checkout or use a freshly extracted source archive.
-3. Start the new version. Your account settings, tokens and cache remain in `~/.tagcast/` (or `TAGCAST_HOME`). Reload the browser page if it still shows the old interface.
+**From 1.8.0, install 1.9.0 manually once:** quit the old app or terminal server, replace the package and start the new version. Settings, sign-in data and cache stay in `~/.tagcast/` (or `TAGCAST_HOME`). Homebrew copies use `brew update` and `brew upgrade --cask cyberdeliaAI/apps/tagcast`.
 
-The desktop app reuses only a matching Tagcast server. If an older one is still running, close it and try again. The version number appears beside **Settings** at the bottom of the sidebar.
+From 1.9.0, supported signed macOS and installed Debian/Ubuntu copies can download a later stable update and install after confirmation. Windows, portable and source copies keep manual updates. Ordinary Quit never installs an update. See [Updating Tagcast](Updating-Tagcast) for release notes, platform routes, safe shutdown and recovery.
+
+The desktop app reuses only a matching Tagcast server. Stop an older server before replacing its package. The version appears beside **Settings** at the bottom of the sidebar.
 
 ## Closing and restarting safely
 

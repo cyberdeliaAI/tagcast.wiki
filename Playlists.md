@@ -211,7 +211,7 @@ while saving/checking; this does not shorten the verification itself.
 
 ## Appending and duplicate positions
 
-**Known limitation, unchanged in 1.8.0.** Tagcast's append check assumes that duplicates are suppressed across the whole list. The [official playlist guide](https://help.ibroadcast.com/en/developer/components/playlists) describes suppressing an incoming
+**Known limitation, unchanged in 1.9.0.** Tagcast's append check assumes that duplicates are suppressed across the whole list. The [official playlist guide](https://help.ibroadcast.com/en/developer/components/playlists) describes suppressing an incoming
 track already in the destination, but does not establish whether append preserves
 intentional repeated positions already stored there, or every repeated-input case.
 Tagcast's tests use a simulated service, which is not proof of how the real service behaves. No real-account write test was performed, and append behaviour was not changed on speculation.

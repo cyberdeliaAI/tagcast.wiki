@@ -22,6 +22,10 @@ Enabling the feature or opening the page never starts an analysis. No audio is s
 - Results are saved locally for your account. Library changes are flagged and need **Analyse again**.
 - Uncheck **Show matching details**, next to **Analyse again**, to hide the match labels and the choose, change and undo link buttons on cards. Check it again to manage links. This display choice is saved on this computer, including after a restart or when Tagcast opens on a different local port or in another browser. Matches and links stay saved, and album names, editions, counts, filters and queue actions remain available.
 
+[![1001 Albums results with search, decade filters and local library matches.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/1001-albums.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/1001-albums.png)
+
+*Tagcast 1.9.0, 13 November 2026. The reference is compared with loaded library metadata; results and links stay local.*
+
 ## Choose a match yourself
 
 Choose **Confirm match…** for a possible match, or **Choose album…** to search your loaded library and select the correct album yourself. Confirm with **Use this album**. It then counts as found and is marked **Linked by you**.
@@ -29,6 +33,10 @@ Choose **Confirm match…** for a possible match, or **Choose album…** to sear
 - Manual links stay local to your account and survive **Analyse again**.
 - Use **Change link…** or **Undo link** to revise a choice. Undo restores the automatic analysis result.
 - If a match looks wrong, use **Change link…** or **Undo link** rather than editing your album to satisfy the reference.
+
+[![Choose album dialog for an explicit local 1001 Albums match.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/1001-albums-link.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/1001-albums-link.png)
+
+*Tagcast 1.9.0, 13 November 2026. Choose a local album and confirm the link. This does not edit iBroadcast metadata.*
 
 ## Album background text
 
@@ -38,6 +46,10 @@ Open an album to find **About this album** above its tracks when it uniquely mat
 - Only the visited album's identity is checked, without scanning the library or changing discovery counts.
 - Expand it for a locally bundled background text, with Wikipedia attribution and license links. All 1,001 reference entries have a background text, and reviewed title and credit variants keep their original reference IDs.
 - Reading a text makes no request to Wikipedia or 1001 Albums Generator. See [offline texts and the capture tool](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md#offline-album-background) for the comparison report and for adding reviewed source links.
+
+[![Logical Progression Level 1 with expanded bundled background and visible Wikipedia license attribution.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-1001-background.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-1001-background.png)
+
+*Tagcast 1.9.0, 13 November 2026. The bundled background text keeps its contributor attribution and license links.*
 
 ## Coverage and matching
 

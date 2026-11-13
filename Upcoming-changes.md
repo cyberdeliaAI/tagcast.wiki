@@ -4,7 +4,11 @@
 
 > **There are no unreleased changes documented here.** This page is kept as an archive so that older links keep working. Every section below describes a feature that has already been released. For a summary by version, see [Release history](Release-history). For current instructions, use the guides linked from [Home](Home).
 
-The latest release is **[Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0)**. Sections are kept at their original addresses for shared links and state which release included them.
+The latest release is **[Tagcast 1.9.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.0)**. Sections are kept at their original addresses for shared links and state which release included them.
+
+## Tagcast 1.9.0
+
+Included in **1.9.0**: [desktop update downloads and confirmed installation](Updating-Tagcast), a Windows per-user installer alongside the portable ZIP, and [Change history actions above the entries](Saving-and-history#overview-and-change-history). Windows remains unsigned and updates manually. Install 1.9.0 manually once from 1.8.0; the updater is for a later stable release. See [Release history](Release-history#tagcast-190).
 
 ## Tagcast 1.8.0
 

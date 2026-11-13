@@ -15,6 +15,10 @@ Now playing is where you listen with artwork, lyrics and the queue in front of y
 
 *Tagcast 1.7.0: Now playing with lyrics, queue and compact transport controls. LRCLIB attribution and the temporary-display label remain visible.*
 
+[![Goldfrapp in Now playing with lyrics, spectrum and queue.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/now-playing-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/now-playing-lyrics.png)
+
+*Tagcast 1.9.0, 13 November 2026. Listening page with lyrics and the existing playback queue.*
+
 ## Listening page
 
 Choose **Now playing** above the scrolling sidebar. Artwork, linked performer and album details, format information and **Edit tags… / Add to playlist** sit beside the lyrics panel. On a suitably sized desktop window only the queue and lyrics scroll; narrow windows adapt the layout. The background follows the artwork and respects Light and Dark appearance.
@@ -88,6 +92,10 @@ The effects observe the existing analyser and audio element. They do not create 
 [![Aurora beside LRCLIB lyrics, with Follow and the provider attribution visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora-with-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora-with-lyrics.png)
 
 *Aurora with lyrics. Provider attribution stays visible; displaying text does not save it. [See all eight effects and the lyrics combination](Screenshots#visualization-screenshots).*
+
+[![Fullscreen MilkDrop Ribbon visualization with the existing player controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/milkdrop-ribbon.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/milkdrop-ribbon.png)
+
+*Tagcast 1.9.0, 13 November 2026. MilkDrop · Ribbon in the expanded Now playing view.*
 
 ## Desktop Mini Player
 

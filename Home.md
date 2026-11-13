@@ -2,11 +2,11 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged. Choose the desktop app for macOS, Windows or Linux, or run the same application in your browser with Python. Tagcast is an independent application for iBroadcast.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.9.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
 
-<a id="tagcast-180"></a>
+<a id="tagcast-190"></a>
 
-**Tagcast 1.8.0 is the current stable release.** Older versions are summarised in the [release history](Release-history). It adds compact [workspace controls](Workspace-controls), a guided [First setup](First-setup) and [track-list comparison](Comparing-track-lists). The guides describe this release; see the [1.8.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0) for downloads and known limitations.
+**Tagcast 1.9.0 is the current stable release.** It adds [desktop update downloads and confirmed installation](Updating-Tagcast) for supported installations, and places the [Change history actions](Saving-and-history#overview-and-change-history) above the entries. Install 1.9.0 manually once when upgrading from 1.8.0. See the [1.9.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.0) for downloads and platform limits; earlier releases are in [Release history](Release-history).
 
 ## Start here
 
@@ -26,6 +26,7 @@ Not sure what changes where? Read [What is saved where](Whats-saved-where). If s
 Install, connect and set up.
 
 - [Getting started](Getting-started): download, install, update and close safely
+- [Updating Tagcast](Updating-Tagcast): update routes, release notes and safe installation
 - [Connecting to iBroadcast](Connecting-to-iBroadcast): sign in and load your library
 - [First setup](First-setup): the guided choices for a new installation
 - [Python and browser version](Python-and-browser-version): run Tagcast in your own browser
@@ -83,6 +84,7 @@ Optional features, imports and exports.
 
 Older bookmarks lead to their matching release summaries:
 
+- <a id="tagcast-180"></a>[Tagcast 1.8.0](Release-history#tagcast-180)
 - <a id="tagcast-170"></a>[Tagcast 1.7.0](Release-history#tagcast-170)
 - <a id="tagcast-155"></a><a id="tagcast-150"></a>[Tagcast 1.5.5, replacing the withdrawn 1.5.0](Release-history#tagcast-155)
 - <a id="tagcast-140"></a>[Tagcast 1.4.0](Release-history#tagcast-140)

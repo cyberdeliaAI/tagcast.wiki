@@ -24,12 +24,14 @@ Tagcast runs on your computer. This page summarises what stays local, what is se
 | LRCLIB editor lookup | Track title, performer, album and known duration when you choose **Find lyrics on LRCLIB**. Ordinary text enters a separate bounded public cache; Use, Review and Save remain explicit. Lyrics-file import does not contact LRCLIB. |
 | Public playlist import | Only fetching a Deezer or experimental ListenBrainz URL contacts that provider, with the public playlist identifier. Matching runs locally on your loaded library. |
 | iBroadcast service status | Opening Overview requests the public status feed about every five minutes while it is visible. No account credentials or library identifiers. |
-| GitHub | Public update checks, at most daily unless you ask manually. No iBroadcast credentials or library data are sent. Opening project or help links uses your normal browser connection. |
+| GitHub | Public update checks, at most daily unless you ask manually, plus release notes and package downloads when requested. Optional automatic package downloading starts off. No iBroadcast credentials, library data or persistent staged-rollout identifier are sent. Opening project or help links uses your normal browser connection. |
 | 1001 Albums comparison | Runs on your computer. Reading the bundled background text does not contact Wikipedia or 1001 Albums Generator. Attribution links are optional external navigation. |
 
 Every remote service can see ordinary network information such as your IP address and request time. Choosing a provider's feature means that provider's own privacy policy applies; the [privacy policy](https://github.com/cyberdeliaAI/tagcast/blob/main/PRIVACY.md) lists them.
 
-**On by default:** the daily update check, automatic metadata lookup when you open the editor, and the status feed while Overview is open. **Off by default:** play reporting, queue synchronisation, music uploads, artist biographies, album information, online Now playing lyrics and Gapless playback. Except for the public status feed, these preferences can be changed under [Settings](Settings-and-help). The feed has no separate Settings switch; leaving Overview or hiding the page stops scheduled refreshes.
+**On by default:** the daily update check, automatic metadata lookup when you open the editor, and the status feed while Overview is open. **Off by default:** play reporting, queue synchronisation, music uploads, artist biographies, album information, online Now playing lyrics, Gapless playback and automatic update downloads. Except for the public status feed, these preferences can be changed under [Settings](Settings-and-help). The feed has no separate Settings switch; leaving Overview or hiding the page stops scheduled refreshes.
+
+Installing a downloaded update always needs confirmation and waits for accepted saves and read-back. Ordinary Quit never installs it. Update preferences and skipped versions stay in the local desktop profile. See [Updating Tagcast](Updating-Tagcast).
 
 **Disconnect** forgets the local sign-in and library cache and attempts to revoke the token. It does not undo saved iBroadcast changes or erase every local report or favourite. Native lyrics text and public provider text have separate bounded local caches.
 

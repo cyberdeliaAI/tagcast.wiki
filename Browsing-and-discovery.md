@@ -29,6 +29,10 @@ Track artist, composer, genre and year cards open **matching albums**, not a sep
 
 <a id="combined-browse-menus"></a>
 
+[![Album artist grid with search, filters and fixed Name, Rating and Random controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-artists.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-artists.png)
+
+*Tagcast 1.9.0, 13 November 2026. Album artists with the fixed sort controls below search.*
+
 ## Search, filter and sort
 
 Use the page that matches what you know: **Albums** searches album titles, artists and genres; **Album artists** searches artists; **Tracks** searches song metadata across the library. Track results are capped at 1,000 and are not a full-library export.
@@ -50,6 +54,10 @@ Use the page that matches what you know: **Albums** searches album titles, artis
 <a id="clear-search-fields"></a>
 
 **Clear a search.** A search field shows an **×** button while it contains text. This covers Albums, Album artists, browse groups, the Favourites views, Tracks, Recently played, Playlists, 1001 Albums and the search fields in dialogs (tags, Cleanup, manual album links, CSV track matching, playlist destinations and folders, and online source searches). **Clear search** (or Tab to it, then Enter or Space) clears only that text and returns focus to the field. Filters, sort order and page size stay selected. Where a dialog has an explicit **Search** or **Find** button, clearing only edits the query; press the button to refresh the results. Clearing never changes playback, the queue or metadata.
+
+[![Album list with compact queue actions, filtering and sort controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/albums-list.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/albums-list.png)
+
+*Tagcast 1.9.0, 13 November 2026. Albums in list view. Sorting, filtering and continuous browsing use the loaded library.*
 
 ## Continuous scroll
 

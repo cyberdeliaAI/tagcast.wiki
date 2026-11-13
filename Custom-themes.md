@@ -7,13 +7,17 @@ Open **Settings → Appearance**, or **Theme → Edit themes…**, to create, pr
 
 [Amber Midnight](#amber-midnight) · [Apple Music Classic](#apple-music-classic) · [Amber](#amber) · [Download a theme](#download-a-theme) · [Import a theme](#import-the-example) · [Create your own](#create-and-share-your-own-theme)
 
+[![Theme disclosure with independent colour palette and Light, Dark and Auto choices.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/theme-menu.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/theme-menu.png)
+
+*Tagcast 1.9.0, 13 November 2026. Palette selection and Light/Dark/Auto appearance remain independent.*
+
 ## Amber Midnight
 
 Amber · Midnight is a portable custom theme, rather than a new built-in palette.
 [Download the ZIP](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/tagcast-amber-midnight.zip)
 or [just the JSON](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/themes/tagcast-amber-midnight.json).
 The ZIP contains only `tagcast-amber-midnight.json`; extract it before importing.
-In Tagcast 1.8.0, open **Settings → Appearance → Import JSON…**, check the preview
+Open **Settings → Appearance → Import JSON…**, check the preview
 and choose **Save & use**. It has separate Light and Dark variants; choose Dark for near-black
 surfaces, the subdued plum sidebar and gold navigation accents. Light/Dark/Auto
 remains independent. Importing never changes metadata, playback or account settings.

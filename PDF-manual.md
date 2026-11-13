@@ -6,7 +6,7 @@
 
 An English, **52-page** illustrated guide with clickable contents and **51 bookmarks**. It covers installation and connection, continuous browsing and Random order, playback and recovery, Gapless, all eight visualizations and rotation, playlists, reviewed metadata/artwork/lyrics changes, cleanup, merging and splitting, transfers, settings, shutdown and safe recovery.
 
-This edition describes the **published Tagcast 1.7.0** release. It combines current screenshots, including the eight final supplied captures, with clearly labelled older interface examples. A draft, review, running operation and confirmed result are distinguished. The [online guide](Home) remains the place for later corrections.
+This edition describes the **published Tagcast 1.7.0** release. It combines current screenshots, including the eight final supplied captures, with clearly labelled older interface examples. A draft, review, running operation and confirmed result are distinguished. The [online guide](Home) now describes 1.9.0, including [desktop updates](Updating-Tagcast) and the current workspace. This PDF remains the 1.7.0 edition; a 1.9.0 PDF has not been published here.
 
 - Edition: **11 November 2026**, English; 52 A4 pages, about **20.0 MiB**.
 - File: `Tagcast-1.7.0-User-Manual.pdf` (20,986,722 bytes).
@@ -41,4 +41,4 @@ Downloading or opening the guide does not connect your account or change your li
 
 ## Screenshot coverage and later refreshes
 
-The [current interface](Screenshots#interface-screenshots), [visualizations](Screenshots#visualization-screenshots), [guide captures](Screenshots#guide-screenshots) and [final manual captures](Screenshots#manual-screenshots) provide 59 current originals. Older images are retained when they explain an otherwise unillustrated workflow and their earlier interface is identified. Additional replacement photos are optional; no new capture round is required to use this PDF.
+The [fourteen 1.9.0 captures](Screenshots#tagcast-190--13-november-2026) provide newer examples for the next illustrated manual. The earlier [interface set](Screenshots#interface-screenshots), [visualizations](Screenshots#visualization-screenshots), [guide captures](Screenshots#guide-screenshots) and [final manual captures](Screenshots#manual-screenshots) provide 59 earlier originals. Older images are retained when they explain an otherwise unillustrated workflow and their earlier interface is identified. Additional replacement photos are optional; no new capture round is required to use this PDF.

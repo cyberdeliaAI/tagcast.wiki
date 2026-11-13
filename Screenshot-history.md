@@ -2,7 +2,7 @@
 
 [Home](Home) › [Help and reference](Home#help-and-reference) · [Current screenshots](Screenshots)
 
-Older contributor-supplied captures are preserved below. Version badges and layouts may differ from 0.80.0; a screenshot is an illustration, not evidence that a background save or upload completed. Personal Overview account fields were redacted by the contributor. Original images and attribution remain unchanged.
+The newest [1.9.0 captures](Screenshots#tagcast-190--13-november-2026) are in the current gallery, with their [source inventory](https://github.com/cyberdeliaAI/tagcast/tree/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0). Older contributor-supplied captures are preserved below. Version badges and layouts may differ from 0.80.0; a screenshot is an illustration, not evidence that a background save or upload completed. Personal Overview account fields were redacted by the contributor. Original images and attribution remain unchanged.
 
 ## Various Artists walkthrough — 24 October 2026
 

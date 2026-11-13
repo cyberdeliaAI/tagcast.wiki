@@ -34,12 +34,21 @@ Refusals and errors are shown in the results and in Change history, and are logg
 **Change history** stores your saves and their results in this browser or desktop profile. The newest **300 iBroadcast entries** are kept across reloads; older entries drop out. It is not a complete iBroadcast audit log.
 
 - It belongs to this browser and local address, including the port. Another browser, profile or port has its own history, and clearing site data removes it. Export a copy before clearing data or switching profiles.
-- **Export changes** downloads it as JSON. **Clear change history** asks for confirmation and removes the local entries, including their artwork Undo information. It does not revert anything saved in iBroadcast. Clearing is available once ongoing saves and read-back checks finish.
+- **Export changes** and **Clear change history…** are directly below the heading, above the entries. Export downloads the history as JSON. **Clear change history** asks for confirmation and removes the local entries, including their artwork Undo information. It does not revert anything saved in iBroadcast. Clearing is available once ongoing saves and read-back checks finish.
 - [Overview](Overview-and-metadata-health) shows read-only library totals and metadata health. These are separate from Change history.
+
+[![Change history with export and clear controls above entries, including ongoing Checking results.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/change-history.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/change-history.png)
+
+*Tagcast 1.9.0, 13 November 2026. The actions stay above the entries. Some results are still Checking; these are not confirmed saves.*
+
+<details>
+<summary>Earlier 1.7.0 Change history layout</summary>
 
 [![Change history for Back On Top with Saved labels on the album and track changes, including the displayed year and genre changes.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/change-history.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/change-history.png)
 
 *Tagcast 1.7.0 guide capture, 11 November 2026. Change history for Back On Top with Saved labels on the album and track changes, including the displayed year and genre changes.*
+
+</details>
 
 ## If a save is unconfirmed, blocked or interrupted
 

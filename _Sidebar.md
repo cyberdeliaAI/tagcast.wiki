@@ -1,7 +1,8 @@
 **[Tagcast documentation](Home)**
 
 **Getting started**
-- [Install and update](Getting-started)
+- [Install Tagcast](Getting-started)
+- [Updating Tagcast](Updating-Tagcast)
 - [Connect iBroadcast](Connecting-to-iBroadcast)
 - [First setup](First-setup)
 - [Python and browser version](Python-and-browser-version)

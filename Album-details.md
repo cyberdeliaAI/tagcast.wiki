@@ -21,6 +21,10 @@ order, page and scroll position; direct album links fall back to **Albums**.
 
 *Tagcast 1.7.0: Full House with genre/tag chips, ratings, album actions and attributed album information. The biography text is separate from editable metadata.*
 
+[![Seventh Tree album page with compact Play, shuffle icon and More actions.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-details.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-details.png)
+
+*Tagcast 1.9.0, 13 November 2026. Album controls use Play, the Shuffle album icon and the More menu.*
+
 ## Playing an album
 
 Album cards and list rows have a **Play** button beside the compact **+** menu. Play starts the complete album or set and replaces the queue without opening another page. The **+** menu keeps its queue actions, and **Add to playlist** is in **More album actions**.
@@ -80,6 +84,10 @@ This option is **off by default** and independent of artist biographies and 1001
 - **If a lookup fails.** Cached text stays visible while refreshing. After a provider failure, **Try again at …** shows when a manual retry becomes available; Tagcast does not retry by itself. Expanding the text adds no history entry, and Back keeps the panel's open or closed state within the current page session. Nothing is written to iBroadcast. This uses the free API and does not add a Premium key.
 
 For edits, see [metadata](Editing-metadata), [Various Artists compilations](Various-Artists), [artwork](Artwork-and-artist-images), [lyrics](Lyrics) or [tags](Tags).
+
+[![So by Peter Gabriel with attributed local album background text.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-background.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-background.png)
+
+*Tagcast 1.9.0, 13 November 2026. The bundled background text retains its Wikipedia contributor attribution and CC BY-SA license link.*
 
 ## A narrow Light album window
 

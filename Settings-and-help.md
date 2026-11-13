@@ -12,7 +12,7 @@ Open **Settings** at the bottom of the sidebar. It is a normal page inside the a
 | [Appearance](#appearance) | Light, Dark or Auto, colour palette, custom themes | Immediate local choices; a custom theme applies when you save it. |
 | [Sources & keys](#online-sources--keys) | Source selection, keys, automatic editor lookup | **Save changes**; removing a key submits the current server settings. |
 | [Data & exports](#data--exports) | Library metadata export, Change history export, music uploads | Explicit preparation, download and approval actions. |
-| [About & updates](#about--updates) | Community and update controls | Links and manual checks are explicit; the automatic-update switch needs Save. |
+| [About & updates](#about--updates) | Community and update controls | Links and manual checks are explicit; the daily automatic-check switch needs Save. The desktop dialog has a separate local automatic-download preference. |
 
 Server-backed preferences need the Tagcast server. **Discard changes** discards only unsaved server preferences; it does not undo browser choices that already applied immediately. Warnings and errors stay visible. For where each setting lives, see [What is saved where](Whats-saved-where).
 
@@ -135,7 +135,7 @@ Choose the optional data to include, then **Prepare JSON export** or **Prepare C
 
 ### Tagcast updates
 
-**Automatically check for new stable releases** enables public GitHub checks, at most once a day. **Check for updates** runs a manual check, and **View release & downloads →** appears when an update is available. Updating is manual, and no iBroadcast credentials or library data are sent. See [installation and updates](Getting-started#updating-tagcast).
+**Automatically check for new stable releases** enables public GitHub checks, at most once a day. **Check for updates** checks immediately. **View release & downloads →** opens a newer release's notes inside Tagcast; the dialog also links to the official release page. Supported desktop installations offer an explicit download and confirmed installation; Windows, portable, Homebrew and source copies keep their respective manual routes. Automatic downloading starts off, and ordinary Quit never installs an update. No iBroadcast credentials or library data are sent. Install 1.9.0 manually once from 1.8.0. See [Updating Tagcast](Updating-Tagcast).
 
 ### Community
 

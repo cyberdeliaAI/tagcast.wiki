@@ -23,6 +23,10 @@ First setup is a short guide that helps you find the most useful preferences whe
 | **Optional services** | Turn on play reporting or device control. Extra iBroadcast permissions still need the usual reconnect and approval. |
 | **Summary** | Shows what you chose and links to all settings. |
 
+[![First setup Playback step with quality choices and experimental Gapless off.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/first-setup-playback.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/first-setup-playback.png)
+
+*Tagcast 1.9.0, 13 November 2026. The Playback step exposes streaming quality and the optional Gapless setting. Free accounts remain limited to MP3 128 kbps.*
+
 ## How your choices are saved
 
 - A step applies **only when you choose Save and continue**. Opening, skipping or finishing setup does not turn on any optional service.

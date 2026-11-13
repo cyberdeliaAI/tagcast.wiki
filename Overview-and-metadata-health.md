@@ -2,7 +2,7 @@
 
 [Home](Home) › [Cleaning and organising](Home#cleaning-and-organising)
 
-**Overview** is the read-only starting point for looking after your library. It shows how big your collection is, where metadata is missing and whether iBroadcast itself is running normally. Nothing on this page changes your library.
+**Overview** is the read-only starting point for looking after your library. It shows how big your collection is, where metadata is missing and what iBroadcast's public service-status feed reports. Nothing on this page changes your library.
 
 ## Overview and Metadata health
 
@@ -21,6 +21,10 @@ More filters, such as **Missing composer** or **Duplicate tracks**, are availabl
 [![Overview totals, service status and metadata health; the maintainer's existing redaction of account details is preserved unchanged.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/overview-redacted.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/overview-redacted.png)
 
 *Tagcast 1.7.0 guide capture, 11 November 2026. Overview totals, service status and metadata health; the maintainer's existing redaction of account details is preserved unchanged.*
+
+[![Overview with expanded iBroadcast public service status and metadata health.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/overview-service-status.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/overview-service-status.png)
+
+*Tagcast 1.9.0, 13 November 2026. Service values show the public report at capture time, not a guarantee for an account or track.*
 
 ## iBroadcast Service Status
 

@@ -4,6 +4,93 @@
 
 This gallery collects the screenshots used in the guides, newest first. Every caption names the version and date of its capture. Guides keep older examples where they explain a workflow that has no newer capture, and label them as earlier interfaces. A screenshot shows an interface state; a visible review or progress bar is not evidence that a save completed. The original images are preserved in the repository.
 
+## Tagcast 1.9.0 — 13 November 2026
+
+Fourteen maintainer captures, preserved without cropping or retouching. Select an image for full size. The update dialog is an example of an earlier version offer; real checks only offer a release newer than the running app. A visible Checking result is still awaiting read-back.
+
+<details>
+<summary>Updates and Change history</summary>
+
+[![Example update dialog](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/update-dialog.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/update-dialog.png)
+
+*Tagcast 1.9.0, 13 November 2026. Example update dialog with release notes and explicit download controls.*
+
+[![Change history actions above the entries](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/change-history.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/change-history.png)
+
+*Tagcast 1.9.0, 13 November 2026. Export and clear controls above the list; Checking results remain unconfirmed.*
+
+</details>
+
+<details>
+<summary>Playback and first setup</summary>
+
+[![Now playing with lyrics and queue](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/now-playing-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/now-playing-lyrics.png)
+
+*Tagcast 1.9.0, 13 November 2026. Lyrics and spectrum beside the playing track and queue.*
+
+[![First setup Playback step](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/first-setup-playback.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/first-setup-playback.png)
+
+*Tagcast 1.9.0, 13 November 2026. Streaming quality and optional, experimental Gapless.*
+
+[![MilkDrop Ribbon](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/milkdrop-ribbon.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/milkdrop-ribbon.png)
+
+*Tagcast 1.9.0, 13 November 2026. Ribbon visualization in expanded Now playing.*
+
+</details>
+
+<details>
+<summary>Browsing and appearance</summary>
+
+[![Album artist grid](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-artists.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-artists.png)
+
+*Tagcast 1.9.0, 13 November 2026. Search, filters and fixed sort controls.*
+
+[![Album list](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/albums-list.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/albums-list.png)
+
+*Tagcast 1.9.0, 13 November 2026. Compact list view and queue actions.*
+
+[![Theme menu](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/theme-menu.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/theme-menu.png)
+
+*Tagcast 1.9.0, 13 November 2026. Palette selection is separate from Light/Dark/Auto.*
+
+</details>
+
+<details>
+<summary>Album pages and service status</summary>
+
+[![Album details and compact actions](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-details.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-details.png)
+
+*Tagcast 1.9.0, 13 November 2026. Play, the shuffle icon and More actions.*
+
+[![Attributed album background text](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-background.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-background.png)
+
+*Tagcast 1.9.0, 13 November 2026. Peter Gabriel: So, with Wikipedia contributor and license attribution.*
+
+[![Overview and public service status](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/overview-service-status.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/overview-service-status.png)
+
+*Tagcast 1.9.0, 13 November 2026. The report at capture time; global status is separate from account or track availability.*
+
+</details>
+
+<details>
+<summary>1001 Albums</summary>
+
+[![1001 Albums library matches](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/1001-albums.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/1001-albums.png)
+
+*Tagcast 1.9.0, 13 November 2026. Local results with decade filters and search.*
+
+[![Choose a local album match](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/1001-albums-link.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/1001-albums-link.png)
+
+*Tagcast 1.9.0, 13 November 2026. An explicit local link leaves iBroadcast metadata unchanged.*
+
+[![1001 Albums background text](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-1001-background.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-1001-background.png)
+
+*Tagcast 1.9.0, 13 November 2026. Logical Progression Level 1, with visible contributor attribution and license links.*
+
+</details>
+
+[Source filenames and original captures](https://github.com/cyberdeliaAI/tagcast/tree/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0). These images can also be used for the next illustrated manual; existing PDF editions remain unchanged.
+
 ## Amber Midnight in 1.8.0, 13 November 2026
 
 The [Amber Midnight theme](Custom-themes#amber-midnight) includes Light and Dark
