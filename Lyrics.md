@@ -89,7 +89,7 @@ To check an album without starting playback, choose **… → Check album lyrics
 
 ### Find on LRCLIB
 
-When no native text is available, **Find lyrics on LRCLIB** explicitly sends the track's title, performing artist, album and known duration to the free public service. You can disable LRCLIB under **Settings → Online sources & keys**.
+When no native text is available, **Find lyrics on LRCLIB** explicitly sends the track's title, performing artist, album and known duration to the free public service. You can disable LRCLIB under **Settings → Sources & keys**.
 
 - **Matching.** Bounded search requests try the full names and conservative variants, then an exact get request if needed. Known durations must be within two seconds. Recognised release labels and whole artist credits may be matched, while live, acoustic, remix and other recording distinctions stay meaningful. Unknown durations require full names, album identity and an unambiguous result.
 - **Results.** Temporary service failures offer recovery instead of being kept as a permanent missing match. A missing result stays visible, and instrumental recordings are labelled.
@@ -132,4 +132,4 @@ Capture examples: [Check album lyrics in More](https://raw.githubusercontent.com
 [completed labels](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/album-lyrics-checked.png) and
 [the native lyrics viewer](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-22/lyrics-viewer.png).
 
-For service errors, see [Troubleshooting](Troubleshooting#playback-and-lyrics). Uncertain lyrics saves follow [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted); their single-send rule differs from ordinary metadata edits.
+For service errors, see [Troubleshooting](Troubleshooting#playback-and-lyrics). Uncertain lyrics saves follow [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted). Lyrics and ordinary metadata mutations both follow the send-once rules.

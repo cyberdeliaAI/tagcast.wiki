@@ -29,7 +29,7 @@ Tagcast runs on your computer. This page summarises what stays local, what is se
 
 Every remote service can see ordinary network information such as your IP address and request time. Choosing a provider's feature means that provider's own privacy policy applies; the [privacy policy](https://github.com/cyberdeliaAI/tagcast/blob/main/PRIVACY.md) lists them.
 
-**On by default:** the daily update check, automatic metadata lookup when you open the editor, and the status feed while Overview is open. **Off by default:** play reporting, queue synchronisation, music uploads, artist biographies, album information, online Now playing lyrics and Gapless playback. Each can be changed under [Settings](Settings-and-help).
+**On by default:** the daily update check, automatic metadata lookup when you open the editor, and the status feed while Overview is open. **Off by default:** play reporting, queue synchronisation, music uploads, artist biographies, album information, online Now playing lyrics and Gapless playback. Except for the public status feed, these preferences can be changed under [Settings](Settings-and-help). The feed has no separate Settings switch; leaving Overview or hiding the page stops scheduled refreshes.
 
 **Disconnect** forgets the local sign-in and library cache and attempts to revoke the token. It does not undo saved iBroadcast changes or erase every local report or favourite. Native lyrics text and public provider text have separate bounded local caches.
 

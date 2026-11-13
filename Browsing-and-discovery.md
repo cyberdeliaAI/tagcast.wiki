@@ -27,6 +27,8 @@ Track artist, composer, genre and year cards open **matching albums**, not a sep
 
 *Tagcast 1.7.0, 11 November 2026. Explore album artists.*
 
+<a id="combined-browse-menus"></a>
+
 ## Search, filter and sort
 
 Use the page that matches what you know: **Albums** searches album titles, artists and genres; **Album artists** searches artists; **Tracks** searches song metadata across the library. Track results are capped at 1,000 and are not a full-library export.
@@ -37,13 +39,15 @@ Use the page that matches what you know: **Albums** searches album titles, artis
 
 - Filters with no matching artists or albums are left out. Counts reuse the loaded artist groups or merged albums within the current album artist, before text search, and opening the menu does not download tracks. **All album artists** and **All albums** are always available.
 - If a selected filter becomes empty after a library change, it stays active until you choose another one.
-- The menu works with mouse, touch or keyboard: open it with Enter, Space or an arrow key, move with Up/Down and Home/End, choose with Enter or Space. Escape, the close button or an outside click dismisses it, and focus returns to its button. Opening or closing it never changes playback or adds a browser history entry.
+- The menu works with mouse, touch or keyboard: open it with Enter, Space or an arrow key, move with Up/Down and Home/End, choose with Enter or Space. Escape dismisses it and returns focus to its button. Clicking the Filters button again or outside also closes it. Opening or closing it never changes playback or adds a browser history entry.
 
 [![The album Filter and sort disclosure with metadata-health filters and the album shelf behind it.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-filters.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/album-filters.png)
 
 *Tagcast 1.7.0 guide capture, 11 November 2026. This earlier layout combined sorting and filters in one menu; Tagcast 1.8.0 moved the sort choices to buttons below the search box.*
 
 **Search stays in place.** Search and filter bars stay reachable while you scroll the supported listings, and changing pages returns you to the listing controls. Browser **Back** and **Forward** restore the page you came from, including its search, filters and page, and a decade's random selection. On a narrow screen the hamburger menu keeps navigation, connection controls and source settings reachable. In narrow windows the **Tracks** table scrolls horizontally: press Tab to focus **Track search results**, then Left or Right to scroll.
+
+<a id="clear-search-fields"></a>
 
 **Clear a search.** A search field shows an **×** button while it contains text. This covers Albums, Album artists, browse groups, the Favourites views, Tracks, Recently played, Playlists, 1001 Albums and the search fields in dialogs (tags, Cleanup, manual album links, CSV track matching, playlist destinations and folders, and online source searches). **Clear search** (or Tab to it, then Enter or Space) clears only that text and returns focus to the field. Filters, sort order and page size stay selected. Where a dialog has an explicit **Search** or **Find** button, clearing only edits the query; press the button to refresh the results. Clearing never changes playback, the queue or metadata.
 
@@ -59,7 +63,11 @@ In the page-size selector, choose **Continuous scroll** instead of a number. It 
 
 ## Random order and random playback
 
-**Random order** beside the album results shuffles the whole matching shelf across all pages. Click it again to reshuffle, even when Random is already active. It keeps your search and filters, starts at the beginning of the reordered results and works with continuous scroll. The order stays the same while you search, filter, page or visit an album and go Back. Reloading or replacing the library starts a fresh order; read-backs after a save keep the remaining albums in place and append new ones. Random order never starts music or changes the queue.
+<a id="random-order-without-playback"></a>
+
+**Random** in the fixed sort row below search shuffles the whole matching shelf across all pages. Click it again to reshuffle, even when Random is already active. It keeps your search and filters, starts at the beginning of the reordered results and works with continuous scroll. The order stays the same while you search, filter, page or visit an album and go Back. Reloading or replacing the library starts a fresh order; read-backs after a save keep the remaining albums in place and append new ones. Random order never starts music or changes the queue.
+
+<a id="random-album-playback"></a>
 
 **Play random album** is a different control. It is offered inside a group's album list, for example a genre, year, decade, track artist or composer, but not for upload folders or dates. It chooses one album at random from **all** matching albums across every page (inside a decade it uses the whole decade, not only the displayed sample), plays it in track and disc order and replaces the queue. Each disc set has one chance. When there is another choice, the currently playing album is skipped. Plays follow your play-reporting setting, and starting a random album does not change metadata. Cleanup or edition filters and active album selections hide it. **Shuffle album** on an album page is separate again: it shuffles that one album's tracks.
 
@@ -92,4 +100,3 @@ Several topics that used to be sections of this page have their own guides:
 | <a id="overview-and-metadata-health"></a><a id="ibroadcast-service-status"></a>Overview, metadata health and service status | [Overview and metadata health](Overview-and-metadata-health) |
 | <a id="playlist-duration-and-image-controls"></a>Playlist duration and image controls | [Playlists](Playlists#playlist-duration-and-image-controls) |
 | <a id="appearance-refinements"></a>Appearance, themes and sidebar layout | [Settings and help](Settings-and-help#appearance) |
-| <a id="random-album-playback"></a><a id="combined-browse-menus"></a><a id="random-order-without-playback"></a><a id="clear-search-fields"></a>Random playback, filter menus and clearing searches | Sections above |

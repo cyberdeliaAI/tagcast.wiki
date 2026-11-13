@@ -4,8 +4,6 @@
 
 [Home](Home) › [Managing your collection](Home#managing-your-collection)
 
-[Home](Home) › [Managing your collection](Home#managing-your-collection)
-
 The workspace has three controls that shape how you browse and listen: a collapsible sidebar, sort buttons above your albums and artists, and one side panel for the queue and the details of the current track.
 
 [Sidebar](#navigation) · [Sort buttons](#fixed-sort-buttons) · [Playlist and Details panel](#one-playlist--details-side-panel)

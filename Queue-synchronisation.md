@@ -8,7 +8,7 @@
 
 ## Connect or control a queue
 
-1. Enable **Settings → Devices & queue synchronisation → Enable queue
+1. Enable **Settings → Playback → Devices & queue synchronisation → Enable queue
    synchronisation and remote control**, then save.
 2. Use **Reconnect iBroadcast** and approve `user.queue:read` and
    `user.queue:write`. Ordinary sign-in keeps the existing library/account scopes

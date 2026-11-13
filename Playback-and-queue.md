@@ -2,7 +2,7 @@
 
 [Home](Home) › [Listening to music](Home#listening-to-music)
 
-Open an album and choose **Play album**, or use ▶ beside a track to start there and continue through the album. Playback continues while you browse or edit.
+Open an album and choose **Play**, or use ▶ beside a track to start there and continue through the album. Playback continues while you browse or edit.
 
 [Controls](#player-controls) · [Queue](#keeping-a-queue) · [Remove an entry](#remove-individual-play-queue-entries) · [Sound and output](#audio-output) · [Streaming quality](#streaming-quality-and-track-display) · [Recovery](#playback-error-recovery) · [Now playing views](#now-playing-views) · [Play reporting](#play-reporting) · [Recently played](#recently-played)
 
@@ -10,7 +10,7 @@ Open an album and choose **Play album**, or use ▶ beside a track to start ther
 
 | Control | What happens |
 |---|---|
-| **Play album / ▶ on a track** | Starts that album, from the chosen track, and replaces the existing queue. Clicking the already-current track toggles pause and play. |
+| **Play / ▶ on a track** | Starts that album, from the chosen track, and replaces the existing queue. Clicking the already-current track toggles pause and play. |
 | **+ ▾** on an album card / **Queue ▾** on its page | Opens a menu for the entire album, including every disc of a set. Opening the menu does not change playback. |
 | **+ ▾** beside a track | Opens the same menu for just that track. Use the arrow keys to choose, Escape to close, or click outside. |
 | **Add to queue** | Appends the chosen track or album without interrupting the current track. An empty queue starts playing when you add to it. |
@@ -80,7 +80,7 @@ Stopping, changing the selected track, account or library, or starting shutdown 
 
 ## Gapless album playback
 
-Gapless is **experimental and off by default**. Choose **Settings → Playback → Original file (Premium)**, save, enable **Gapless playback for albums in order**, then start a fresh run with **Play album**. Compatible consecutive FLAC tracks then play from a continuous buffer, each with its own time bar. Shuffle, Random Album, playlists and active queue synchronisation use standard playback. Starting and seeking near the end can wait for preparation, and unsupported transitions fall back safely. See [Gapless playback](Gapless-playback) for formats, controls and limitations.
+Gapless is **experimental and off by default**. Choose **Settings → Playback → Original file (Premium)**, save, enable **Gapless playback for albums in order**, then start a fresh run with **Play**. Compatible consecutive FLAC tracks then play from a continuous buffer, each with its own time bar. Shuffling, random album playback, playlists and active queue synchronisation use standard playback. Starting and seeking near the end can wait for preparation, and unsupported transitions fall back safely. See [Gapless playback](Gapless-playback) for formats, controls and limitations.
 
 ## Now playing views
 

@@ -4,7 +4,7 @@ Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on
 
 [Tagcast website](https://tagcast.app/) · [Download Tagcast 1.8.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
 
-<a id="tagcast-180"></a><a id="tagcast-170"></a><a id="tagcast-155"></a><a id="tagcast-150"></a><a id="tagcast-140"></a><a id="tagcast-130"></a><a id="tagcast-120"></a><a id="tagcast-110"></a><a id="tagcast-100"></a><a id="tagcast-0851"></a><a id="tagcast-0850"></a><a id="tagcast-0800"></a>
+<a id="tagcast-180"></a>
 
 **Tagcast 1.8.0 is the current stable release.** Older versions are summarised in the [release history](Release-history). It adds compact [workspace controls](Workspace-controls), a guided [First setup](First-setup) and [track-list comparison](Comparing-track-lists). The guides describe this release; see the [1.8.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.8.0) for downloads and known limitations.
 
@@ -78,6 +78,21 @@ Optional features, imports and exports.
 - [Screenshots](Screenshots) and [Screenshot history](Screenshot-history)
 - [Release history](Release-history): what each version added
 - [Development](Development): architecture, tests, documentation maintenance, media kit and licence
+
+### Earlier releases
+
+Older bookmarks lead to their matching release summaries:
+
+- <a id="tagcast-170"></a>[Tagcast 1.7.0](Release-history#tagcast-170)
+- <a id="tagcast-155"></a><a id="tagcast-150"></a>[Tagcast 1.5.5, replacing the withdrawn 1.5.0](Release-history#tagcast-155)
+- <a id="tagcast-140"></a>[Tagcast 1.4.0](Release-history#tagcast-140)
+- <a id="tagcast-130"></a>[Tagcast 1.3.0](Release-history#tagcast-130)
+- <a id="tagcast-120"></a>[Tagcast 1.2.0](Release-history#tagcast-120)
+- <a id="tagcast-110"></a>[Tagcast 1.1.0](Release-history#tagcast-110)
+- <a id="tagcast-100"></a>[Tagcast 1.0.0](Release-history#tagcast-100)
+- <a id="tagcast-0851"></a>[Tagcast 0.85.1](Release-history#tagcast-0851)
+- <a id="tagcast-0850"></a>[Tagcast 0.85.0](Release-history#tagcast-085)
+- <a id="tagcast-0800"></a>[Tagcast 0.80.0](Release-history#tagcast-0800)
 
 Older addresses such as [Editing metadata and artwork](Editing-metadata-and-artwork), [Ratings, favourites and playlists](Ratings-favourites-and-playlists), [Cleanup and duplicates](Cleanup-and-duplicates) and [Upcoming changes](Upcoming-changes) still work and point to the pages above.
 

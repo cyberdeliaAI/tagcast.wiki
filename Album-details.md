@@ -2,9 +2,6 @@
 
 [Home](Home) › [Managing your collection](Home#managing-your-collection)
 
-
-[Home](Home) › [Managing your collection](Home#managing-your-collection)
-
 Open an album from your current browse view. Use the breadcrumb or Back to return with your previous filters and position.
 
 [Album pages](#album-pages) · [Playing](#playing-an-album) · [Tracklists](#compact-album-tracklists) · [Covers](#enlarging-covers) · [Background information](#optional-album-information)
@@ -28,7 +25,7 @@ order, page and scroll position; direct album links fall back to **Albums**.
 
 Album cards and list rows have a **Play** button beside the compact **+** menu. Play starts the complete album or set and replaces the queue without opening another page. The **+** menu keeps its queue actions, and **Add to playlist** is in **More album actions**.
 
-On an album page, **Shuffle album** (the shuffle icon beside **Play album**) queues this album's tracks in random order and starts the first one. **Play album** keeps disc and track order. Both replace the current queue, and Shuffle leaves the stored album order and metadata unchanged. Optional [Gapless playback](Gapless-playback) applies only to **Play album** in normal album order.
+On an album page, the **Shuffle album** icon beside **Play** queues this album's tracks in random order and starts the first one. **Play** keeps disc and track order. Both replace the current queue, and Shuffle leaves the stored album order and metadata unchanged. Optional [Gapless playback](Gapless-playback) applies only to **Play** in normal album order.
 
 To play a randomly chosen album instead, use **Play random album** inside a group such as a genre, year or decade; see [random playback](Browsing-and-discovery#random-order-and-random-playback).
 
@@ -67,7 +64,7 @@ cover. Playback, the queue and browser history stay unchanged.
 
 ## Optional album information
 
-1. Open **Settings → Album information**.
+1. Open **Settings → Discovery → Album information**.
 2. Enable **Show album information from TheAudioDB**, then save Settings.
 3. Open an album and expand **About this album · TheAudioDB** to read the
    available English background text and follow its source link.

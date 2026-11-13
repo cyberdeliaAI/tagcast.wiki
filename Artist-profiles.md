@@ -17,7 +17,7 @@ Open an album artist to browse their albums using the usual search, filters, sor
 
 ## Optional artist biographies
 
-1. Open **Settings → Artist biographies**.
+1. Open **Settings → Discovery → Artist biographies**.
 2. Enable **Show artist biographies from TheAudioDB**, then save Settings.
 3. Open an album artist. If a matching English text is available, expand
    **About this artist** to read it and follow the source link.
