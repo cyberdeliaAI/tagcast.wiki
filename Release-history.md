@@ -4,7 +4,15 @@
 
 A short summary of each public release, newest first, with links to the full release notes and to the guides that describe the feature today. The guides always describe the **current** release. The release notes on GitHub list downloads, checksums and known limitations for each version.
 
-[1.9.0](#tagcast-190) · [1.8.0](#tagcast-180) · [1.7.0](#tagcast-170) · [1.6.5](#tagcast-165) · [1.6.0](#tagcast-160) · [1.5.5](#tagcast-155) · [1.4.0](#tagcast-140) · [1.3.0](#tagcast-130) · [1.2.0](#tagcast-120) · [1.1.0](#tagcast-110) · [1.0.0](#tagcast-100) · [0.85](#tagcast-0851) · [0.80.0](#tagcast-0800)
+[1.9.7](#tagcast-197) · [1.9.5](#tagcast-195) · [1.9.0](#tagcast-190) · [1.8.0](#tagcast-180) · [1.7.0](#tagcast-170) · [1.6.5](#tagcast-165) · [1.6.0](#tagcast-160) · [1.5.5](#tagcast-155) · [1.4.0](#tagcast-140) · [1.3.0](#tagcast-130) · [1.2.0](#tagcast-120) · [1.1.0](#tagcast-110) · [1.0.0](#tagcast-100) · [0.85](#tagcast-0851) · [0.80.0](#tagcast-0800)
+
+## Tagcast 1.9.7
+
+[Review and empty the iBroadcast trash](Trash-and-duplicates#empty-the-ibroadcast-trash), with acknowledgement, extra confirmation and fresh read-back. Emptying moves files to Unavailable Files; it is not permanent deletion. [Uploads](Music-uploads) remember recent outcomes within a session, check the remote hash list again before sending and stop at a reported storage limit. [Similar in your library](Artist-profiles#similar-in-your-library) is a disclosure beside the biography, [update notes](Updating-Tagcast#checks-and-release-notes) are formatted safely, and [incomplete creations](Saving-and-history#incomplete-creations) are reported without automatic cleanup or retries. [Release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.7).
+
+## Tagcast 1.9.5
+
+Last.fm artist discovery matched against albums already in the loaded library, with a local-genre fallback and a Settings option for local-only matching. Both states of [Combine Multi-Disc Album Sets](Multi-disc-albums) are supported for browsing/playback and supported track edits; album editing remains restricted when combining is on. Healthy metadata sources with no matches no longer leave large empty result blocks. [Release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.5).
 
 ## Tagcast 1.9.0
 

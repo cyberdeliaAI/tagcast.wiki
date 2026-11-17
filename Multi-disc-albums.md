@@ -2,7 +2,7 @@
 
 [Home](Home) › [Cleaning and organising](Home#cleaning-and-organising)
 
-Check this setting **before your first album edit**. iBroadcast has a **Combine Multi-Disc Album Sets** option, and **you should keep it off**. Tagcast groups the discs itself while keeping the separate album records it needs to save changes.
+Tagcast supports both states of iBroadcast's **Combine Multi-Disc Album Sets** option. **Off is recommended for full album editing:** Tagcast can group separate discs visually while keeping the native album records needed for individual disc changes. With combining on, browsing, playback and supported track edits remain available, with the restrictions below.
 
 You can change the setting on [media.ibroadcast.com](https://media.ibroadcast.com/). You can see its current state in Tagcast under **Overview → iBroadcast settings**. After changing it, reload your library in Tagcast.
 
@@ -19,7 +19,14 @@ Discs with the same title, album artist, album year and set of upload dates, but
 
 ## Setting on
 
-iBroadcast then combines disc records in the library it sends and refuses album changes. Tagcast warns you in the review. It can still save supported track changes, but it marks album changes **Not sent · setting**. Turn the setting off, reload, and use **Review the rest again** in the results or in Change history.
+iBroadcast combines disc records in the library it returns. Tagcast shows recognized disc headings and readable track numbers while keeping the supplied native IDs and positions unchanged. Missing original disc IDs or album fields are not reconstructed.
+
+- Track titles, artists, years, genres and credits can still use normal review and save.
+- Album title, album artist, album year, disc fields and track-number edits remain blocked. Splitting, merging and album-artist cleanup need combining off.
+- Per-disc ratings and local favourite identity cannot be reconstructed when iBroadcast has replaced the original disc IDs. Other reviewed operations retain their own guards.
+- If the downloaded view is still combined after you switch the preference off, album editing stays blocked until a fresh separate-disc library is available. Reload explicitly; Tagcast does not poll or change the preference itself.
+
+A dismissible advice banner and a read-only explanation under **Settings → Interface** describe the recommendation. Dismissing the banner never hides editor restrictions. To edit album information, turn combining off in iBroadcast, reload Tagcast and prepare a new review. See the [technical limits](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/combined-albums.md).
 
 Track changes have different restrictions. Cleanup that writes album artists needs the setting off too, while genre and track cleanup are not blocked by it; see [Metadata cleanup](Metadata-cleanup).
 

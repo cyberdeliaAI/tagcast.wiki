@@ -2,11 +2,11 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged. Choose the desktop app for macOS, Windows or Linux, or run the same application in your browser with Python. Tagcast is an independent application for iBroadcast.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.9.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.9.7](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.7) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
 
-<a id="tagcast-190"></a>
+<a id="tagcast-197"></a>
 
-**Tagcast 1.9.0 is the current stable release.** It adds [desktop update downloads and confirmed installation](Updating-Tagcast) for supported installations, and places the [Change history actions](Saving-and-history#overview-and-change-history) above the entries. Install 1.9.0 manually once when upgrading from 1.8.0. See the [1.9.0 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.0) for downloads and platform limits; earlier releases are in [Release history](Release-history).
+**Tagcast 1.9.7 is the current stable release.** It adds [reviewed trash emptying](Trash-and-duplicates#empty-the-ibroadcast-trash), improves [uploads](Music-uploads), places [Similar in your library](Artist-profiles#similar-in-your-library) beside the artist biography and formats [update notes](Updating-Tagcast#checks-and-release-notes). Both iBroadcast multi-disc display settings are supported, with [album-editing limits when combining is on](Multi-disc-albums). See the [1.9.7 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.7) for downloads and platform routes.
 
 ## Start here
 
@@ -55,7 +55,7 @@ Find and fix problems, remove duplicates and check results.
 
 - [Overview and metadata health](Overview-and-metadata-health): see what is missing
 - [Metadata cleanup](Metadata-cleanup) and [Album and track years](Album-and-track-years): reviewed changes across many albums
-- [Trash and duplicate copies](Trash-and-duplicates): move chosen tracks to iBroadcast's trash
+- [Trash and duplicate copies](Trash-and-duplicates): reviewed moves and emptying of iBroadcast's trash
 - [Multi-disc albums](Multi-disc-albums): the iBroadcast setting to check before editing
 - [Saving, history and recovery](Saving-and-history): read a save result and recover from an uncertain one
 
@@ -84,6 +84,8 @@ Optional features, imports and exports.
 
 Older bookmarks lead to their matching release summaries:
 
+- <a id="tagcast-195"></a>[Tagcast 1.9.5](Release-history#tagcast-195)
+- <a id="tagcast-190"></a>[Tagcast 1.9.0](Release-history#tagcast-190)
 - <a id="tagcast-180"></a>[Tagcast 1.8.0](Release-history#tagcast-180)
 - <a id="tagcast-170"></a>[Tagcast 1.7.0](Release-history#tagcast-170)
 - <a id="tagcast-155"></a><a id="tagcast-150"></a>[Tagcast 1.5.5, replacing the withdrawn 1.5.0](Release-history#tagcast-155)

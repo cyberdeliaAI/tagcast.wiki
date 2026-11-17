@@ -8,7 +8,7 @@ Tagcast checks the public GitHub release information for a newer stable version.
 
 ## From 1.8.0 to 1.9.0
 
-**Install 1.9.0 manually once.** Version 1.8.0 can notify you about releases, but does not contain the new desktop installer. Quit the old app or terminal server, then follow [Getting started](Getting-started) to replace the package or update through Homebrew. Settings, sign-in data and library caches stay in their normal folders.
+**Install the latest stable release manually once.** Version 1.8.0 can notify you about releases, but does not contain the new desktop installer. Quit the old app or terminal server, then follow [Getting started](Getting-started) to replace the package or update through Homebrew. Settings, sign-in data and library caches stay in their normal folders.
 
 1.9.0 is the first version that can download and install a later stable release on supported installations. Windows downloads remain unsigned and use manual updates.
 
@@ -16,7 +16,7 @@ Tagcast checks the public GitHub release information for a newer stable version.
 
 Open **Settings → About & updates → Tagcast updates**. **Automatically check for new stable releases** controls the daily startup check; **Check for updates** checks immediately. Failed checks stay separate from the iBroadcast connection.
 
-When a newer release is available, open its notification or choose **View release & downloads →** in Settings to read the release notes inside Tagcast. The dialog does not open itself. Notes appear as plain text; embedded images and HTML are not loaded. Inside the dialog, **View release & downloads ↗** opens the official page for complete notes and manual downloads.
+When a newer release is available, open its notification or choose **View release & downloads →** in Settings to read the release notes inside Tagcast. The dialog does not open itself. From 1.9.7, notes use safe formatting for headings, lists, emphasis, code and simple tables. Embedded images and executable HTML are not loaded; links are restricted to HTTPS. Earlier updater versions show plain text. Download progress preserves the notes' scroll position and keyboard focus. Inside the dialog, **View release & downloads ↗** opens the official page for complete notes and manual downloads.
 
 [![Example update dialog with release notes and explicit download controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/update-dialog.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/update-dialog.png)
 

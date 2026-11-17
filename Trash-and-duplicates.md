@@ -4,7 +4,17 @@
 
 Remove unwanted tracks or duplicate copies by moving them to iBroadcast's trash. Every trash operation has its own review. Metadata can suggest copies, but it cannot establish audio identity or sound quality. Tagcast never permanently deletes music, and it never changes your local music files.
 
-[One album](#move-tracks-to-trash) · [Compare years](#compare-track-years-before-trashing) · [Complete albums](#move-complete-albums-to-trash) · [Library-wide suggestions](#review-suggested-copies-across-the-library) · [Interrupted results](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted)
+[Empty trash](#empty-the-ibroadcast-trash) · [One album](#move-tracks-to-trash) · [Compare years](#compare-track-years-before-trashing) · [Complete albums](#move-complete-albums-to-trash) · [Library-wide suggestions](#review-suggested-copies-across-the-library) · [Interrupted results](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted)
+
+## Empty the iBroadcast trash
+
+1. Open **Settings → Data & exports → Review iBroadcast trash…**. This explicitly checks the current library revision and shows the trashed tracks, 50 per page. Opening Settings alone does not read or empty the trash.
+2. Review the list, tick the acknowledgement, then choose **Empty trash…** and accept the extra confirmation. This empties the entire reviewed iBroadcast trash; it is separate from selecting tracks to move there.
+3. Wait for the fresh library read-back. Tagcast records confirmed or unconfirmed results in Change history and its export. It never automatically repeats an uncertain request, and there is no Undo or resend action for emptying.
+
+Before sending, Tagcast checks the revision again and rejects a changed trash snapshot. A matching current library is reused; a changed or unknown revision requires a download. A fresh read-back still follows the request even at an unchanged revision. For a large library that final read can take a while, regardless of the number of trashed tracks. Reviews expire after 15 minutes and are limited to 10,000 tracks; use iBroadcast for a larger trash.
+
+**This is not permanent deletion.** iBroadcast moves emptied files to **Unavailable Files** in its Track Dashboard, where they may still count toward storage. Restoration and permanent Dashboard deletion remain in iBroadcast. Tagcast never deletes local music files. See [save and read-back safeguards](Saving-and-history).
 
 ## Move tracks to trash
 

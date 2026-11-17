@@ -131,9 +131,15 @@ Reviewed actions show a small moving bar beside their status text while they wor
 
 Album trash distinguishes checking or moving a batch from verifying its result. **Stop after current request** stays available, and the indicator stays active while the current request and its read-back finish. After a metadata or image dialog closes, **Checking saves…** shows the same cue until the background read-back finishes. Finished and error messages stay readable with the animation stopped. With a reduced-motion preference the indicator is still. The bar is not a percentage or a completion confirmation.
 
+## Incomplete creations
+
+A multi-step save can create an artist, upload artwork or create a split destination before a later step fails. Results and Change history/export now report known creations or uncertain outcomes when available. A reported object may remain in iBroadcast; the message is not proof that it is unused.
+
+Tagcast does not automatically delete these objects, roll back other changes or repeat an uncertain request. Inspect iBroadcast before deciding what to do next. These diagnostics do not change the existing per-track lyrics checks, metadata reviews or read-back rules.
+
 ## Combine Multi-Disc Album Sets
 
-This explanation has its own page: [Multi-disc albums](Multi-disc-albums). In short, keep the iBroadcast setting **off**, reload Tagcast after changing it, and expect Overview totals to differ from the grouped album counts in the sidebar.
+This explanation has its own page: [Multi-disc albums](Multi-disc-albums). Both states are supported; keep the iBroadcast setting **off for full album editing**, reload Tagcast after changing it, and expect Overview totals to differ from grouped sidebar counts. Combining on retains browsing, playback and supported track edits, with the documented album restrictions.
 
 ## Large libraries
 

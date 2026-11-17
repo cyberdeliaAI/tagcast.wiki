@@ -42,6 +42,14 @@ Only **Start uploads** sends the files marked **Ready to upload**, one at a time
 
 After a fully successful upload the old path selection clears, and the results stay visible until **New upload**. Failed, uncertain or incomplete jobs keep their selection for inspection. Choosing a new selection never sends anything automatically.
 
+## Duplicate checks and a full storage account
+
+Immediately before the first audio request, Tagcast gets a fresh remote MD5 list and skips reviewed files now listed there. If that check fails, no audio is sent and a new preparation is needed. Recent accepted and uncertain outcomes are also remembered within the same account/upload session, so a delayed list does not immediately make those files new again. Uncertainty is never treated as success.
+
+That guard stays in RAM across reviews and clearing results, with a bound of 10,000 unlisted outcomes. It clears on restart, disconnect, disabling uploads or account/session replacement; it is not a permanent upload log. Check iBroadcast before starting a new session for an unresolved upload.
+
+If iBroadcast reports its storage limit, Tagcast stops the queue, keeps earlier outcomes and checks them against a fresh list. It does not send every remaining file or automatically retry uncertain uploads. This depends on the service reporting its machine-readable storage-limit flag.
+
 ## Find the new music
 
 iBroadcast processes the uploaded files and reads their embedded metadata. Choose **Reload library** after processing to see the new albums in Tagcast. Tagcast does not reload the whole library during an upload, so playback stays independent.

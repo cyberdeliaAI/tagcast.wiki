@@ -37,7 +37,7 @@ Installing a downloaded update always needs confirmation and waits for accepted 
 
 ## Safe changes to your library
 
-Metadata, playlist, tag and trash changes show a review first. Tagcast checks the current values before sending, sends each change once and reads the result back; see [Saving, history and recovery](Saving-and-history). Tagcast never permanently deletes music: trash moves go to iBroadcast's trash, and Tagcast cannot restore or permanently delete trashed music, so use iBroadcast for that. Downloads and uploads begin only when you choose **Start**.
+Metadata, playlist, tag and trash changes show a review first. Tagcast checks the current values before sending, sends each change once and reads the result back; see [Saving, history and recovery](Saving-and-history). Tagcast never permanently deletes music. Reviewed trash moves send chosen tracks to iBroadcast's trash; a separate [empty-trash review](Trash-and-duplicates#empty-the-ibroadcast-trash) moves them to Unavailable Files in the Track Dashboard. Restoration and permanent deletion remain in iBroadcast. Downloads and uploads begin only when you choose **Start**.
 
 ## Download signing and platform security
 

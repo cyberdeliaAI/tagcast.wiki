@@ -8,10 +8,10 @@ Open **Settings** at the bottom of the sidebar. It is a normal page inside the a
 | --- | --- | --- |
 | [Interface](#interface) | Language, library banner, metadata-editing preference, sidebar shortcuts and order | Immediate local choices; language also synchronises with server settings when available. |
 | [Playback](#playback) | Compact-player labels, Now playing view, experimental Gapless, streaming quality, play reporting, queue synchronisation | Display and Gapless choices apply immediately or on the next opening or track. Server preferences need **Save changes**. |
-| [Discovery](#discovery) | 1001 Albums, artist biographies, album information | **Save changes**; analyses remain explicit. |
+| [Discovery](#discovery) | Similar music, 1001 Albums, artist biographies, album information | **Save changes**; analyses remain explicit. |
 | [Appearance](#appearance) | Light, Dark or Auto, colour palette, custom themes | Immediate local choices; a custom theme applies when you save it. |
 | [Sources & keys](#online-sources--keys) | Source selection, keys, automatic editor lookup | **Save changes**; removing a key submits the current server settings. |
-| [Data & exports](#data--exports) | Library metadata export, Change history export, music uploads | Explicit preparation, download and approval actions. |
+| [Data & exports](#data--exports) | Library metadata export, Change history export, music uploads, reviewed trash emptying | Explicit preparation, download and approval actions. |
 | [About & updates](#about--updates) | Community and update controls | Links and manual checks are explicit; the daily automatic-check switch needs Save. The desktop dialog has a separate local automatic-download preference. |
 
 Server-backed preferences need the Tagcast server. **Discard changes** discards only unsaved server preferences; it does not undo browser choices that already applied immediately. Warnings and errors stay visible. For where each setting lives, see [What is saved where](Whats-saved-where).
@@ -83,6 +83,11 @@ These are immediate local display preferences. Audio playback, streaming quality
 
 ## Discovery
 
+### Similar music
+
+**Use Last.fm for similar artists** defaults to on and needs **Save changes**. The Last.fm source and an API key must also be available under **Sources & keys**. Turn this preference off for local genre matching only. Opening Settings or saving the preference never starts discovery; explicitly open **Similar in your library** on an artist page. See [similar music](Artist-profiles#similar-in-your-library).
+
+
 **Enable 1001 Albums** shows its optional sidebar page after Save. Use **Open 1001 Albums**, then **Analyse my library** when you choose; saving the switch does not start an analysis. Bundled album background texts stay available even when the discovery page is disabled. See [1001 Albums](1001-Albums).
 
 [![Discovery settings with opt-in 1001 Albums and artist-biography controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-discovery.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-discovery.png)
@@ -131,11 +136,15 @@ Choose the optional data to include, then **Prepare JSON export** or **Prepare C
 
 **Enable music uploads** is off by default. Save it first, then use **Approve upload permission…** to reconnect if needed. Once permission is approved the button disappears and Settings confirms the approval. **Open Uploads →** goes to the reviewed selection workflow. Enabling or authorising never sends audio; only an explicit **Start uploads** does. See [Music uploads](Music-uploads).
 
+### iBroadcast trash
+
+**Review iBroadcast trash…** opens a current, separately confirmed review. Emptying needs an acknowledgement and extra confirmation, followed by fresh read-back. It moves files to Unavailable Files rather than deleting them permanently. Opening Settings does not read or empty the trash. See [emptying the trash](Trash-and-duplicates#empty-the-ibroadcast-trash).
+
 ## About & updates
 
 ### Tagcast updates
 
-**Automatically check for new stable releases** enables public GitHub checks, at most once a day. **Check for updates** checks immediately. **View release & downloads →** opens a newer release's notes inside Tagcast; the dialog also links to the official release page. Supported desktop installations offer an explicit download and confirmed installation; Windows, portable, Homebrew and source copies keep their respective manual routes. Automatic downloading starts off, and ordinary Quit never installs an update. No iBroadcast credentials or library data are sent. Install 1.9.0 manually once from 1.8.0. See [Updating Tagcast](Updating-Tagcast).
+**Automatically check for new stable releases** enables public GitHub checks, at most once a day. **Check for updates** checks immediately. **View release & downloads →** opens a newer release's notes inside Tagcast; the dialog also links to the official release page. Supported desktop installations offer an explicit download and confirmed installation; Windows, portable, Homebrew and source copies keep their respective manual routes. Automatic downloading starts off, and ordinary Quit never installs an update. No iBroadcast credentials or library data are sent. From 1.8.0 or earlier, install the latest stable release manually once. See [Updating Tagcast](Updating-Tagcast).
 
 ### Community
 
