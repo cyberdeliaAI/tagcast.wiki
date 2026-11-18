@@ -42,12 +42,12 @@ Metadata, playlist, tag and trash changes show a review first. Tagcast checks th
 ## Download signing and platform security
 
 - **macOS:** the downloads are **Developer ID signed and notarized by Apple**. Notarization is verified after the archive is extracted.
-- **Windows:** the downloads are **not yet Authenticode signed**. Tagcast has applied for free code signing through SignPath; approval and integration are pending, so no Windows download is signed yet. Windows may show **More info → Run anyway** after you have checked the source and the checksum. Do not turn off system-wide protections.
+- **Windows:** the downloads are **not Authenticode signed**. Windows may show **More info → Run anyway** after you have checked the source and the checksum. Do not turn off system-wide protections.
 - **Linux:** the DEB and the TAR.GZ each have a SHA-256 companion file for checking your download.
 - **Checksums:** compare the SHA-256 of your download with its `.sha256` file. This detects a corrupt or different file; it does not make an untrusted source trustworthy. See [Verify and open the download](Getting-started#verify-and-open-the-download).
 - **Browser safety:** the desktop sign-in window is limited to the official authorisation flow. The Python-served interface sends a Content Security Policy, and the desktop app keeps its own restrictions.
 
-Signing is part of release preparation. It does not add any account or music-data upload to the running app. The full [code signing policy](https://github.com/cyberdeliaAI/tagcast#code-signing-policy) names the roles and the planned signing service.
+Signing is part of release preparation. It does not add any account or music-data upload to the running app. The full [code signing policy](https://github.com/cyberdeliaAI/tagcast#code-signing-policy) describes the release signing process and who approves it.
 
 ## Reporting a problem safely
 
