@@ -4,6 +4,28 @@
 
 This gallery collects the screenshots used in the guides, newest first. Every caption names the version and date of its capture. Guides keep older examples where they explain a workflow that has no newer capture, and label them as earlier interfaces. A screenshot shows an interface state; a visible review or progress bar is not evidence that a save completed. The original images are preserved in the repository.
 
+## Tagcast 1.9.8 — 20 November 2026
+
+[![Vinyl with the album sleeve, record and tonearm.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/vinyl.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/vinyl.png)
+
+*Vinyl with the album sleeve, record and tonearm.*
+
+[![Vinyl beside synchronised lyrics and LRCLIB attribution.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/vinyl-with-lyrics.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/vinyl-with-lyrics.png)
+
+*Vinyl beside synchronised lyrics and LRCLIB attribution.*
+
+[![MilkDrop · Ember Tunnel.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/ember-tunnel.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/ember-tunnel.png)
+
+*MilkDrop · Ember Tunnel.*
+
+[![MilkDrop · Kaleido Bloom.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/kaleido-bloom.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/kaleido-bloom.png)
+
+*MilkDrop · Kaleido Bloom.*
+
+[![Stereo · Vectorscope.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/stereo-vectorscope.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/stereo-vectorscope.png)
+
+*Stereo · Vectorscope.*
+
 ## Tagcast 1.9.0 — 13 November 2026
 
 Fourteen maintainer captures, preserved without cropping or retouching. Select an image for full size. The update dialog is an example of an earlier version offer; real checks only offer a release newer than the running app. A visible Checking result is still awaiting read-back.

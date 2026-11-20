@@ -2,11 +2,11 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged. Choose the desktop app for macOS, Windows or Linux, or run the same application in your browser with Python. Tagcast is an independent application for iBroadcast.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.9.7](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.7) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.9.8](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.8) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
 
-<a id="tagcast-197"></a>
+<a id="tagcast-198"></a>
 
-**Tagcast 1.9.7 is the current stable release.** It adds [reviewed trash emptying](Trash-and-duplicates#empty-the-ibroadcast-trash), improves [uploads](Music-uploads), places [Similar in your library](Artist-profiles#similar-in-your-library) beside the artist biography and formats [update notes](Updating-Tagcast#checks-and-release-notes). Both iBroadcast multi-disc display settings are supported, with [album-editing limits when combining is on](Multi-disc-albums). See the [1.9.7 release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.7) for downloads and platform routes.
+**Tagcast 1.9.8 is the current stable release.** Try [Vinyl and three fullscreen effects](Now-playing#vinyl-view), [ListenBrainz discovery](Artist-profiles#similar-in-your-library) and [Artist cleanup for guest credits](Metadata-cleanup#possible-missing-guest-credits). See the [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.8) for the full list.
 
 ## Start here
 
@@ -84,6 +84,7 @@ Optional features, imports and exports.
 
 Older bookmarks lead to their matching release summaries:
 
+- <a id="tagcast-197"></a>[Tagcast 1.9.7](Release-history#tagcast-197)
 - <a id="tagcast-195"></a>[Tagcast 1.9.5](Release-history#tagcast-195)
 - <a id="tagcast-190"></a>[Tagcast 1.9.0](Release-history#tagcast-190)
 - <a id="tagcast-180"></a>[Tagcast 1.8.0](Release-history#tagcast-180)

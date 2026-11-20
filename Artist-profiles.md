@@ -19,11 +19,13 @@ Open an album artist to browse their albums using the usual search, filters, sor
 
 Open **Similar in your library**, below **About this artist**, to find up to six albums by related artists already in your loaded iBroadcast library. Open, Play and Queue use the normal album controls; discovery itself changes neither playback nor metadata. A suggested album's breadcrumb reads **Discover from [artist]**, and Back restores the artist page and completed suggestions.
 
-**Last.fm** is the default. Enable the source and add its API key under **Settings → Sources & keys**; no Last.fm user login or listening history is needed. Only explicitly opening the section or choosing **Refresh suggestions** starts a lookup of the selected artist name. Visiting an artist page or restoring completed results with Back does not start another request.
+Choose **ListenBrainz**, **Last.fm** or **Local genres** under **Settings → Discovery → Similar music**. ListenBrainz is the default when no choice is saved.
 
-Tagcast matches related Last.fm artists against your library, then uses native ratings to choose an album for each artist. A healthy search with no usable local matches falls back to shared genres. Missing keys, disabled services and network errors remain separate errors. The source label shows **Last.fm** or **Your library** according to the results, and the Last.fm attribution stays below the cards.
+- **ListenBrainz** uses a MusicBrainz artist match to find related artists. It needs no account or API key. If Tagcast cannot identify the artist or get usable results, it shows local genre suggestions.
+- **Last.fm** uses the source and API key you configure under **Settings → Sources & keys**. A successful lookup without library matches falls back to local genres. Missing keys and provider errors are shown.
+- **Local genres** uses the genre labels in your loaded library.
 
-For local genres only, turn off **Use Last.fm for similar artists** under **Settings → Discovery → Similar music**, then save. This choice is remembered. See the [technical discovery guide](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/discover.md) for matching, privacy and cache limits.
+Only opening the disclosure or choosing **Refresh suggestions** starts a lookup. The source label identifies the results and the provider credit appears below the cards. See the [technical discovery guide](https://github.com/cyberdeliaAI/tagcast/blob/v1.9.8/docs/discover.md) for matching and privacy details.
 
 ## Optional artist biographies
 

@@ -51,3 +51,9 @@ See the illustrated [album and track years guide](Album-and-track-years).
 **Safeguards.** **For album-artist cleanup, Combine Multi-Disc Album Sets must be disabled in iBroadcast.** Tagcast checks this setting, the complete active disc membership, the album identity and the artist names and IDs before writing. Batches affect at most **200 tracks / 20 displayed albums**, and a native disc of more than 200 tracks must be edited individually. Invalid names, duplicate primary credits and more than 100 additional credits are blocked visibly. Nothing starts automatically when you open Cleanup or prepare a preview.
 
 See the [detailed cleanup instructions](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/metadata-cleanup.md).
+
+## Possible missing guest credits
+
+Open **Overview → Metadata health → Artist cleanup…** and choose **Analyse guest credits**. Tagcast reads the loaded library for explicit credits such as `(feat. Artist)` in track titles. It lists possible omissions by album when the named guest matches one existing artist and has no matching track credit.
+
+Choose **Open track editor** to inspect a result. Changes use the standard review and save. Run the analysis again after the library changes.

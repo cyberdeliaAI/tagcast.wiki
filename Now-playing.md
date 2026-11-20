@@ -7,7 +7,7 @@ Now playing is where you listen with artwork, lyrics and the queue in front of y
 | View | Good for | How to open it |
 |---|---|---|
 | [Listening page](#listening-page) | Artwork, lyrics and the queue in the app window | **Now playing**, above the sidebar |
-| [Fullscreen or in-window view](#fullscreen-now-playing) | Cover or CD, with lyrics or a visualization | The expanded-view icon in the player |
+| [Fullscreen or in-window view](#fullscreen-now-playing) | Cover, CD or Vinyl, with lyrics or a visualization | The expanded-view icon in the player |
 | [Mini Player](#desktop-mini-player) | A small window beside other apps (desktop app) | **View → Open Mini Player** |
 | [Playlist and Details panel](Workspace-controls#one-playlist--details-side-panel) | The queue and track details next to your browsing | The panel button in the header |
 
@@ -34,7 +34,7 @@ With an empty queue the page shows one **Browse albums** action. The empty lyric
 
 The expanded-view icon in the player opens a focused cover view. **Settings → Playback → Now playing view** chooses **Fullscreen** (default) or **In app window**. In app window fills the current window without asking the operating system for fullscreen. The choice is remembered in this browser or desktop profile and applies the next time you open the view. The desktop **View → Toggle Full Screen** command is independent.
 
-- **Cover / CD** is one segmented choice. **Lyrics** is a separate toggle.
+- **Cover / CD / Vinyl** is one segmented choice. **Lyrics** is a separate toggle.
 - Without lyrics, artwork and track details are centred. With lyrics, artwork and details sit on the left and the timed text uses the space on the right.
 - The top bar shows the queue position and the next track when available, with separate Mini Player and Exit icons. The player controls stay centred below.
 - Press **Escape** or use either **Exit full screen** icon to return. Playback and the queue continue without restarting. Where native browser fullscreen is unavailable, the view fills the browser window.
@@ -48,7 +48,7 @@ The expanded-view icon in the player opens a focused cover view. **Settings → 
 
 ## Optional CD view
 
-The album cover is the default. Choose **CD** in the **Cover / CD** control, or use **Settings → Playback → Now playing artwork → Spinning CD** or **Album cover**. Both give the same remembered choice, independent of Fullscreen / In app window.
+The album cover is the default. Choose **CD** in the **Cover / CD / Vinyl** control, or use **Settings → Playback → Now playing artwork → Spinning CD** or **Album cover**. Both give the same remembered choice, independent of Fullscreen / In app window.
 
 The sleeve stays upright and readable while a tinted, printed disc rotates partly outside it. Only the printed label rotates; reflections and the centre hub stay still. The CD turns while audio plays, pauses during pause or buffering and resumes from the same angle. It stays still when your system requests reduced motion. The audio, queue and artwork are the same, so changing the display never restarts playback, and the layout adapts to smaller windows.
 
@@ -58,13 +58,25 @@ Choose **Lyrics** to keep the CD beside the lyrics. Source choices and lookup ru
 
 *Tagcast 1.7.0: upright sleeve and printed disc beside LRCLIB lyrics, with the shared player controls. Attribution and the temporary-display label stay visible.*
 
+## Vinyl view
+
+Choose **Vinyl** in the expanded player or under **Settings → Playback → Now playing artwork**. A record turns behind the sleeve and the tonearm moves inward as the track progresses, including when you seek. The record stops while paused or buffering. Reduced motion keeps it still and moves the tonearm directly to the current position.
+
+[![Vinyl with the album sleeve, record and tonearm.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/vinyl.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/vinyl.png)
+
+*Vinyl with the album sleeve, record and tonearm.*
+
+Use **Lyrics** to put the timed text next to the record. [See Vinyl with lyrics](Screenshots#tagcast-198--20-november-2026).
+
 ## Lyrics and optional spectrum
 
 The **Lyrics** button in the expanded view, and the lyrics panel on the listening page, can follow timed text from Unison and LRCLIB when you choose an online source. **iBroadcast only** is the default. See [Now playing lyrics](Lyrics#now-playing-lyrics) for source order, following, cover colours and privacy. Displaying text never saves it to iBroadcast.
 
 An optional live spectrum under **Settings → Playback** can sit next to the title, over the cover or along the top edge. Where audio capture is supported, animated bars can also mark the playing row. It observes the existing player, leaves the output selection unchanged and respects reduced motion. Choose Off to switch it off.
 
-## Eight optional music visualizations
+<a id="eight-optional-music-visualizations"></a>
+
+## Optional music visualizations
 
 Off by default. Choose **Visualization** in the expanded view, or **Settings → Playback → Fullscreen visualizations**. This is separate from the listening page's Off / Spectrum / Stereo VU choice and from the compact spectrum. The choice is local to this browser or desktop profile, and lyrics can stay visible beside an effect.
 
@@ -73,13 +85,16 @@ Off by default. Choose **Visualization** in the expanded view, or **Settings →
 | MilkDrop · Aurora | Bundled Butterchurn effect |
 | MilkDrop · Orbit | Bundled Butterchurn effect |
 | MilkDrop · Ribbons | Bundled Butterchurn effect |
+| MilkDrop · Ember Tunnel | Orange tunnel that reacts to bass |
+| MilkDrop · Kaleido Bloom | Mirrored purple shapes |
+| Stereo · Vectorscope | Left and right channel trace |
 | Retro · LED spectrum | Segmented frequency bars |
 | Retro · Oscilloscope | Waveform and grid |
 | Spectrum · Neon ring | Circular frequency spectrum |
 | Space · Starfield | Stars and bass-reactive trails |
 | Spectrum · Waterfall | Rolling frequency history |
 
-**Random · changes every 30 seconds** rotates through all eight effects in a shuffled cycle. Each effect gets a turn before any repeats, and no effect repeats directly after a cycle ends. Only visible playback advances the clock: pause, buffering, seeking and hidden views do not. Selecting a fixed effect stops the rotation. **Off · Cover / CD**, or choosing Cover or CD, returns to artwork.
+**Random · changes every 30 seconds** rotates through all eleven effects in a shuffled cycle. Each effect gets a turn before any repeats, and no effect repeats directly after a cycle ends. Only visible playback advances the clock: pause, buffering, seeking and hidden views do not. Selecting a fixed effect stops the rotation. **Off · Artwork**, or choosing Cover, CD or Vinyl, returns to artwork.
 
 The effects observe the existing analyser and audio element. They do not create another audio output or change the queue, speed, output device or Gapless engine. Butterchurn and its presets are bundled locally, so no external visualization service or preset download is used.
 
@@ -91,7 +106,7 @@ The effects observe the existing analyser and audio element. They do not create 
 
 [![Aurora beside LRCLIB lyrics, with Follow and the provider attribution visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora-with-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/b4b603949633dfc3d276e09f238cbbece3e644cc/docs/screenshots/2026-11-11-visualizations/milkdrop-aurora-with-lyrics.png)
 
-*Aurora with lyrics. Provider attribution stays visible; displaying text does not save it. [See all eight effects and the lyrics combination](Screenshots#visualization-screenshots).*
+*Aurora with lyrics. Provider attribution stays visible; displaying text does not save it. [See the visualization captures](Screenshots#tagcast-198--20-november-2026).*
 
 [![Fullscreen MilkDrop Ribbon visualization with the existing player controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/milkdrop-ribbon.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/milkdrop-ribbon.png)
 

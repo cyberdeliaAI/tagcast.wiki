@@ -19,7 +19,7 @@ The sidebar button in the desktop header hides or shows the left navigation. Nav
 
 ## Fixed sort buttons
 
-**Albums** and **Album artists** have a row of sort buttons below the search controls. The row stays in the sticky toolbar while you scroll. Very short windows fall back to normal scrolling.
+**Albums** and **Album artists** have a row of sort buttons below the search controls. The row stays in the sticky toolbar while you scroll. Very short windows fall back to normal scrolling. Changing the album sort returns to the first results, including in Continuous scroll. While albums are selected, their actions stay below the sort controls.
 
 **Albums** offers **Artist**, **Title**, **Year**, **Added**, **Rating** and **Random**. For the first five, click a button to select it, and click it again to reverse the direction. The pressed state and its arrow show the current order.
 

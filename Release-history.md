@@ -4,7 +4,11 @@
 
 A short summary of each public release, newest first, with links to the full release notes and to the guides that describe the feature today. The guides always describe the **current** release. The release notes on GitHub list downloads, checksums and known limitations for each version.
 
-[1.9.7](#tagcast-197) · [1.9.5](#tagcast-195) · [1.9.0](#tagcast-190) · [1.8.0](#tagcast-180) · [1.7.0](#tagcast-170) · [1.6.5](#tagcast-165) · [1.6.0](#tagcast-160) · [1.5.5](#tagcast-155) · [1.4.0](#tagcast-140) · [1.3.0](#tagcast-130) · [1.2.0](#tagcast-120) · [1.1.0](#tagcast-110) · [1.0.0](#tagcast-100) · [0.85](#tagcast-0851) · [0.80.0](#tagcast-0800)
+[1.9.8](#tagcast-198) · [1.9.7](#tagcast-197) · [1.9.5](#tagcast-195) · [1.9.0](#tagcast-190) · [1.8.0](#tagcast-180) · [1.7.0](#tagcast-170) · [1.6.5](#tagcast-165) · [1.6.0](#tagcast-160) · [1.5.5](#tagcast-155) · [1.4.0](#tagcast-140) · [1.3.0](#tagcast-130) · [1.2.0](#tagcast-120) · [1.1.0](#tagcast-110) · [1.0.0](#tagcast-100) · [0.85](#tagcast-0851) · [0.80.0](#tagcast-0800)
+
+## Tagcast 1.9.8
+
+[Vinyl](Now-playing#vinyl-view) and three new effects for the expanded player, [ListenBrainz for similar music](Artist-profiles#similar-in-your-library) and [Artist cleanup for possible missing guest credits](Metadata-cleanup#possible-missing-guest-credits). Album sorting returns to the first results and selection actions stay in the sticky toolbar. This release also updates Settings, adds seek buffering for eligible MP3 streams and improves large-library browsing and Queue Sync. [Release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.8).
 
 ## Tagcast 1.9.7
 

@@ -6,7 +6,7 @@ Create a read-only snapshot of your library's metadata as JSON, or as linked CSV
 
 ## Complete library metadata exports
 
-1. Open **Settings → Data & exports → Export library metadata**.
+1. Open **Settings → Data & files → Export library metadata**.
 2. Choose the optional data to include, then **Prepare JSON export** or **Prepare CSV ZIP**. No Save is needed.
 3. When the file is ready, choose its separate **Download** button.
 

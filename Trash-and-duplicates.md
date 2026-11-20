@@ -8,7 +8,7 @@ Remove unwanted tracks or duplicate copies by moving them to iBroadcast's trash.
 
 ## Empty the iBroadcast trash
 
-1. Open **Settings → Data & exports → Review iBroadcast trash…**. This explicitly checks the current library revision and shows the trashed tracks, 50 per page. Opening Settings alone does not read or empty the trash.
+1. Open **Settings → Data & files → Review iBroadcast trash…**. This explicitly checks the current library revision and shows the trashed tracks, 50 per page. Opening Settings alone does not read or empty the trash.
 2. Review the list, tick the acknowledgement, then choose **Empty trash…** and accept the extra confirmation. This empties the entire reviewed iBroadcast trash; it is separate from selecting tracks to move there.
 3. Wait for the fresh library read-back. Tagcast records confirmed or unconfirmed results in Change history and its export. It never automatically repeats an uncertain request, and there is no Undo or resend action for emptying.
 

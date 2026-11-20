@@ -8,7 +8,7 @@ Uploads add selected local music to your own iBroadcast library. The feature sta
 
 ## Enable and authorize
 
-1. Open **Settings → Data & exports → Music uploads**.
+1. Open **Settings → Data & files → Music uploads**.
 2. Enable **Enable music uploads** and choose **Save changes**.
 3. If it is shown, choose **Approve upload permission…** and sign in on iBroadcast to approve the extra upload permission. Your existing preferences are kept.
 4. Open **Uploads** in the sidebar, or choose **Open Uploads →** in Settings.

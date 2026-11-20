@@ -91,7 +91,8 @@ The expanded views have their own page, [Now playing](Now-playing).
 | <a id="listening-page"></a>[Listening page](Now-playing#listening-page) | Artwork, lyrics and queue in the app window; the empty-queue **Browse albums** action |
 | <a id="fullscreen-now-playing"></a>[Fullscreen Now playing](Now-playing#fullscreen-now-playing) | Fullscreen or in-window view, Cover / CD and Lyrics controls |
 | <a id="optional-cd-view"></a><a id="optional-cd-view-unreleased"></a>[Optional CD view](Now-playing#optional-cd-view) | The printed disc beside an upright sleeve |
-| <a id="eight-optional-music-visualizations"></a>[Eight optional music visualizations](Now-playing#eight-optional-music-visualizations) | Effects, random rotation and browser limits |
+| [Vinyl view](Now-playing#vinyl-view) | A record and tonearm beside the sleeve |
+| <a id="eight-optional-music-visualizations"></a>[Optional music visualizations](Now-playing#optional-music-visualizations) | Effects, random rotation and browser limits |
 | <a id="lyrics-and-optional-spectrum"></a>[Lyrics and optional spectrum](Now-playing#lyrics-and-optional-spectrum) | Timed lyrics display and the live spectrum |
 | <a id="desktop-mini-player"></a>[Desktop Mini Player](Now-playing#desktop-mini-player) | The compact always-on-top window |
 

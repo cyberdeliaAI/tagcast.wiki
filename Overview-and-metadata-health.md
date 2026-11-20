@@ -14,6 +14,8 @@
 - choose **Clean up metadata…** to review and process many albums with [reviewed Cleanup](Metadata-cleanup), or
 - compare copies and [move chosen tracks to trash](Trash-and-duplicates).
 
+Choose **Artist cleanup…** to check for possible missing guest credits by album. Open a result in the existing track editor to review it. See [Artist cleanup](Metadata-cleanup#possible-missing-guest-credits).
+
 More filters, such as **Missing composer** or **Duplicate tracks**, are available under **Albums → Filters**; see [Browsing and discovery](Browsing-and-discovery#search-filter-and-sort). Overview does not start a Cleanup or change metadata by itself.
 
 **Totals can differ.** Overview uses iBroadcast's own album totals, while the sidebar and browsing cards count the grouped albums that Tagcast displays. With multi-disc albums these numbers can differ; see [Multi-disc albums](Multi-disc-albums#how-albums-are-counted). For failed loads or confusing results, see [Troubleshooting](Troubleshooting).
