@@ -10,7 +10,7 @@ Install Tagcast, connect your iBroadcast account and open your first album. The 
 
 ## Download the desktop app
 
-Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the file for your computer under **Assets**. Replace `VERSION` below with the release number, for example `1.9.8`.
+Open the [latest release](https://github.com/cyberdeliaAI/tagcast/releases/latest) and download the file for your computer under **Assets**. Replace `VERSION` below with the release number, for example `1.9.9`.
 
 | System | File | Requirement |
 |---|---|---|

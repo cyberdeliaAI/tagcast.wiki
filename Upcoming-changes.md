@@ -4,7 +4,7 @@
 
 > **There are no unreleased changes documented here.** This page is kept as an archive so that older links keep working. Every section below describes a feature that has already been released. For a summary by version, see [Release history](Release-history). For current instructions, use the guides linked from [Home](Home).
 
-The latest release is **[Tagcast 1.9.8](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.8)**. Sections are kept at their original addresses for shared links and state which release included them.
+The latest release is **[Tagcast 1.9.9](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.9)**. Sections are kept at their original addresses for shared links and state which release included them.
 
 ## Tagcast 1.9.0
 

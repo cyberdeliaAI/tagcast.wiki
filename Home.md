@@ -2,11 +2,12 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged. Choose the desktop app for macOS, Windows or Linux, or run the same application in your browser with Python. Tagcast is an independent application for iBroadcast.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.9.8](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.8) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.9.9](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.9) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
 
 <a id="tagcast-198"></a>
+<a id="tagcast-199"></a>
 
-**Tagcast 1.9.8 is the current stable release.** Try [Vinyl and three fullscreen effects](Now-playing#vinyl-view), [ListenBrainz discovery](Artist-profiles#similar-in-your-library) and [Artist cleanup for guest credits](Metadata-cleanup#possible-missing-guest-credits). See the [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.8) for the full list.
+**Tagcast 1.9.9 is the current stable release.** Press Play in your [saved queue](Playback-and-queue#keeping-a-queue) while the album overview loads. [Original FLAC albums](Gapless-playback#preparation-and-controls) can start playing before the first track finishes downloading. See the [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.9) for the full list.
 
 ## Start here
 

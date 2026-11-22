@@ -4,7 +4,11 @@
 
 A short summary of each public release, newest first, with links to the full release notes and to the guides that describe the feature today. The guides always describe the **current** release. The release notes on GitHub list downloads, checksums and known limitations for each version.
 
-[1.9.8](#tagcast-198) · [1.9.7](#tagcast-197) · [1.9.5](#tagcast-195) · [1.9.0](#tagcast-190) · [1.8.0](#tagcast-180) · [1.7.0](#tagcast-170) · [1.6.5](#tagcast-165) · [1.6.0](#tagcast-160) · [1.5.5](#tagcast-155) · [1.4.0](#tagcast-140) · [1.3.0](#tagcast-130) · [1.2.0](#tagcast-120) · [1.1.0](#tagcast-110) · [1.0.0](#tagcast-100) · [0.85](#tagcast-0851) · [0.80.0](#tagcast-0800)
+[1.9.9](#tagcast-199) · [1.9.8](#tagcast-198) · [1.9.7](#tagcast-197) · [1.9.5](#tagcast-195) · [1.9.0](#tagcast-190) · [1.8.0](#tagcast-180) · [1.7.0](#tagcast-170) · [1.6.5](#tagcast-165) · [1.6.0](#tagcast-160) · [1.5.5](#tagcast-155) · [1.4.0](#tagcast-140) · [1.3.0](#tagcast-130) · [1.2.0](#tagcast-120) · [1.1.0](#tagcast-110) · [1.0.0](#tagcast-100) · [0.85](#tagcast-0851) · [0.80.0](#tagcast-0800)
+
+## Tagcast 1.9.9
+
+With a saved library, the [restored queue](Playback-and-queue#keeping-a-queue) can play while the album overview loads and Tagcast checks for changes. In [gapless album playback](Gapless-playback#preparation-and-controls), the first Original FLAC can start while it downloads. [Release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.9).
 
 ## Tagcast 1.9.8
 

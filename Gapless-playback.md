@@ -28,7 +28,7 @@ Gapless owns its own preparation and fallback path. The ordinary player's [error
 
 ## Preparation and controls
 
-The current file is prepared before playback, so starting can take longer than normal streaming. Longer tracks start while later preparation continues, and very short consecutive tracks can need one more file before startup. A seek near the end of a track can wait for preparation while the current audio continues. **Next**, **Previous** and queue changes are supported but are not promised to be seamless.
+For Original FLAC, Tagcast can play the first track once it has buffered a group of verified frames. It continues downloading the same file and checks its total sample count before preparing the next track. A short intro may wait for the next track, and a very short sequence can need one more track before playback starts. MP3 still needs full-file preparation. A seek near the end of a track can wait for preparation while the current audio continues. **Next**, **Previous** and queue changes are supported but are not promised to be seamless.
 
 The existing bounded preparation, coded-buffer eviction and fallback timeouts stay in place. Sleep and wake, and physical device changes, depend on the operating system and need separate practical validation; a successful synthetic measurement does not prove those paths. AirPlay through **System default** is still a system output route, not a native AirPlay integration.
 

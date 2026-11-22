@@ -33,6 +33,8 @@ The player stays at the bottom of the window, with Previous and Next around the 
 
 Tagcast remembers the local queue in the same browser or desktop profile and local address, separately for each account. It restores the track order, repeated entries, Up next, the selected track, Repeat and Shuffle against your current library metadata. It never starts audio by itself: press Play to start the selected track from the beginning. Elapsed playback time is not restored.
 
+When Tagcast has a usable saved library for your account, press **Play** as soon as the queue appears. The album overview can still be loading. A background check picks up changes from iBroadcast and keeps your current track playing. First-time sign-in and an expired library cache require an online library load.
+
 - Recovery is limited to 10,000 queue entries and depends on available browser storage. Tracks no longer in the library are left out.
 - Clearing the queue also clears its saved list.
 - A different browser, profile or address has separate storage, and clearing site data removes the queue.
