@@ -4,6 +4,40 @@
 
 This gallery collects the screenshots used in the guides, newest first. Every caption names the version and date of its capture. Guides keep older examples where they explain a workflow that has no newer capture, and label them as earlier interfaces. A screenshot shows an interface state; a visible review or progress bar is not evidence that a save completed. The original images are preserved in the repository.
 
+## Tagcast 2.0.0 — 2 December 2026
+
+Ten screenshots captured on macOS. Select any image to open the original at 2678 × 1788, or [browse the full gallery on GitHub](https://github.com/cyberdeliaAI/tagcast/tree/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0).
+
+| Now playing | Albums with Up next |
+| --- | --- |
+| [![The Cowsills’ “On My Side” with synchronised LRCLIB lyrics, the visualiser and the play queue.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/now-playing-lyrics-queue.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/now-playing-lyrics-queue.png) | [![The album grid beside the open Up next panel, with Masayoshi Takanaka playing.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/albums-up-next.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/albums-up-next.png) |
+
+<details>
+<summary>Library browsing and Health (4 screenshots)</summary>
+
+| Albums by decade | Album artists |
+| --- | --- |
+| [![Albums sorted by year, with the 2020s shelf and a decade index on the right.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/albums-by-decade.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/albums-by-decade.png) | [![Large artist cards in random order, with shortcuts to track artists and composers.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/album-artists.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/album-artists.png) |
+
+| Browse by genre | Library health |
+| --- | --- |
+| [![Genre cards show album counts, with links to Tags, Years and upload views.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/browse-genres.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/browse-genres.png) | [![Smart checks, metadata coverage and iBroadcast service status at the time of capture.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/health.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/health.png) |
+
+</details>
+
+<details>
+<summary>Artist pages, biographies and similar artists (4 screenshots)</summary>
+
+| Artist discography | Artist biography |
+| --- | --- |
+| [![The Cowsills’ Albums tab with artist-level filters, playback controls and album covers.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/artist-albums.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/artist-albums.png) | [![The About tab shows The Cowsills’ biography and credits TheAudioDB.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/artist-biography.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/artist-biography.png) |
+
+| Similar artists | Artist page in a second theme |
+| --- | --- |
+| [![The Similar tab uses Last.fm to find albums already in the library by artists related to The Cowsills.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/artist-similar.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/artist-similar.png) | [![The Leningrad Cowboys’ discography in a dark theme with red accents.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/artist-albums-red-theme.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7dda3bec065b0b79f7ca251b8fd4965cc1b1d0d6/docs/screenshots/2026-12-02-2.0.0/artist-albums-red-theme.png) |
+
+</details>
+
 ## Tagcast 1.9.8 — 20 November 2026
 
 [![Vinyl with the album sleeve, record and tonearm.](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/vinyl.png)](https://raw.githubusercontent.com/wiki/cyberdeliaAI/tagcast/images/v1.9.8/vinyl.png)
