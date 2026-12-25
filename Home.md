@@ -8,7 +8,7 @@ Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on
 
 **Tagcast 2.2.0 is the current stable release.** [Work through a Health check](Overview-and-metadata-health#work-through-a-check) album by album, mark tracks to [fix later](Overview-and-metadata-health#fix-later) while you listen, and [check unconfirmed saves again](Saving-and-history#check-again). [Uploads](Music-uploads#compare-with-your-library) show which files you already have. See the [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v2.2.0) for the full list.
 
-Tagcast 2.0 redesigned the interface. Screenshots and some guides still show the earlier layout; screenshot captions name their version.
+Tagcast 2.0 redesigned the interface. The guides describe the current layout. Most screenshots still show an earlier one; their captions name the version.
 
 ## Start here
 

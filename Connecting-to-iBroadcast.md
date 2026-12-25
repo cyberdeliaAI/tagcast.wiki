@@ -11,7 +11,7 @@ Connect Tagcast to your iBroadcast account to browse, play and edit your own lib
 Tagcast includes its public iBroadcast client ID. **You do not need to create an app, copy a client ID or supply a client secret.** You approve access on the iBroadcast website, and your password stays on iBroadcast.
 
 1. Open Tagcast. Seeing the demo library before you connect is normal.
-2. Click **Connect iBroadcast** near the bottom of the **left sidebar**, or **Demo · Connect** at the **top right**. On a small screen, open the navigation menu to reach the sidebar controls.
+2. Click **Connect iBroadcast →** at the bottom of the **left sidebar**. On a small screen, open the navigation menu to reach the sidebar controls.
 3. Choose **Sign in with iBroadcast**. In the desktop app, iBroadcast opens in a dedicated sign-in window. In the browser version it opens in your browser.
 4. Sign in there, or choose **Continue as** if your account is already signed in.
 5. Review and allow the requested permissions. Optional features such as uploads and queue synchronisation ask for their extra permissions only when you enable them.
@@ -29,17 +29,17 @@ The desktop sign-in window is restricted to the official authorisation flow. It 
 
 ## After you allow access
 
-You should not need any further setup. The connection dialog closes, and the indicator at the top right shows **Loading library…** while Tagcast reads your collection. When loading finishes:
+You should not need any further setup. The connection dialog closes, and the status at the bottom of the sidebar shows **Loading library…** while Tagcast reads your collection. When loading finishes:
 
 - Your own artists and albums replace the demo library.
-- The top-right indicator changes to **Live**.
-- The bottom of the sidebar shows your account name and a green connection dot, with **Reload library** and **Disconnect** available.
+- The status changes to **Live**, with a green dot. Click it to see which account is connected, and for **Reload library**, **Download everything again** and **Disconnect**.
+- **Reload library** also has its own button at the bottom of the sidebar, and **Disconnect** is also under **Settings → Account**.
 
 The authorisation success page only confirms that you granted permission. Tagcast still has to retrieve the sign-in result and load your library, and that page does not display your collection. The first download of a large library can take a while; leave Tagcast open while **Loading library…** is visible. Later starts reuse a local cache when iBroadcast reports no changes.
 
 ## If Tagcast still shows the demo
 
-1. If the top-right indicator says **Loading library…**, let the current download finish first.
+1. If the status at the bottom of the sidebar says **Loading library…**, let the current download finish first.
 2. If it still says **Demo · Connect**, click it to open the connection dialog and read its message.
 3. If the dialog says **Connected**, click **Reload library** to request your collection again.
 4. If it says **Waiting for you to approve Tagcast…**, check that you completed the permission step on the iBroadcast website, then return to Tagcast and leave the dialog open. If the code has expired, start again with a new code.

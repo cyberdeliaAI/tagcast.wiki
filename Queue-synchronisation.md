@@ -13,7 +13,7 @@
 2. Use **Reconnect iBroadcast** and approve `user.queue:read` and
    `user.queue:write`. Ordinary sign-in keeps the existing library/account scopes
    when this option is disabled.
-3. Open **Devices**, beside the **Play queue** heading in the [Playlist panel](Workspace-controls#one-playlist--details-side-panel) or on the Now playing page, and choose **Connect this app's queue**. Restore the saved
+3. Open **Devices**, beside the **Play queue** heading in the [side panel](Workspace-controls#one-playlist--details-side-panel) or on the Now playing page. The button appears once queue synchronisation is enabled. Choose **Connect this app's queue**. Restore the saved
    queue and explicitly play here, or replace it with your current local queue.
 4. Choose **Control [device]** to join an available device's queue. Previous/Next,
    Play/Pause, position, volume and repeat control that device. The controller

@@ -6,9 +6,10 @@ Open **Settings** at the bottom of the sidebar. It is a normal page inside the a
 
 | Category | Main controls | When changes apply |
 | --- | --- | --- |
-| [Optional features](#optional-features) | Every feature you can switch on or off, on one page | As in the feature's own category; the **Save** button appears when needed. |
-| [Interface](#interface) | Language, sidebar shortcuts and order | Immediate local choices; language also synchronises with server settings when available. |
-| [Playback](#playback) | Player labels, Now playing view, experimental Gapless, streaming quality, play reporting, queue synchronisation | Display and Gapless choices apply immediately or on the next opening or track. Server preferences need **Save changes**. |
+| [Account](#account) | Your iBroadcast connection and **Disconnect** | Immediate, after you confirm. |
+| [Optional features](#optional-features) | Every feature you can switch on or off, on one page | As in the feature's own category; the **Save changes** button appears when needed. |
+| [Interface](#interface) | First setup, language, long lists, sidebar shortcuts and order | Immediate local choices; the language is saved for every browser and the desktop app on this computer. |
+| [Playback](#playback) | Player labels, Now playing view, lyrics source, player spectrum, visualizations, equalizer and volume levelling, experimental Gapless, streaming quality, play reporting, queue synchronisation | Display, sound and Gapless choices apply immediately or on the next opening or track. Server preferences need **Save changes**. |
 | [Library & editing](#library--editing) | Metadata editing and multi-disc guidance | The editing preference applies immediately. |
 | [Discovery](#discovery) | Similar music, 1001 Albums, artist biographies, album information | **Save changes**; analyses remain explicit. |
 | [Appearance](#appearance) | Light, Dark or Auto, colour palette, custom themes | Immediate local choices; a custom theme applies when you save it. |
@@ -23,6 +24,10 @@ Server-backed preferences need the Tagcast server. **Discard changes** discards 
 A server-settings submission is validated in full before the active configuration changes. An invalid key or field, or a failed save to disk, leaves the previous configuration, requested OAuth scopes and running services in place, and omitted fields keep their values. Correct the error, review the form and submit again.
 
 Saved preferences never grant new OAuth permissions: features that need extra scopes still need the explicit reconnect and approval flow. Immediate browser or profile choices stay separate and may already have applied, so Discard changes or a failed server save does not undo them.
+
+## Account
+
+**Settings → Account** shows which iBroadcast account is connected. **Disconnect** removes the sign-in and library cache from this computer; see [Local sign-in data](Connecting-to-iBroadcast#local-sign-in-data). The status button at the bottom of the sidebar opens the same connection details.
 
 ## Optional features
 
@@ -42,19 +47,23 @@ Dismiss the library information banner with **×**. Tagcast remembers the dismis
 
 ### Interface language
 
-Choose **English**, **Nederlands**, **Deutsch**, **Français**, **Español** or **日本語** with the globe button in the header or under **Settings → Interface → Language**. **Auto · follow system** uses a supported browser or system language, with English as the fallback. A remembered manual choice takes precedence, so an installation that uses Auto may start in your system language; choose English explicitly if you prefer it.
+Choose **English**, **Nederlands**, **Deutsch**, **Français**, **Español** or **日本語** under **Settings → Interface → Language**. **Automatic** uses a supported browser or system language, with English as the fallback. A remembered manual choice takes precedence, so an installation that uses Automatic may start in your system language; choose English explicitly if you prefer it.
 
 Changing the language updates the interface and the local date and number formatting. It does not translate music metadata, tag names, filenames or stored reports. Unsaved dialogs keep their current language and typed values until reopened. Some Python-server and external-provider messages stay in English, and the Wiki is in English. If a language preference cannot be saved, the status says so and you can choose it again without restarting.
 
 <a id="appearance-and-sidebar"></a>
 
+### Long lists
+
+**Show** sets how many albums, artists or other items a page holds: 24, 50, 100 or 200, or **Continuous scroll**. See [Continuous scroll](Browsing-and-discovery#continuous-scroll) for the pages it applies to.
+
 ### Sidebar
 
-Sidebar choices are visible under Interface. Hide optional shortcuts or move them up and down. **Album artists**, **Albums**, **Change history**, Settings and the connection controls always stay available, and **Restore default sidebar** resets the arrangement. Hiding a shortcut does not disable its feature; Recently played and 1001 Albums also need their own switches.
+The sidebar groups its shortcuts under **Listen**, **Library** and **Manage**. Tick the optional shortcuts you want and move them up and down within their group. **Now playing**, **Albums**, **Artists**, **Browse**, **Change history**, Settings and the connection controls always stay available, and **Restore default sidebar** resets the arrangement. Hiding a shortcut does not disable its feature; Recently played, Uploads and 1001 Albums also need their own switches.
 
-**Upload folders** and **Date uploaded** start hidden for every profile. Tick either to show it; Restore default sidebar hides both again. See [Upload folders and Date uploaded](Browsing-and-discovery#upload-folders-and-date-uploaded).
+The tabs of Artists and Browse, such as **Composers**, **Genres**, **Tags**, **Years** and **Upload folders**, can each get a shortcut of their own. These start hidden; the tabs themselves are always there. See [Workspace controls](Workspace-controls#navigation).
 
-The sidebar scrolls vertically without a horizontal scrollbar, and long labels wrap. On pointer devices the scrollbars appear on hover or keyboard focus, and a subtle fade at the bottom indicates more items. Keyboard navigation and touch scrolling remain available, and system accessibility settings can keep scrollbars visible. **Now playing** stays above the scrolling shortcuts, and **Sound** beside Settings opens the volume and output controls. The sidebar can also be collapsed; see [Workspace controls](Workspace-controls#navigation).
+The sidebar scrolls vertically without a horizontal scrollbar, and long labels wrap. On pointer devices the scrollbars appear on hover or keyboard focus, and a subtle fade at the bottom indicates more items. Keyboard navigation and touch scrolling remain available, and system accessibility settings can keep scrollbars visible. The sidebar can also be collapsed; see [Workspace controls](Workspace-controls#navigation).
 
 ## Playback
 
@@ -70,13 +79,15 @@ These are immediate local display preferences. Audio playback, streaming quality
 - **Listening page visualisation** offers Off (default), Spectrum or Stereo VU meters.
 - **Fullscreen visualizations → Visualization** offers Off, Random and eleven effects for the expanded view. Random rotates after 30 seconds of visible playback. It is off by default and independent of the listening page's Spectrum / VU setting. See [effects, rotation and browser limits](Now-playing#optional-music-visualizations).
 - **Now playing view** chooses **Fullscreen** (default) or **In app window** for the expanded view. Both keep the same audio and queue, and the desktop **View → Toggle Full Screen** command is independent. **Now playing artwork** chooses **Album cover** (default), **Spinning CD** or **Vinyl**. See [Now playing](Now-playing#fullscreen-now-playing).
-- **Now playing lyrics** selects native-only or the online source order, with a separate optional cover-coloured background. These choices apply immediately and do not save lyrics. See [the lyrics guide](Lyrics#now-playing-lyrics). The optional live spectrum is also a Playback setting and can be switched off.
+- **Now playing lyrics** selects iBroadcast only or the online source order. The choice applies immediately and does not save lyrics. See [the lyrics guide](Lyrics#now-playing-lyrics).
+- **Player spectrum** shows live bars next to the title, over the cover or along the top edge of the player bar, or **Off**. See [the spectrum](Now-playing#lyrics-and-optional-spectrum).
+- **Equalizer and volume levelling** has the switches for both. They are off by default; the bands and presets are in the [Sound window](Playback-and-queue#equalizer-and-volume-levelling).
 - The desktop [Mini Player](Now-playing#desktop-mini-player) keeps its Pin and window size in the desktop profile, separately from the expanded view. Opening it keeps the current audio and queue.
 
 ### Streaming, Gapless and play reporting
 
 - **Streaming quality** offers MP3 bitrates or **Original file (Premium)**. Known free accounts see their MP3 128 kbps quality instead of Premium choices. A new quality applies to the next track. File format and streaming quality are separate.
-- **Gapless playback for albums in order** is experimental and off by default. It requires Premium and **Original file**. Its switch applies on the next track. Starting can take longer, and unsupported transitions use standard playback. Expand **Supported audio and limitations** for details, or read the [Gapless guide](Gapless-playback).
+- **Enable gapless playback for albums in order** is experimental and off by default. It requires Premium and **Original file**. Its switch applies on the next track. Starting can take longer, and unsupported transitions use standard playback. Expand **Supported audio and limitations** for details, or read the [Gapless guide](Gapless-playback).
 - **Record played tracks in iBroadcast** is off by default. When enabled and saved, Tagcast reports a track after more than ten seconds of actual listening and shows **Recently played** in the sidebar. See [play reporting](Playback-and-queue#play-reporting) and [streaming quality](Playback-and-queue#streaming-quality-and-track-display).
 
 ### Devices & queue synchronisation
@@ -97,10 +108,10 @@ The settings explain how to keep every disc editable. The warning is highlighted
 
 ### Similar music
 
-Choose **ListenBrainz**, **Last.fm** or **Local genres**, then **Save changes**. ListenBrainz is the default when no preference is saved. Open **Similar in your library** on an artist page to start discovery. See [similar music](Artist-profiles#similar-in-your-library).
+Under **Suggestion source**, choose **ListenBrainz**, **Last.fm** or **Local genres**, then **Save changes**. ListenBrainz is the default when no preference is saved. Open the **Similar** tab on an artist page to start discovery. See [similar music](Artist-profiles#similar-in-your-library).
 
 
-**Enable 1001 Albums** shows its optional sidebar page after Save. Use **Open 1001 Albums**, then **Analyse my library** when you choose; saving the switch does not start an analysis. Bundled album background texts stay available even when the discovery page is disabled. See [1001 Albums](1001-Albums).
+**Enable 1001 Albums** adds the page as a tab under **Browse** after Save. Use **Open 1001 Albums**, then **Analyse my library** when you choose; saving the switch does not start an analysis. Bundled album background texts stay available even when the discovery page is disabled. See [1001 Albums](1001-Albums).
 
 [![Discovery settings with opt-in 1001 Albums and artist-biography controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-discovery.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/settings-discovery.png)
 
@@ -116,7 +127,7 @@ Choose **ListenBrainz**, **Last.fm** or **Local genres**, then **Save changes**.
 
 ## Appearance
 
-The top-bar **Theme** menu has independent **Appearance** and **Colour** choices. **Auto · follow system**, **Light** and **Dark** control brightness. **Forest**, **Ocean**, **Warm**, **iBroadcast inspired**, **Apple Music Classic** and **Amber** choose the palette. Opening the menu changes nothing; Escape or a click outside closes it. These choices are remembered in this browser or profile and keep the current audio playing.
+**Settings → Appearance** has independent choices for brightness and colour. **Auto**, **Light** and **Dark** control brightness; Auto follows your system. **Forest**, **Ocean**, **Warm**, **iBroadcast inspired**, **Apple Music Classic** and **Amber** choose the palette, and your saved themes appear under **My themes**. These choices are remembered in this browser or profile and keep the current audio playing.
 
 The custom theme editor offers separate Light and Dark variants, a component preview and JSON import and export. Changes apply only when saved. See [Custom themes](Custom-themes) for the Amber Midnight and Amber Original themes and downloadable JSON files.
 
@@ -170,7 +181,7 @@ The project website is **[tagcast.app](https://tagcast.app/)**. Open it from **A
 
 ### Remembered desktop window size
 
-The desktop app remembers the size of the resized main and Mini Player windows in its own profile. This does not change the Now playing Fullscreen / In app window preference or add another playback engine.
+The desktop app remembers the size of the main and Mini Player windows in its own profile, and whether the main window was maximised or fullscreen. This does not change the Now playing Fullscreen / In app window preference or add another playback engine.
 
 <a id="settings-and-help-1"></a>
 
@@ -180,7 +191,7 @@ In the desktop app, **Help → Tagcast Help**, **Tagcast Website**, **Tagcast on
 
 ## Contextual help
 
-Choose **?** in the top bar for help on the current page. The **?** in supported dialogs, including the metadata editor, draft review and album chooser, explains that dialog. Use **Previous**, **Next**, **Finish**, **×** or Escape. The tours explain and highlight existing controls without starting playback, analysis or saves, and closing Help restores your focus and scroll position.
+Choose **?** at the top right of a page for help on that page. The **?** in supported dialogs, including the metadata editor, draft review and album chooser, explains that dialog. Use **Previous**, **Next**, **Finish**, **×** or Escape. The tours explain and highlight existing controls without starting playback, analysis or saves, and closing Help restores your focus and scroll position.
 
 <a id="interface-refinements"></a>
 <a id="consistent-dialog-controls"></a>

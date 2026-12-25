@@ -8,7 +8,7 @@ Tags are custom labels stored in iBroadcast itself. They are separate from genre
 
 ## Browse tags
 
-**Tags** in the sidebar shows your custom iBroadcast labels, including empty tags. Open one to browse the albums that contain at least one tagged track. Search, sort and page through tags as in the other overviews. Settings can hide or reorder this shortcut.
+**Browse → Tags** shows your custom iBroadcast labels, including empty tags. Open one to browse the albums that contain at least one tagged track. Search, sort and page through tags as in the other overviews. To open them from the sidebar, tick **Tags** under **Settings → Interface → Sidebar**.
 
 [![The native Tags catalogue with search, tag cards and the explicit New tag control.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/tags-catalogue.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/tags-catalogue.png)
 
@@ -36,7 +36,7 @@ Album changes apply to all of its tracks, including every disc of the displayed 
 
 ## Tag several albums together
 
-In **Albums** or an album artist's collection, tick the albums you want to organise and choose **Tag…** in the selection bar. Selections on other pages, or outside the current search or filter, are included. The manager lists every selected album before review, and all discs of a displayed set stay together.
+In **Albums** or on an artist's page, choose **Select**, tick the albums you want to organise and choose **Tag…** in the selection bar. Selections on other pages, or outside the current search or filter, are included. The manager lists every selected album before review, and all discs of a displayed set stay together.
 
 1. For an existing native tag, choose **Add to all tracks** or **Remove from all tracks**. **Keep as is** preserves partial assignments.
 2. To create a label, choose **New tag…**, review the empty tag's creation, then **Return to selected album tags** and assign it. Creating the label and assigning music have separate confirmations.

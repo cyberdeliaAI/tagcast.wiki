@@ -6,7 +6,7 @@ Suggestions are optional. They fill the editor; they never save metadata automat
 
 ## Online sources and keys
 
-MusicBrainz (with Cover Art Archive), Deezer, Apple Music / iTunes (iTunes Search) and TheAudioDB work without a key. Apple covers appear directly among the cover suggestions. For the others, open **Settings** in the sidebar:
+MusicBrainz (with Cover Art Archive), Deezer, Apple Music / iTunes (iTunes Search) and TheAudioDB work without a key. Apple covers appear directly among the cover suggestions. For the others, open **Settings → Sources & keys**:
 
 | Source | What it adds | Key |
 |---|---|---|
@@ -25,7 +25,7 @@ Keys are stored in `~/.tagcast/config.json` (readable by you only), or supplied 
 
 ## Choose online sources
 
-In **Settings → Sources & keys**, select the providers used for metadata and image suggestions. All are selected by default. For example, uncheck **Deezer** and **Apple Music / iTunes**, then choose **Save**. Check them again and save to restore them. Choices are remembered locally across restarts and browsers that use the same Tagcast settings folder.
+In **Settings → Sources & keys**, select the providers used for metadata and image suggestions. All are selected by default. For example, uncheck **Deezer** and **Apple Music / iTunes**, then choose **Save changes**. Check them again and save to restore them. Choices are remembered locally across restarts and browsers that use the same Tagcast settings folder.
 
 - Disabled sources are skipped for automatic lookups, manual Search and image suggestions. Turning off automatic lookup alone still allows manual searches; turning off a source excludes it from both.
 - Sources that need keys still need a key even when selected. Disabling a source keeps its saved or environment key, and **Remove** remains a separate action.

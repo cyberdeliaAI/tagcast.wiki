@@ -9,7 +9,7 @@ Gapless playback keeps consecutive tracks of an album playing without an added p
 ## Enable for an album
 
 1. Open **Settings → Playback**, choose **Original file (Premium)** under Streaming & listening history, and **Save changes**.
-2. Enable **Gapless playback for albums in order**. This is an immediate browser or profile preference that applies on the next track.
+2. Switch on **Enable gapless playback for albums in order**. This is an immediate browser or profile preference that applies on the next track.
 3. Start a fresh run with **Play**.
 
 Gapless prepares consecutive tracks in the same ordered album run. The **Shuffle album** icon, **Play random album**, playlists and active queue synchronisation use standard playback. The normal audio element, output selection, volume, playback speed and queue stay shared. The time bar and the system media controls show the current track's position, not a cumulative album timeline.

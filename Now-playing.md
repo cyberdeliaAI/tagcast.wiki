@@ -6,10 +6,10 @@ Now playing is where you listen with artwork, lyrics and the queue in front of y
 
 | View | Good for | How to open it |
 |---|---|---|
-| [Listening page](#listening-page) | Artwork, lyrics and the queue in the app window | **Now playing**, above the sidebar |
-| [Fullscreen or in-window view](#fullscreen-now-playing) | Cover, CD or Vinyl, with lyrics or a visualization | The expanded-view icon in the player |
+| [Listening page](#listening-page) | Artwork, lyrics and the queue in the app window | **Now playing** in the sidebar, or the cover in the player bar |
+| [Fullscreen or in-window view](#fullscreen-now-playing) | Cover, CD or Vinyl, with lyrics or a visualization | **Open fullscreen Now playing**, at the far right of the player bar |
 | [Mini Player](#desktop-mini-player) | A small window beside other apps (desktop app) | **View → Open Mini Player** |
-| [Playlist and Details panel](Workspace-controls#one-playlist--details-side-panel) | The queue and track details next to your browsing | The panel button in the header |
+| [Up next and Details panel](Workspace-controls#one-playlist--details-side-panel) | The queue and track details next to your browsing | The **Playlist and details** button at the top right of the page |
 
 [![Pet Shop Boys in Now playing with album artwork, stereo meters, synchronised LRCLIB lyrics, the queue and compact player.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/now-playing-lyrics-queue.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/now-playing-lyrics-queue.png)
 
@@ -21,23 +21,24 @@ Now playing is where you listen with artwork, lyrics and the queue in front of y
 
 ## Listening page
 
-Choose **Now playing** above the scrolling sidebar. Artwork, linked performer and album details, format information and **Edit tags… / Add to playlist** sit beside the lyrics panel. On a suitably sized desktop window only the queue and lyrics scroll; narrow windows adapt the layout. The background follows the artwork and respects Light and Dark appearance.
+Choose **Now playing** under **Listen** in the sidebar. The page shows the title, artwork, linked artists and album, year and format, with **Edit tags…** and **Add to playlist…** below them. The lyrics panel sits beside them and takes less space when there are no lyrics. The play queue is below. In a large enough desktop window only the queue and lyrics scroll; narrow windows adapt the layout. The background follows the artwork and respects Light and Dark appearance.
 
 With an empty queue the page shows one **Browse albums** action. The empty lyrics panel and queue controls stay hidden until there is something to play. Nothing starts playing automatically.
 
-- **Queue rows** show artwork and an actions menu (**…**) with the track actions and **Remove from play queue**. **Save as playlist…** and **Clear queue & stop** sit beside the queue heading.
+- **Queue rows** show artwork and a **⋯** menu with the track actions and **Remove from play queue**. Drag a row, or press **Alt+↑/↓** on a focused row, to [change the order](Playback-and-queue#change-the-queue-order). The list keeps the current track in view.
+- **Sleep timer** and **Save as playlist…** sit beside the queue heading. **⋯** next to them holds **Clear queue & stop**. **Turn off radio** appears while [artist radio](Playback-and-queue#artist-radio) runs.
 - **Edit tags…** opens the normal reviewed editor. Online lyrics on this page are for display only.
-- The **Now playing** shortcut above the sidebar and the player cover both open this page. **Fix later…** in the queue's actions menu, or the flag in the player, marks a track to [correct later](Overview-and-metadata-health#fix-later).
-- **Listening page visualisation** offers Off (default), Spectrum or Stereo VU meters. They observe the existing player where the browser supports it and do not start another audio engine. The meters are uncalibrated digital visualisations, not measurements of speaker loudness.
+- **Fix later…** in a queue row's menu, or the flag in the player bar, marks a track to [correct later](Overview-and-metadata-health#fix-later).
+- **Settings → Playback → Listening page visualisation** offers Off (default), Spectrum or Stereo VU meters. They observe the existing player where the browser supports it and do not start another audio engine. The meters are uncalibrated digital visualisations, not measurements of speaker loudness.
 
 ## Fullscreen Now playing
 
-The expanded-view icon in the player opens a focused cover view. **Settings → Playback → Now playing view** chooses **Fullscreen** (default) or **In app window**. In app window fills the current window without asking the operating system for fullscreen. The choice is remembered in this browser or desktop profile and applies the next time you open the view. The desktop **View → Toggle Full Screen** command is independent.
+**Open fullscreen Now playing**, at the far right of the player bar, opens a focused cover view. **Settings → Playback → Now playing view** chooses **Fullscreen** (default) or **In app window**. In app window fills the current window without asking the operating system for fullscreen; the button then reads **Open Now playing in app window**. The choice is remembered in this browser or desktop profile and applies the next time you open the view. The desktop **View → Toggle Full Screen** command is independent.
 
-- **Cover / CD / Vinyl** is one segmented choice. **Lyrics** is a separate toggle.
+- **Cover / CD / Vinyl** is one segmented choice. **Lyrics** is a separate toggle, and the menu beside it chooses a [visualization](#optional-music-visualizations).
 - Without lyrics, artwork and track details are centred. With lyrics, artwork and details sit on the left and the timed text uses the space on the right.
-- The top bar shows the queue position and the next track when available, with separate Mini Player and Exit icons. The player controls stay centred below.
-- Press **Escape** or use either **Exit full screen** icon to return. Playback and the queue continue without restarting. Where native browser fullscreen is unavailable, the view fills the browser window.
+- The top bar shows the queue position and the next track when available, with a separate Mini Player icon in the desktop app and a Close icon. The player controls stay centred below.
+- Press **Escape**, or choose **Close Now playing view** at the top or in the player controls, to return. Playback and the queue continue without restarting. Where native browser fullscreen is unavailable, the view fills the browser window.
 - No extra album or track details are downloaded for this view.
 
 [![Expanded cover view with synchronised LRCLIB lyrics and an album-coloured background; provider attribution remains visible.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/fullscreen-cover-lyrics.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/8428a6238f6e11f86d7dcdf834f7e51c6dffc10c/docs/screenshots/2026-11-11-interface/fullscreen-cover-lyrics.png)
@@ -72,13 +73,13 @@ Use **Lyrics** to put the timed text next to the record. [See Vinyl with lyrics]
 
 The **Lyrics** button in the expanded view, and the lyrics panel on the listening page, can follow timed text from Unison and LRCLIB when you choose an online source. **iBroadcast only** is the default. See [Now playing lyrics](Lyrics#now-playing-lyrics) for source order, following, cover colours and privacy. Displaying text never saves it to iBroadcast.
 
-An optional live spectrum under **Settings → Playback** can sit next to the title, over the cover or along the top edge. Where audio capture is supported, animated bars can also mark the playing row. It observes the existing player, leaves the output selection unchanged and respects reduced motion. Choose Off to switch it off.
+**Settings → Playback → Player spectrum** shows a live spectrum in the player bar: **Next to the title** (default), **Over the cover** or **Along the top edge**. Where audio capture is supported, animated bars also mark the playing row. It observes the existing player, leaves the output selection unchanged and respects reduced motion. Choose **Off** to switch it off.
 
 <a id="eight-optional-music-visualizations"></a>
 
 ## Optional music visualizations
 
-Off by default. Choose **Visualization** in the expanded view, or **Settings → Playback → Fullscreen visualizations**. This is separate from the listening page's Off / Spectrum / Stereo VU choice and from the compact spectrum. The choice is local to this browser or desktop profile, and lyrics can stay visible beside an effect.
+Off by default. Use the menu that reads **Visualiser: Off** in the expanded view, or **Settings → Playback → Fullscreen visualizations**. This is separate from the listening page's Off / Spectrum / Stereo VU choice and from the player spectrum. The choice is local to this browser or desktop profile, and lyrics can stay visible beside an effect.
 
 | Choice | Presentation |
 | --- | --- |
@@ -94,7 +95,7 @@ Off by default. Choose **Visualization** in the expanded view, or **Settings →
 | Space · Starfield | Stars and bass-reactive trails |
 | Spectrum · Waterfall | Rolling frequency history |
 
-**Random · changes every 30 seconds** rotates through all eleven effects in a shuffled cycle. Each effect gets a turn before any repeats, and no effect repeats directly after a cycle ends. Only visible playback advances the clock: pause, buffering, seeking and hidden views do not. Selecting a fixed effect stops the rotation. **Off · Artwork**, or choosing Cover, CD or Vinyl, returns to artwork.
+**Random · changes every 30 seconds** rotates through all eleven effects in a shuffled cycle. Each effect gets a turn before any repeats, and no effect repeats directly after a cycle ends. Only visible playback advances the clock: pause, buffering, seeking and hidden views do not. Selecting a fixed effect stops the rotation. **Visualiser: Off**, or choosing Cover, CD or Vinyl, returns to artwork.
 
 The effects observe the existing analyser and audio element. They do not create another audio output or change the queue, speed, output device or Gapless engine. Butterchurn and its presets are bundled locally, so no external visualization service or preset download is used.
 

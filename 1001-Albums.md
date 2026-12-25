@@ -9,7 +9,7 @@ edited by **Robert Dimery**, with contributions from music critics.
 
 ## Turn it on and analyse
 
-1. Enable **1001 Albums** in **Settings → Discovery** and save. The sidebar then shows the optional listening list.
+1. Tick **Enable 1001 Albums** under **Settings → Discovery** and choose **Save changes**. The list then appears as a tab under **Browse**. You can add a sidebar shortcut under **Settings → Interface → Sidebar**.
 2. Press **Analyse my library** to compare the list with your loaded albums.
 
 Enabling the feature or opening the page never starts an analysis. No audio is scanned and nothing is written to iBroadcast.
@@ -40,11 +40,11 @@ Choose **Confirm match…** for a possible match, or **Choose album…** to sear
 
 ## Album background text
 
-Open an album to find **About this album** above its tracks when it uniquely matches the local reference or has an active manual link.
+Open an album to find **About this album** beside its tracks when it uniquely matches the local reference or has an active manual link.
 
 - This text works even when the discovery option is off or no analysis has been run. It takes priority over optional TheAudioDB text.
 - Only the visited album's identity is checked, without scanning the library or changing discovery counts.
-- Expand it for a locally bundled background text, with Wikipedia attribution and license links. All 1,001 reference entries have a background text, and reviewed title and credit variants keep their original reference IDs.
+- Choose **Read full review** for the complete, locally bundled background text, with Wikipedia attribution and license links. All 1,001 reference entries have a background text, and reviewed title and credit variants keep their original reference IDs.
 - Reading a text makes no request to Wikipedia or 1001 Albums Generator. See [offline texts and the capture tool](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md#offline-album-background) for the comparison report and for adding reviewed source links.
 
 [![Logical Progression Level 1 with expanded bundled background and visible Wikipedia license attribution.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-1001-background.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-1001-background.png)
@@ -53,7 +53,7 @@ Open an album to find **About this album** above its tracks when it uniquely mat
 
 ## Coverage and matching
 
-The bundled selection covers 1,001 reference albums from 1955–2007. Matching allows recognised remaster and deluxe suffixes while keeping live and remix distinctions. A match does not prove that every track is present. Choose 24, 48 or 96 items per page. See [reference and matching details](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md) for provenance and reviewed variants. Local results, links and background-text behaviour are summarised in [What is saved where](Whats-saved-where).
+The bundled selection covers 1,001 reference albums from 1955–2007. Matching allows recognised remaster and deluxe suffixes while keeping live and remix distinctions. A match does not prove that every track is present. **Settings → Interface → Long lists** sets how many items a page shows, up to 96 here. See [reference and matching details](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/1001-albums.md) for provenance and reviewed variants. Local results, links and background-text behaviour are summarised in [What is saved where](Whats-saved-where).
 
 <details>
 <summary><b>1001 Albums: results and choosing your edition</b></summary>

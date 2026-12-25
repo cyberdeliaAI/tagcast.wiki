@@ -33,7 +33,7 @@ See [Artist stars and sorting](Ratings-and-favourites#artist-stars-and-sorting).
 
 <a id="track-thumbs-down"></a>
 
-See [Track thumbs-down](Ratings-and-favourites#track-thumbs-down).
+See [Rate a track one star](Ratings-and-favourites#track-thumbs-down).
 
 <a id="playlist-covers-and-folders"></a>
 

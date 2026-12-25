@@ -3,7 +3,7 @@
 
 [Home](Home) › [Advanced features](Home#advanced-features)
 
-Open **Settings → Appearance**, or **Theme → Edit themes…**, to create, preview and share your own colour themes. Built-in palettes and the Light, Dark and Auto appearance are described in [Settings and help](Settings-and-help#appearance).
+Open **Settings → Appearance** to create, preview and share your own colour themes. Built-in palettes and the Light, Dark and Auto appearance are described in [Settings and help](Settings-and-help#appearance).
 
 [Amber Midnight](#amber-midnight) · [Apple Music Classic](#apple-music-classic) · [Amber](#amber) · [Download a theme](#download-a-theme) · [Import a theme](#import-the-example) · [Create your own](#create-and-share-your-own-theme)
 
@@ -31,7 +31,7 @@ placeholder artwork, without a connected account. Select an image for full size.
 
 ## Apple Music Classic
 
-Choose **Theme → Colour → Apple Music Classic** beside Forest,
+Choose **Apple Music Classic** under **Settings → Appearance**, beside Forest,
 Ocean, Warm and iBroadcast inspired. White/pale-grey Light colours and charcoal
 Dark colours use red/pink accents and sidebar icons. No JSON import is required.
 This is an independent Tagcast adaptation, not an Apple endorsement; Tagcast's
@@ -45,7 +45,7 @@ format unchanged. Light/Dark/Auto stays separate from palette selection.
 
 ## Amber
 
-Choose **Theme → Colour → Amber** without importing a file.
+Choose **Amber** under **Settings → Appearance** without importing a file.
 This built-in adaptation of ibfetch's Amber Original uses charcoal surfaces and
 amber accents, with separate Light and Dark variants. Existing imported Amber
 Original themes remain available under My themes. All six built-in palettes keep
@@ -97,7 +97,7 @@ uses Amber while the surrounding app still uses the current iBroadcast-inspired
 palette; previewing does not apply the draft. Import/export buttons share the
 current theme as JSON.*
 
-The theme then appears under **Theme → My themes**. **Auto · follow system**,
+The theme then appears under **Settings → Appearance → My themes**. **Auto**,
 **Light** and **Dark** remain independent choices. Importing creates a new unsaved
 preview; it does not overwrite another saved theme or change your library.
 

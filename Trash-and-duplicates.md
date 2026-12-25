@@ -79,18 +79,18 @@ The track's own stored release year appears beside its upload date in the select
 
 ## Move complete albums to trash
 
-1. In **Albums**, use any filter, such as **1–2 tracks**, then tick albums in the grid or list.
-2. Choose **Move selected albums to trash…**. Albums by different artists can be selected together, and the same action is available on an album artist's page.
+1. In **Albums**, use any filter, such as **1–2 tracks**. Choose **Select**, then tick albums in the grid or list, or choose **Select all N matching** in the selection bar.
+2. Choose **Move selected albums to trash…**. Albums by different artists can be selected together, and the same action is available on an artist's page.
 3. Check the review, which lists every album and lets you expand its tracks, then confirm once.
 
-- Selections survive paging and filter changes. The selection count flags albums outside the current results, and **Clear** clears the whole selection.
+- Selections survive paging and filter changes. The selection count flags albums outside the current results, and **×** clears the whole selection.
 - Larger selections run in batches of up to 20 displayed albums / 500 tracks. Tagcast checks the complete membership and reads back each batch before continuing.
 - Stop, or close the review, to prevent later batches. Changed albums or unconfirmed results stop processing. Results go to Change history, and restarting never resumes the operation automatically.
 - A single album or set above 500 tracks needs smaller track selections from its album page.
 
 ## Review suggested copies across the library
 
-To find candidate albums, open **Albums** and choose the **Duplicate tracks** filter. Open an album to inspect its tracks. For many albums at once:
+To find candidate albums, open **Albums** and choose **Filters → Duplicate tracks**. Open an album to inspect its tracks. For many albums at once:
 
 1. On that page, choose **Review suggested copies across all albums…**.
 2. Choose **Analyse all albums**. This prepares a local draft with the same format and date rules as **Select suggested copies**, across the entire library regardless of search or pagination. Opening the dialog only reads its saved report.

@@ -6,13 +6,16 @@ Play, organise and edit your iBroadcast playlists. For imports, see [CSV and mat
 
 [Browse](#playlist-list-view-and-text-only-edits) · [Play/shuffle](#shuffle-playlist) · [Edit tracks or text](#choose-the-right-edit) · [Remove one position](#search-and-remove-playlist-positions) · [Reorder](#playlist-order) · [Folders/covers](#playlist-covers-and-folders) · [Large playlists](#large-playlists)
 
-**Playlists** lists your editable iBroadcast playlists. Open one to play from its first track or from any selected position, rename it, or uncheck tracks in an edit.
+**Playlists** in the sidebar lists your iBroadcast playlists and folders. Open one to play from its first track or from any selected position, rename it, or uncheck tracks in an edit.
+
+- **New** at the top of the page holds **Create playlist…**, **Create folder…**, **Import CSV…** and **Playlist URL…**. Paused imports appear beside it.
+- On a playlist's page, **•••** (More playlist actions) holds **Edit playlist…**, **Reorder tracks…**, **Add current queue…** and **Delete playlist…**.
 
 **Add music to a playlist**
 
-- **Add to playlist…** on an album includes all of its discs in order.
-- **Save as playlist…** in Now playing saves the entire queue, and **Add this track to playlist…** adds only the track that is playing. A track's **+ ▾ → Add to playlist…** adds that one track without loading its whole album.
-- Choose a new private playlist, or find an existing one by name. **Add current queue…** on a playlist page appends directly to that playlist after review. Selected track IDs are reduced to their first occurrence.
+- **Add to playlist…** in an album's **+** or **⋯** menu includes all of its discs in order. In a track's **+** menu it adds that one track, without loading its whole album.
+- **Save as playlist…** in Now playing saves the entire queue, and **Add to playlist…** there adds only the track that is playing.
+- Choose a new private playlist, or find an existing one by name. **••• → Add current queue…** on a playlist page appends directly to that playlist after review. Selected track IDs are reduced to their first occurrence.
 - Appending to a playlist that already has repeated positions has an [unverified service contract](#appending-and-duplicate-positions); do not assume an append preserves those positions.
 
 **Good to know**
@@ -20,7 +23,7 @@ Play, organise and edit your iBroadcast playlists. For imports, see [CSV and mat
 - System playlists cannot be edited, and folders have their own reference-management controls.
 - Nothing is sent until **Save to iBroadcast**, and a stale preview is rejected before anything is written. A failed or uncertain creation or append is never retried automatically; inspect Playlists first.
 
-**Delete a playlist.** Open it and choose **Delete playlist…** to review its name and track count, then confirm **Delete playlist**. The playlist is removed from iBroadcast, but its music stays in your library and the current play queue keeps running. System playlists and folders are protected, and a changed name or track list needs a new review. Deletion is read back, cannot be undone in Tagcast and is never retried automatically.
+**Delete a playlist.** Open it and choose **••• → Delete playlist…** to review its name and track count, then confirm **Delete playlist**. The playlist is removed from iBroadcast, but its music stays in your library and the current play queue keeps running. System playlists and folders are protected, and a changed name or track list needs a new review. Deletion is read back, cannot be undone in Tagcast and is never retried automatically.
 
 [![The Jared Hess Soundtrack playlist with native track positions, playback, editing, reordering and creation controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-details.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/playlist-details.png)
 
@@ -30,10 +33,10 @@ Play, organise and edit your iBroadcast playlists. For imports, see [CSV and mat
 
 | Goal | Control | What is saved |
 | --- | --- | --- |
-| Change only name/description | **Edit playlist…**, leaving all tracks checked | Changed text fields only; every stored position and cover stays intact. |
-| Remove several chosen tracks | Untick tracks in **Edit playlist…**, then review | A full replacement list, preserving the order of retained choices. Up to 10,000 tracks. |
+| Change only name/description | **••• → Edit playlist…**, leaving all tracks checked | Changed text fields only; every stored position and cover stays intact. |
+| Remove several chosen tracks | Untick tracks in **••• → Edit playlist…**, then review | A full replacement list, preserving the order of retained choices. Up to 10,000 tracks. |
 | Remove one occurrence | The row's **×** beside its **+** menu | Only that stored position; repeated copies and unavailable positions elsewhere are retained. |
-| Change order without adding/removing | **Reorder tracks…** | The complete stored permutation, including repeated/unavailable positions. |
+| Change order without adding/removing | **••• → Reorder tracks…** | The complete stored permutation, including repeated/unavailable positions. |
 
 All routes require review, current-data checks and read-back. All remote mutations follow the [send-once rules](Saving-and-history#automatic-retries); full replacement is not an exception. After any final uncertain result, inspect the current playlist before a new review.
 
@@ -138,7 +141,7 @@ and [single-occurrence removal review](https://raw.githubusercontent.com/cyberde
 
 ## Playlist order
 
-Open a playlist and choose **Reorder tracks…**. Drag a handle to the insertion line
+Open a playlist and choose **••• → Reorder tracks…**. Drag a handle to the insertion line
 for a small move, or choose **Move to position…** and enter a number for a larger
 jump, including another page. A focused handle also supports Up/Down. The editor
 shows 100 positions per page and reveals the moved position. Touch users can use
@@ -174,7 +177,7 @@ alone is not a success confirmation; the later detail view shows the new first t
 its contents; **← Playlists** returns to the root. Search from the root also finds
 playlists inside folders. Folder pages show up to 100 references at a time.
 
-- **Create folder…** asks for a name, then presents a review. Confirm explicitly
+- **New → Create folder…** asks for a name, then presents a review. Confirm explicitly
   to create an empty folder in iBroadcast.
 - **Rename folder…** changes the name and optional description after review.
 - **Add playlists or folders…** offers searchable, paginated existing choices.
@@ -211,10 +214,10 @@ while saving/checking; this does not shorten the verification itself.
 
 ## Appending and duplicate positions
 
-**Known limitation, unchanged in 1.9.0.** Tagcast's append check assumes that duplicates are suppressed across the whole list. The [official playlist guide](https://help.ibroadcast.com/en/developer/components/playlists) describes suppressing an incoming
+**Known limitation.** Tagcast's append check assumes that duplicates are suppressed across the whole list. The [official playlist guide](https://help.ibroadcast.com/en/developer/components/playlists) describes suppressing an incoming
 track already in the destination, but does not establish whether append preserves
 intentional repeated positions already stored there, or every repeated-input case.
-Tagcast's tests use a simulated service, which is not proof of how the real service behaves. No real-account write test was performed, and append behaviour was not changed on speculation.
+Tagcast's tests use a simulated service, which is not proof of how the real service behaves. No real-account write test was performed, so append behaviour is not changed on speculation.
 
 If repeated positions matter, retain the original ordered list and avoid appending
 to that playlist until the contract is verified. Inspect fresh library data after

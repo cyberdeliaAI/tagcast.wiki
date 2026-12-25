@@ -9,10 +9,10 @@ Save an album's audio as separate local copies on the computer that runs Tagcast
 ## Download albums
 
 1. Connect and load your library with the normal Tagcast sign-in.
-2. Open an album's **⋯ → Download album…**, or select album cards and choose **Download…**. A displayed multi-disc album contributes every disc.
+2. Open an album's **⋯ → Download album…**, or choose **Select** in **Albums**, tick the albums and choose **Download…** in the selection bar. A displayed multi-disc album contributes every disc. **Downloads** in the sidebar shows your selection.
 3. On **Downloads**, check the selection and choose a destination on the computer running Tagcast. A mounted drive also works. In browser mode this is the server computer, which may differ from the computer that shows the browser.
-4. Choose **Review download**. Tagcast prepares filenames from the already loaded library and shows counts and example paths. No audio is fetched yet.
-5. Choose **Start downloads** to create the local copies. **Stop** keeps completed files and matching streaming partials. Starting again needs another review.
+4. Choose **Review download →**. Tagcast prepares filenames from the already loaded library and shows counts and example paths. No audio is fetched yet.
+5. Choose **Start N downloads** to create the local copies. **Stop** keeps completed files and matching streaming partials. Starting again needs another review.
 
 The playing queue and metadata drafts are independent of downloads. Downloading does not edit or delete anything in iBroadcast, change ratings or tags, or report a play. It shares Tagcast's account connection and token-refresh gate.
 
@@ -27,6 +27,7 @@ The playing queue and metadata drafts are independent of downloads. Downloading 
 - **Original → iBroadcast download service** is the default for Premium. It reads one streamed ZIP per track from iBroadcast's official download service. To include current embedded tags, enable **Download Updated Metadata** in iBroadcast. Tagcast does not change that account setting and does not rewrite tags locally. The service, not Tagcast, decides which metadata fields it embeds. Rebuilt files are not necessarily byte-identical to the upload, even when FLAC audio is lossless.
 - **Fallback.** After bounded download-service failures, Tagcast can use the original upload from the streaming server. A visible, saved **Fallback** note then tells you that iBroadcast's later tag edits are not embedded in that file. To get the uploaded bytes and tags directly, choose **Original upload · streaming server**. Converted MP3 always uses the streaming route.
 - **Existing files.** Completed files are kept whichever source created them. Changing the source does not retag or replace them. If you deliberately want another copy with different metadata, use a different output folder.
+- **Bandwidth limit.** If iBroadcast reports that your download bandwidth is used up, Tagcast stops the remaining downloads and shows the message. Files that are already complete are kept.
 
 ## Files, folders and interruption handling
 

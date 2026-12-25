@@ -8,12 +8,12 @@ Fetch a public playlist once, then match its records to your existing iBroadcast
 
 | Source | Status / prerequisite |
 | --- | --- |
-| Deezer | Public full and short playlist URLs. Enable **Settings → Online sources & keys → Deezer**, then **Save**. |
+| Deezer | Public full and short playlist URLs. Enable **Settings → Sources & keys → Deezer**, then **Save changes**. |
 | ListenBrainz | **Experimental — ListenBrainz (test)** in the chooser. A successful live import has not been confirmed, and a provider browser check can block it. Use a CSV export and import if it is blocked. |
 
 Both need a complete, public, non-empty list, and neither needs a source login or key.
 
-1. Open **Playlists → Playlist URL…**. Opening the dialog or Help does not contact either service.
+1. Open **Playlists → New → Playlist URL…**. Opening the dialog or Help does not contact either service.
 2. Paste a full playlist link (Deezer short links also work) and choose **Fetch playlist**. Only Fetch requests playlist metadata, never audio or artwork.
 3. Continue with the matching, copy preferences, manual choices and the final private-playlist review described in [CSV and playlist matching](Importing-playlists).
 

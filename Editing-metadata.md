@@ -18,7 +18,7 @@ Edit one album, all discs of one set, or a selection within one album artist. Su
 
 *Tagcast 1.7.0 album draft with source suggestions and additional album artists. Fields continue below the visible area; nothing is saved by choosing a suggestion.*
 
-To edit several albums, open **one album artist**, tick their album cards and edit the selection. Only the fields you enable are changed. Album year changes leave track years alone unless you tick **Also apply the release year to tracks**; individual track edits take precedence over album-wide edits.
+To edit several albums, open **one album artist**. Choose **Edit albums…** for all their albums, or choose **Select**, tick some of them and choose **Edit selected albums**. Only the fields you enable are changed. Album year changes leave track years alone unless you tick **Also apply the release year to tracks**; individual track edits take precedence over album-wide edits.
 
 ## Default for applying album years to tracks
 

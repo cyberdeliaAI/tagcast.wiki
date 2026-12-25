@@ -10,7 +10,7 @@ Tagcast runs on your computer. **Changes you approve can be saved to your iBroad
 | --- | --- | --- |
 | Album/track metadata, artist credits and lyrics | iBroadcast, after the applicable review and save. | Read the result: sending a request is not the same as confirming it. Lyrics saves require Premium. |
 | Album covers and artist images | iBroadcast, after a separate image comparison and save. | Artist images affect that artist throughout iBroadcast. Artwork Undo needs a previous image. |
-| Stars, track hearts and track thumbs-down | iBroadcast ratings. | Track heart = rating 5; thumbs-down = 1; clearing = 0. Album/artist stars are independent of their local hearts. |
+| Stars, track hearts and one-star track ratings | iBroadcast ratings. | Track heart = rating 5; one star = 1; clearing = 0. Album/artist stars are independent of their local hearts. |
 | Album and album-artist hearts | Account-specific files in the Tagcast settings folder on this computer. | Shared by browsers using that same folder, but not automatically copied to another computer or shown as hearts in other iBroadcast apps. |
 | Fix later list and notes, albums left as they are in a Health check, and saved cleanup rules | Account-specific files in the Tagcast settings folder on this computer. | Never sent to iBroadcast. See [Fix later](Overview-and-metadata-health#fix-later) and [saved rules](Metadata-cleanup#saved-rules). |
 | Tags and playlists/folders | iBroadcast, after their explicit reviewed actions. | Deleting a label, playlist or folder is different from moving music to trash. Tagcast provides no Undo for these actions. |

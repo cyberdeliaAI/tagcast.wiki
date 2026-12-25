@@ -10,7 +10,7 @@ Import a track list by matching it to music already in your loaded iBroadcast li
 
 The route is **read the file → link columns → resolve and check matches → review and create**. If you stop between steps, use [Pause import](#pause-and-resume-csv-imports). For a result that may have been sent, use [save recovery](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted).
 
-Open **Playlists → Import CSV…**. The import creates a **new private iBroadcast playlist** after review. It does not replace an existing playlist or change music metadata, artwork, favourites or the current play queue.
+Open **Playlists → New → Import CSV…**. The import creates a **new private iBroadcast playlist** after review. It does not replace an existing playlist or change music metadata, artwork, favourites or the current play queue.
 
 1. **Choose the file.** Pick a CSV or TSV file (up to 5 MB), or expand **Or paste CSV / tab-separated text**. Choose the separator and whether the first record is a header. UTF-8 and Unicode BOMs are detected, and Windows-1252 and UTF-16 can also be chosen. Check the preview.
 
@@ -102,7 +102,7 @@ Mapping **Album title** makes matching stricter: a non-empty album value must ma
 
 ## Pause and resume CSV imports
 
-After reading a CSV, choose **Pause import** in its heading to save your work locally for the current account. **Playlists → Paused imports…** keeps up to **10 imports and 64 MB per account**, including after restarting Tagcast. Pausing, listing or resuming creates no playlist. Saved copies do not expire after one hour; ordinary unsaved drafts still do.
+After reading a CSV, choose **Pause import** in its heading to save your work locally for the current account. Reopen it with the **paused import** button at the top of **Playlists**. Tagcast keeps up to **10 imports and 64 MB per account**, including after restarting Tagcast. Pausing, listing or resuming creates no playlist. Saved copies do not expire after one hour; ordinary unsaved drafts still do.
 
 **To resume:** upload missing tracks to iBroadcast, then choose **Refresh library & resume**. Tagcast refreshes the shared library and matches the original CSV again.
 

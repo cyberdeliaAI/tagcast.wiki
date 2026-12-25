@@ -23,14 +23,14 @@ Requires Tagcast 1.0.0 or later. The screenshots show the local test build valid
 
 ## 1. Find and select the fragments
 
-Open **Albums**, search for the album and tick the fragments. **Select all on this page**
-selects only the current filtered page; it is not a collection-wide selection.
+Open **Albums**, search for the album, choose **Select** and tick the fragments.
+**Select all on this page** selects only the current filtered page.
 **Deselect on this page** removes that page's selection, and the **×** in the selection bar
-clears the full selection.
+clears the full selection. **Done** ends selecting and clears it too.
 
 Selections on other pages or outside the current search/filter remain selected. Check
 any notice about hidden selections and the full album list in the merge dialog.
-Choose **Merge albums…**.
+Choose **Merge albums…** in the selection bar at the bottom.
 
 [![Local Tagcast test build with four The 8bits of Christmas album fragments selected and the Merge albums action visible](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/a02a5e905e8c76f191580e1f0a00e4adcb5a2b5b/docs/screenshots/2026-10-27-album-merge/selected-albums.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/a02a5e905e8c76f191580e1f0a00e4adcb5a2b5b/docs/screenshots/2026-10-27-album-merge/selected-albums.png)
 
