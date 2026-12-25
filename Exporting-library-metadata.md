@@ -27,6 +27,15 @@ The export covers the **full loaded library**, whatever your current search, fil
 - You can close Settings and return to download, but the file expires 15 minutes after preparation starts. A library, account or connection change invalidates an older export, and preparation can be cancelled.
 - The archive has no restore function. CSV playlist import is a separate workflow. **Export changes** is also separate: it downloads this browser's Change history.
 
+## Compare two exports
+
+**Settings → Data & files → Compare two exports** shows what was added, removed or changed. Choose a JSON export, then choose a second one or **Compare with the library that is loaded now**, and select **Compare**. A useful routine is to export before a large cleanup and compare afterwards.
+
+- The older export is always the starting point, whatever order you choose the files in.
+- The comparison covers albums, tracks, artists, playlists, playlist folders, tags and local favourites, including credits, genres, ratings and covers. Durations, file types and upload dates are not compared.
+- Records are matched by their iBroadcast ID. Tagcast says so when optional data is missing from one export or when both have no track in common.
+- Only JSON exports with schema 2 can be compared, not CSV ZIP files. The files are read in the Tagcast window; nothing is uploaded or changed.
+
 <details>
 <summary>Export schema 2 and playlist folders</summary>
 

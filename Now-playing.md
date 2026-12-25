@@ -27,7 +27,7 @@ With an empty queue the page shows one **Browse albums** action. The empty lyric
 
 - **Queue rows** show artwork and an actions menu (**…**) with the track actions and **Remove from play queue**. **Save as playlist…** and **Clear queue & stop** sit beside the queue heading.
 - **Edit tags…** opens the normal reviewed editor. Online lyrics on this page are for display only.
-- **Open Now playing from the cover** (**Settings → Playback**) chooses what the player cover opens: the **Listening page** (default) or the **Side panel**. The **Now playing** shortcut above the sidebar always opens the page.
+- The **Now playing** shortcut above the sidebar and the player cover both open this page. **Fix later…** in the queue's actions menu, or the flag in the player, marks a track to [correct later](Overview-and-metadata-health#fix-later).
 - **Listening page visualisation** offers Off (default), Spectrum or Stereo VU meters. They observe the existing player where the browser supports it and do not start another audio engine. The meters are uncalibrated digital visualisations, not measurements of speaker loudness.
 
 ## Fullscreen Now playing

@@ -6,7 +6,7 @@
 
 This page explains how Tagcast saves changes to iBroadcast, how to read the result, and what to do when a save is not confirmed. Other guides link here instead of repeating these rules.
 
-[How saving stays safe](#how-saving-stays-safe) · [Change history](#overview-and-change-history) · [Unconfirmed or interrupted saves](#if-a-save-is-unconfirmed-blocked-or-interrupted) · [Automatic retries](#automatic-retries) · [Read-back](#read-back-after-an-uncertain-write) · [Limits](#limits)
+[How saving stays safe](#how-saving-stays-safe) · [Change history](#overview-and-change-history) · [Unconfirmed or interrupted saves](#if-a-save-is-unconfirmed-blocked-or-interrupted) · [Automatic retries](#automatic-retries) · [Check again](#check-again) · [Read-back](#read-back-after-an-uncertain-write) · [Limits](#limits)
 
 See [what is saved where](Whats-saved-where) for iBroadcast changes, local favourites, remembered queues and browser history.
 
@@ -16,6 +16,8 @@ See [what is saved where](Whats-saved-where) for iBroadcast changes, local favou
 2. **Artist names.** A name is matched to an existing artist by exact name first. A case-insensitive match is reused only when it identifies a single artist. Otherwise the new name is flagged in the review and created only when you save. Check spelling and capitalisation to avoid unwanted near-duplicates.
 3. **Only changes are sent.** Only changed, supported fields are sent. Saves are **not transactional**: if a request fails, later metadata requests stop, but earlier accepted changes may already have been applied.
 4. **Read-back.** A fresh library download verifies the accepted writes. This runs in the background and is shown as **Checking…**. Change history distinguishes confirmed saves, sent but unconfirmed changes, failures, blocked changes and requests that were not sent.
+
+Closing the editor with Escape, **×** or **Cancel** asks first when you have changes that were not reviewed. Reloading the library asks too.
 
 Refusals and errors are shown in the results and in Change history, and are logged in the terminal and in `~/.tagcast/tagcast.log`. A request error stops later metadata writes. Read the retry and recovery rules below before repeating a change.
 
@@ -50,6 +52,14 @@ Refusals and errors are shown in the results and in Change history, and are logg
 
 </details>
 
+## Check again
+
+When a change stays **Not confirmed**, Change history shows **Check again**. It downloads your library once and compares every unconfirmed change with it. Nothing is sent to iBroadcast.
+
+- A change whose new values are in the library becomes **Saved**.
+- A change that still has the old value becomes **Failed**. You can prepare it again.
+- Anything else stays **Not confirmed**, with the current value beside it. This happens when a value differs from both the old and the new one, when the item left the library, or when it cannot be identified with certainty.
+
 ## If a save is unconfirmed, blocked or interrupted
 
 Keep the result, or export the available history or report. Changes that were already accepted are not rolled back when a later request fails.
@@ -58,7 +68,7 @@ Keep the result, or export the available history or report. Changes that were al
 |---|---|---|
 | **Saved** / a workflow's confirmed result | The read-back matched the intended change. | Continue. Each entry in a multi-record job has its own result. |
 | **Checking…**, **Checking saves…**, **Sent / checking** | A request was accepted and confirmation is still running. | Leave the check to finish. Do not start another copy of the action. Large-library checks can take time. |
-| **Not confirmed**, unconfirmed or sent-but-unverified | The returned library did not confirm every intended value, or the check was interrupted. | Inspect the current value in iBroadcast. Use **Reload library**; if it still looks stale, use **Download everything again** in the connected dialog. Reopen the album or playlist to compare what actually changed before you prepare anything else. |
+| **Not confirmed**, unconfirmed or sent-but-unverified | The returned library did not confirm every intended value, or the check was interrupted. | Use [Check again](#check-again) in Change history, or inspect the current value in iBroadcast. Use **Reload library**; if it still looks stale, use **Download everything again** in the connected dialog. Reopen the album or playlist to compare what actually changed before you prepare anything else. |
 | **Failed** | A request was refused or ended with an error. A network failure can still leave its effect uncertain. | Read the error and check the current values before retrying. Earlier entries may already be saved; later metadata requests stop. |
 | **Not sent**, or blocked by changed data | That entry was not sent. The earlier review may no longer match the library. | Reload, inspect the affected entries and prepare a fresh review of only what remains. |
 | **Not sent · setting** | The iBroadcast multi-disc setting blocked an album change. | Follow [Multi-disc albums](Multi-disc-albums), reload, then review the remaining album changes. Track changes may already have succeeded. |

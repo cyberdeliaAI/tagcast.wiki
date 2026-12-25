@@ -19,11 +19,11 @@ Open an album and choose **Play**, or use ▶ beside a track to start there and 
 | **Repeat (↻ / ↻ Queue / ↻ Track)** | Cycles Off → Queue → Track. Queue repeat keeps album order; Track repeat applies when a track ends naturally. |
 | **Save as playlist…** | Prepares a review of the queue before creating a private native playlist or appending to an existing one. |
 | **Clear queue & stop** | Stops playback and removes the entire queue, including the current track. |
-| **Now playing / player cover** | The sidebar shortcut opens the [listening page](Now-playing#listening-page). The cover opens the listening page or the side panel, as you choose in Settings. Click a queue entry to jump to it. |
+| **Now playing / player cover** | The sidebar shortcut opens the [listening page](Now-playing#listening-page). The cover opens it too. Click a queue entry to jump to it. |
 
 Use previous, next, seek and volume while browsing. The player's album artist and album title link to their pages. A different track performer appears separately and opens albums featuring that performer.
 
-The player stays at the bottom of the window, with Previous and Next around the playback controls and Like / Dislike beside it. **Settings → Playback → Player controls** offers **Compact (default)** and **Spacious** layouts. The expanded-view icon opens [Now playing](Now-playing).
+The player stays at the bottom of the window, with Previous and Next around the playback controls. The rating controls sit beside the artwork. The flag puts the current track on your [Fix later](Overview-and-metadata-health#fix-later) list. The expanded-view icon opens [Now playing](Now-playing).
 
 [![Tagcast 0.80.0 track search with the compact player and its playback, output and queue controls](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/tracks-compact-player.jpg)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/main/docs/screenshots/2026-10-23/tracks-compact-player.jpg)
 

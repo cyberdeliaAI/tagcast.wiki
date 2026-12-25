@@ -11,7 +11,7 @@ historically correct date for you.
 
 ## 1. Find the differences
 
-Open **Overview → Metadata health → Clean up metadata…**, choose
+Open **Health → Clean up metadata…**, choose
 **Category → Album and track years**, then **Analyse years**.
 
 Analysis uses the library already loaded in Tagcast. It does not contact metadata

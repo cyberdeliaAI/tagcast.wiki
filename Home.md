@@ -2,12 +2,13 @@
 
 Tagcast lets you browse, play and tidy your iBroadcast music library. It runs on your computer and saves the changes you approve to your iBroadcast account. Your existing local music files stay unchanged. Choose the desktop app for macOS, Windows or Linux, or run the same application in your browser with Python. Tagcast is an independent application for iBroadcast.
 
-[Tagcast website](https://tagcast.app/) · [Download Tagcast 1.9.9](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.9) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
+[Tagcast website](https://tagcast.app/) · [Download Tagcast 2.2.0](https://github.com/cyberdeliaAI/tagcast/releases/tag/v2.2.0) · [Source code](https://github.com/cyberdeliaAI/tagcast) · [Report a problem](https://github.com/cyberdeliaAI/tagcast/issues) · [Release history](Release-history)
 
-<a id="tagcast-198"></a>
-<a id="tagcast-199"></a>
+<a id="tagcast-220"></a>
 
-**Tagcast 1.9.9 is the current stable release.** Press Play in your [saved queue](Playback-and-queue#keeping-a-queue) while the album overview loads. [Original FLAC albums](Gapless-playback#preparation-and-controls) can start playing before the first track finishes downloading. See the [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v1.9.9) for the full list.
+**Tagcast 2.2.0 is the current stable release.** [Work through a Health check](Overview-and-metadata-health#work-through-a-check) album by album, mark tracks to [fix later](Overview-and-metadata-health#fix-later) while you listen, and [check unconfirmed saves again](Saving-and-history#check-again). [Uploads](Music-uploads#compare-with-your-library) show which files you already have. See the [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v2.2.0) for the full list.
+
+Tagcast 2.0 redesigned the interface. Screenshots and some guides still show the earlier layout; screenshot captions name their version.
 
 ## Start here
 
@@ -15,7 +16,7 @@ You need an iBroadcast account to use your own library. Without one you can brow
 
 1. [Install Tagcast](Getting-started) for your computer.
 2. [Connect iBroadcast](Connecting-to-iBroadcast) and keep Tagcast open while you approve access on the iBroadcast website.
-3. Open **Album artists**, **Albums** or **Tracks** and press **Play**. You can use Tagcast purely as a player.
+3. Open **Artists**, **Albums** or **Tracks** and press **Play**. You can use Tagcast purely as a player.
 4. To edit, open an album and choose **Edit → Review draft →**, then check the before and after values before you save. First read [Multi-disc albums](Multi-disc-albums).
 
 Not sure what changes where? Read [What is saved where](Whats-saved-where). If something goes wrong, start with [Troubleshooting](Troubleshooting).
@@ -54,7 +55,7 @@ Browse, rate, tag and edit what is in your library.
 
 Find and fix problems, remove duplicates and check results.
 
-- [Overview and metadata health](Overview-and-metadata-health): see what is missing
+- [Health and Overview](Overview-and-metadata-health): see what is missing and work through it album by album
 - [Metadata cleanup](Metadata-cleanup) and [Album and track years](Album-and-track-years): reviewed changes across many albums
 - [Trash and duplicate copies](Trash-and-duplicates): reviewed moves and emptying of iBroadcast's trash
 - [Multi-disc albums](Multi-disc-albums): the iBroadcast setting to check before editing
@@ -85,6 +86,10 @@ Optional features, imports and exports.
 
 Older bookmarks lead to their matching release summaries:
 
+- <a id="tagcast-210"></a>[Tagcast 2.1.0](Release-history#tagcast-210)
+- <a id="tagcast-200"></a>[Tagcast 2.0.0](Release-history#tagcast-200)
+- <a id="tagcast-199"></a>[Tagcast 1.9.9](Release-history#tagcast-199)
+- <a id="tagcast-198"></a>[Tagcast 1.9.8](Release-history#tagcast-198)
 - <a id="tagcast-197"></a>[Tagcast 1.9.7](Release-history#tagcast-197)
 - <a id="tagcast-195"></a>[Tagcast 1.9.5](Release-history#tagcast-195)
 - <a id="tagcast-190"></a>[Tagcast 1.9.0](Release-history#tagcast-190)

@@ -15,9 +15,13 @@ Open an album artist to browse their albums using the usual search, filters, sor
 
 *Tagcast 1.7.0 guide capture, 11 November 2026. Pet Shop Boys' artist page with About this artist expanded and TheAudioDB identified as the source.*
 
+## Appears on
+
+Below an artist's own albums, **Appears on** lists albums by others on which the artist is credited as a performer, such as compilations. Open or play them like any other album. **Select** and **Edit albums…** apply only to the artist's own albums.
+
 ## Similar in your library
 
-Open **Similar in your library**, below **About this artist**, to find up to six albums by related artists already in your loaded iBroadcast library. Open, Play and Queue use the normal album controls; discovery itself changes neither playback nor metadata. A suggested album's breadcrumb reads **Discover from [artist]**, and Back restores the artist page and completed suggestions.
+Open the **Similar** tab on an artist page to find up to six albums by related artists already in your loaded iBroadcast library. Open, Play and Queue use the normal album controls; discovery itself changes neither playback nor metadata. A suggested album's breadcrumb reads **Discover from [artist]**, and Back restores the artist page and completed suggestions.
 
 Choose **ListenBrainz**, **Last.fm** or **Local genres** under **Settings → Discovery → Similar music**. ListenBrainz is the default when no choice is saved.
 
@@ -25,7 +29,7 @@ Choose **ListenBrainz**, **Last.fm** or **Local genres** under **Settings → Di
 - **Last.fm** uses the source and API key you configure under **Settings → Sources & keys**. A successful lookup without library matches falls back to local genres. Missing keys and provider errors are shown.
 - **Local genres** uses the genre labels in your loaded library.
 
-Only opening the disclosure or choosing **Refresh suggestions** starts a lookup. The source label identifies the results and the provider credit appears below the cards. See the [technical discovery guide](https://github.com/cyberdeliaAI/tagcast/blob/v1.9.8/docs/discover.md) for matching and privacy details.
+Only opening the tab or choosing **Refresh suggestions** starts a lookup. The source label identifies the results and the provider credit appears below the cards. See the [technical discovery guide](https://github.com/cyberdeliaAI/tagcast/blob/v1.9.8/docs/discover.md) for matching and privacy details.
 
 ## Optional artist biographies
 

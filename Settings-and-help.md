@@ -6,13 +6,14 @@ Open **Settings** at the bottom of the sidebar. It is a normal page inside the a
 
 | Category | Main controls | When changes apply |
 | --- | --- | --- |
+| [Optional features](#optional-features) | Every feature you can switch on or off, on one page | As in the feature's own category; the **Save** button appears when needed. |
 | [Interface](#interface) | Language, sidebar shortcuts and order | Immediate local choices; language also synchronises with server settings when available. |
-| [Playback](#playback) | Compact-player labels, Now playing view, experimental Gapless, streaming quality, play reporting, queue synchronisation | Display and Gapless choices apply immediately or on the next opening or track. Server preferences need **Save changes**. |
+| [Playback](#playback) | Player labels, Now playing view, experimental Gapless, streaming quality, play reporting, queue synchronisation | Display and Gapless choices apply immediately or on the next opening or track. Server preferences need **Save changes**. |
 | [Library & editing](#library--editing) | Metadata editing and multi-disc guidance | The editing preference applies immediately. |
 | [Discovery](#discovery) | Similar music, 1001 Albums, artist biographies, album information | **Save changes**; analyses remain explicit. |
 | [Appearance](#appearance) | Light, Dark or Auto, colour palette, custom themes | Immediate local choices; a custom theme applies when you save it. |
 | [Sources & keys](#online-sources--keys) | Source selection, keys, automatic editor lookup | **Save changes**; removing a key submits the current server settings. |
-| [Data & files](#data--files) | Library metadata export, Change history export, music uploads, reviewed trash emptying | Explicit preparation, download and approval actions. |
+| [Data & files](#data--files) | Library metadata export, comparing exports, Change history export, music uploads, reviewed trash emptying | Explicit preparation, download and approval actions. |
 | [About & updates](#about--updates) | Community and update controls | Links and manual checks are explicit; the daily automatic-check switch needs Save. The desktop dialog has a separate local automatic-download preference. |
 
 Server-backed preferences need the Tagcast server. **Discard changes** discards only unsaved server preferences; it does not undo browser choices that already applied immediately. Warnings and errors stay visible. For where each setting lives, see [What is saved where](Whats-saved-where).
@@ -22,6 +23,12 @@ Server-backed preferences need the Tagcast server. **Discard changes** discards 
 A server-settings submission is validated in full before the active configuration changes. An invalid key or field, or a failed save to disk, leaves the previous configuration, requested OAuth scopes and running services in place, and omitted fields keep their values. Correct the error, review the form and submit again.
 
 Saved preferences never grant new OAuth permissions: features that need extra scopes still need the explicit reconnect and approval flow. Immediate browser or profile choices stay separate and may already have applied, so Discard changes or a failed server save does not undo them.
+
+## Optional features
+
+**Settings → Optional features** lists everything you can switch on or off. Each feature has a short description of what it does and what it sends. The list is grouped into features that use other online services, use your iBroadcast account, or stay on this computer.
+
+A switch here is the same setting as in its own category. **More in …** opens that category. A feature that your browser, streaming quality or account does not support stays disabled.
 
 <a id="interface-and-playback-settings"></a>
 
@@ -59,9 +66,7 @@ The sidebar scrolls vertically without a horizontal scrollbar, and long labels w
 
 These are immediate local display preferences. Audio playback, streaming quality and the queue are unchanged.
 
-- **Open Now playing from the cover** chooses **Listening page** (default) or **Side panel**.
-- **Player controls** chooses **Compact (default)** or **Spacious**.
-- **Show file format and stream quality in the compact player** and **Show track artists in the compact player** are on by default. Hiding a label does not change the stream or remove information from track and album pages or the expanded view.
+- **Show file format and stream quality in the player bar** and **Show other track artists alongside the album artist** decide what the player bar shows. Hiding a label does not change the stream or remove information from track and album pages or the expanded view.
 - **Listening page visualisation** offers Off (default), Spectrum or Stereo VU meters.
 - **Fullscreen visualizations → Visualization** offers Off, Random and eleven effects for the expanded view. Random rotates after 30 seconds of visible playback. It is off by default and independent of the listening page's Spectrum / VU setting. See [effects, rotation and browser limits](Now-playing#optional-music-visualizations).
 - **Now playing view** chooses **Fullscreen** (default) or **In app window** for the expanded view. Both keep the same audio and queue, and the desktop **View → Toggle Full Screen** command is independent. **Now playing artwork** chooses **Album cover** (default), **Spinning CD** or **Vinyl**. See [Now playing](Now-playing#fullscreen-now-playing).
@@ -136,6 +141,10 @@ Select the providers used for metadata, image and lyrics suggestions. A selected
 ### Export library metadata
 
 Choose the optional data to include, then **Prepare JSON export** or **Prepare CSV ZIP**. When it is ready, choose **Download**. The export covers the complete loaded library, not filtered results, leaves out audio and images, and has no restore function. See [the export guide](Exporting-library-metadata).
+
+### Compare two exports
+
+See what changed between two JSON exports, or between an export and the loaded library. The files stay on your computer. See [comparing exports](Exporting-library-metadata#compare-two-exports).
 
 ### Change history
 

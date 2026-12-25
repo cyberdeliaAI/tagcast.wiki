@@ -25,7 +25,7 @@
 - [Merge](Merge-albums) · [Split](Split-albums) albums
 
 **Cleaning and organising**
-- [Overview and metadata health](Overview-and-metadata-health)
+- [Health and Overview](Overview-and-metadata-health)
 - [Metadata cleanup](Metadata-cleanup)
 - [Trash and duplicates](Trash-and-duplicates)
 - [Multi-disc albums](Multi-disc-albums)

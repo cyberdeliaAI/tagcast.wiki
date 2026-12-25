@@ -12,6 +12,7 @@ Tagcast runs on your computer. **Changes you approve can be saved to your iBroad
 | Album covers and artist images | iBroadcast, after a separate image comparison and save. | Artist images affect that artist throughout iBroadcast. Artwork Undo needs a previous image. |
 | Stars, track hearts and track thumbs-down | iBroadcast ratings. | Track heart = rating 5; thumbs-down = 1; clearing = 0. Album/artist stars are independent of their local hearts. |
 | Album and album-artist hearts | Account-specific files in the Tagcast settings folder on this computer. | Shared by browsers using that same folder, but not automatically copied to another computer or shown as hearts in other iBroadcast apps. |
+| Fix later list and notes, albums left as they are in a Health check, and saved cleanup rules | Account-specific files in the Tagcast settings folder on this computer. | Never sent to iBroadcast. See [Fix later](Overview-and-metadata-health#fix-later) and [saved rules](Metadata-cleanup#saved-rules). |
 | Tags and playlists/folders | iBroadcast, after their explicit reviewed actions. | Deleting a label, playlist or folder is different from moving music to trash. Tagcast provides no Undo for these actions. |
 | Tracks moved to trash | iBroadcast's trash. | They leave the active library. Restore music in iBroadcast itself; Tagcast cannot restore or permanently delete it. |
 | Ordinary play queue | This browser/desktop profile and local address, separately per account; up to 10,000 entries. | Order, selected track, Up next, Repeat and Shuffle can be restored against current library metadata, without autoplay. Elapsed playback time is not restored. **Save as playlist…** creates a native iBroadcast list; optional [queue synchronisation](Queue-synchronisation) is separate. |
@@ -22,7 +23,7 @@ Tagcast runs on your computer. **Changes you approve can be saved to your iBroad
 | Explicitly paused playlist imports, Cleanup/duplicate reports and 1001 Albums links/results | Account-specific local Tagcast files. | Retained across restarts according to each workflow. Resume and any new write still require explicit checks/review. |
 | Ordinary unsaved metadata/lyrics drafts and selected lyrics files | Memory in the current page; ordinary playlist-import drafts also use temporary server memory. | Do not rely on a reload/restart to preserve them. Explicit **Pause import** is the playlist-import exception. |
 | Downloaded album audio | The chosen folder on the computer running Tagcast; integrity manifests sit beside the music. | Creates separate copies without changing existing files or the iBroadcast library. Options persist in the Tagcast settings folder; the selection and progress remain session-local. See [Downloads](Downloads). |
-| Exported metadata or Change history | A downloaded file you choose to keep. | Read-only records, not a restore feature or a backup of audio/image files. |
+| Exported metadata or Change history | A downloaded file you choose to keep. | Read-only records, not a restore feature or a backup of audio/image files. Two JSON exports can be [compared](Exporting-library-metadata#compare-two-exports). |
 
 For operating steps, see [favourites and ratings](Ratings-and-favourites), [saving and recovery](Saving-and-history), [playlist import](Importing-playlists) and [metadata export](Exporting-library-metadata).
 

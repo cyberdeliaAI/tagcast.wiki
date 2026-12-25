@@ -4,7 +4,7 @@
 
 Tagcast starts on **Album artists**. Choose an artist to see their albums, or use **Albums** to browse the whole collection. Search, filter, sort, and switch between covers and a compact list.
 
-[Pages](#pages-you-can-browse) · [Search, filter and sort](#search-filter-and-sort) · [Continuous scroll](#continuous-scroll) · [Random order](#random-order-and-random-playback) · [Upload folders](#upload-folders-and-date-uploaded) · [Library refresh](#cached-browsing-and-library-refresh) · [Related pages](#related-pages)
+[Pages](#pages-you-can-browse) · [Search everything](#search-everything) · [Search, filter and sort](#search-filter-and-sort) · [Continuous scroll](#continuous-scroll) · [Random order](#random-order-and-random-playback) · [Upload folders](#upload-folders-and-date-uploaded) · [Library refresh](#cached-browsing-and-library-refresh) · [Related pages](#related-pages)
 
 ## Pages you can browse
 
@@ -18,7 +18,8 @@ Albums and Album artists offer **24, 50, 100 or 200 items per page**. Tracks, Fa
 | **Tags** | Browse custom iBroadcast labels, including empty tags. Manage assignments on albums or individual tracks, or create, rename and delete labels after review. See [Tags](Tags). |
 | **Release year** | Browse albums by track year, falling back to album year. Tracks without either appear under **Unknown year**. |
 | **Decades** | Choose a period such as **1980s** for a random selection of albums. **Surprise me again** gives you another selection; use the page-size control to choose how many to show. |
-| **Overview** | Collection totals, account settings and metadata health. See [Overview and metadata health](Overview-and-metadata-health). |
+| **Compilations** | Browse the albums credited to Various Artists, under **Browse**. |
+| **Health / Overview** | What is missing, and your collection in numbers. See [Health and Overview](Overview-and-metadata-health). |
 | **Tracks** | Search every track by title, artist, album or composer. Case and accents do not matter: `bjork` finds Björk. Searches return at most 1,000 results. Open a result's album or play from that track. |
 
 Track artist, composer, genre and year cards open **matching albums**, not a separate track list. One matching active track is enough to include an album. Multi-disc sets stay together and count as one album. Decades use the same year fallback and leave out tracks with unknown years.
@@ -32,6 +33,10 @@ Track artist, composer, genre and year cards open **matching albums**, not a sep
 [![Album artist grid with search, filters and fixed Name, Rating and Random controls.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-artists.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/440199a359fd2df2fd615e3222fb36afbc13427c/docs/screenshots/2026-11-13-1.9.0/album-artists.png)
 
 *Tagcast 1.9.0, 13 November 2026. Album artists with the fixed sort controls below search.*
+
+## Search everything
+
+Press **⌘K** on macOS or **Ctrl+K** on Windows and Linux, type at least two characters and press Enter. The first page shows the best result, a few songs and matching albums. Open the **Artists**, **Albums** or **Songs** tab, or choose **Show all**, to go through every match. Case and accents do not matter.
 
 ## Search, filter and sort
 

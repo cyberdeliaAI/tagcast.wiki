@@ -8,11 +8,11 @@ Use Cleanup for explicitly reviewed label changes across the library. It stays s
 
 A preview makes no changes. Review the selected albums and approve processing explicitly. Jobs are not transactional and have no automatic batch Undo. Export the report, and read [recovery guidance](Saving-and-history#if-a-save-is-unconfirmed-blocked-or-interrupted), before you resume an interrupted job.
 
-[Batch cleanup](#batch-metadata-cleanup) · [Album and track years](#album-and-track-years) · [Split combined album artists](#split-combined-album-artists-in-cleanup)
+[Batch cleanup](#batch-metadata-cleanup) · [Featured artists](#featured-artists-in-track-titles) · [Saved rules](#saved-rules) · [Album and track years](#album-and-track-years) · [Split combined album artists](#split-combined-album-artists-in-cleanup)
 
 ## Batch metadata cleanup
 
-1. Open **Overview → Metadata health → Clean up metadata…**, or use the shortcut in the **Combined genres** album filter.
+1. Open **Health → Clean up metadata…**, or use the shortcut in the **Combined genres** album filter.
 2. Prepare a library-wide preview for combined genres, album artists, track artists or composers.
    - The separate **Review genre labels** category lets you choose one exact stored label and enter its replacements, one per line, without guessing slash or comma separators.
    - **Remove this label from matching tracks** explicitly removes only that label. Other genres are kept, and the genre is cleared when it was the only one.
@@ -24,6 +24,22 @@ Changes are saved to iBroadcast in checked batches, with progress, stop and resu
 - Each batch contains at most **200 tracks from 20 displayed albums** and is read back before the next batch. Conflicts, request errors or unconfirmed writes stop the job. Resume is explicit and rechecks the current values.
 - Preparing a preview saves nothing. See the [cleanup instructions](https://github.com/cyberdeliaAI/tagcast/blob/main/docs/metadata-cleanup.md) for the complete steps, exact genre replacement and recovery.
 
+## Featured artists in track titles
+
+This category finds titles that end with a marked guest, such as `Song (feat. Guest)`, `Song [ft. Guest]` or `Song feat. Guest`. After your approval the title becomes `Song`, and the guest becomes an additional artist credit with the phrase `feat.`
+
+- If the guest already has a performer credit, only the title changes.
+- A guest who is not in your library yet becomes a new artist. The preview marks those names, so check their spelling.
+- Titles that may name several artists, such as `Song (feat. A & B)`, are left alone unless that whole text is an artist in your library. The preview lists them, so you can correct them in the track editor.
+
+There is no batch Undo. Start with a few albums, check the result, and then continue.
+
+## Saved rules
+
+**Save as rule** keeps the chosen category, or a genre label with its replacements, for your account. The next time you open Clean up metadata, each rule shows how many tracks it would change in the loaded library, for example after new uploads. **Prepare preview** opens the normal preview; you still review, approve and start it yourself.
+
+Rules stay on this computer. Removing a rule does not change your library.
+
 <a id="album-and-track-years-next-release"></a>
 
 ## Album and track years
@@ -34,7 +50,7 @@ See the illustrated [album and track years guide](Album-and-track-years).
 
 ## Split combined album artists in Cleanup
 
-1. Open **Overview → Metadata health → Clean up metadata…**, choose **Album artists**, then **Prepare preview**. This reads the complete active native library. It does not write to iBroadcast or use a CSV export.
+1. Open **Health → Clean up metadata…**, choose **Album artists**, then **Prepare preview**. This reads the complete active native library. It does not write to iBroadcast or use a CSV export.
 2. Check the preview. Only semicolons split names; commas, slashes and ampersands stay intact. For `Caetano Veloso;Gal Costa`, the preview shows **Primary: Caetano Veloso** and **Additional: Gal Costa**. Review every proposed disc.
 3. Exclude albums to keep their entire displayed sets, tick the approval box, then choose **Start selected albums**.
 
@@ -54,6 +70,6 @@ See the [detailed cleanup instructions](https://github.com/cyberdeliaAI/tagcast/
 
 ## Possible missing guest credits
 
-Open **Overview → Metadata health → Artist cleanup…** and choose **Analyse guest credits**. Tagcast reads the loaded library for explicit credits such as `(feat. Artist)` in track titles. It lists possible omissions by album when the named guest matches one existing artist and has no matching track credit.
+Open **Health → Artist cleanup…** and choose **Analyse guest credits**. Tagcast reads the loaded library for explicit credits such as `(feat. Artist)` in track titles. It lists possible omissions by album when the named guest matches one existing artist and has no matching track credit.
 
 Choose **Open track editor** to inspect a result. Changes use the standard review and save. Run the analysis again after the library changes.

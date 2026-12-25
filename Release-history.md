@@ -4,7 +4,19 @@
 
 A short summary of each public release, newest first, with links to the full release notes and to the guides that describe the feature today. The guides always describe the **current** release. The release notes on GitHub list downloads, checksums and known limitations for each version.
 
-[1.9.9](#tagcast-199) · [1.9.8](#tagcast-198) · [1.9.7](#tagcast-197) · [1.9.5](#tagcast-195) · [1.9.0](#tagcast-190) · [1.8.0](#tagcast-180) · [1.7.0](#tagcast-170) · [1.6.5](#tagcast-165) · [1.6.0](#tagcast-160) · [1.5.5](#tagcast-155) · [1.4.0](#tagcast-140) · [1.3.0](#tagcast-130) · [1.2.0](#tagcast-120) · [1.1.0](#tagcast-110) · [1.0.0](#tagcast-100) · [0.85](#tagcast-0851) · [0.80.0](#tagcast-0800)
+[2.2.0](#tagcast-220) · [2.1.0](#tagcast-210) · [2.0.0](#tagcast-200) · [1.9.9](#tagcast-199) · [1.9.8](#tagcast-198) · [1.9.7](#tagcast-197) · [1.9.5](#tagcast-195) · [1.9.0](#tagcast-190) · [1.8.0](#tagcast-180) · [1.7.0](#tagcast-170) · [1.6.5](#tagcast-165) · [1.6.0](#tagcast-160) · [1.5.5](#tagcast-155) · [1.4.0](#tagcast-140) · [1.3.0](#tagcast-130) · [1.2.0](#tagcast-120) · [1.1.0](#tagcast-110) · [1.0.0](#tagcast-100) · [0.85](#tagcast-0851) · [0.80.0](#tagcast-0800)
+
+## Tagcast 2.2.0
+
+[Work through a Health check](Overview-and-metadata-health#work-through-a-check) album by album and keep a [Fix later](Overview-and-metadata-health#fix-later) list of tracks you marked while listening. Cleanup can move [featured artists from titles to credits](Metadata-cleanup#featured-artists-in-track-titles) and keeps [saved rules](Metadata-cleanup#saved-rules). [Check again](Saving-and-history#check-again) compares unconfirmed saves with a fresh library, and [two exports can be compared](Exporting-library-metadata#compare-two-exports). [Uploads](Music-uploads#check-albums) inspect local albums and [compare them with your library](Music-uploads#compare-with-your-library). Artist pages show where an artist [appears on](Artist-profiles#appears-on) other albums, and [Optional features](Settings-and-help#optional-features) lists every opt-in feature on one page. [Release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v2.2.0).
+
+## Tagcast 2.1.0
+
+Artist radio from an artist's **Similar** tab, playing and shuffling track search results, a sleep timer in Now playing, and a ten-band equalizer with volume levelling under **Sound**. Albums can be added to a playlist from their **+** menu. [Release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v2.1.0).
+
+## Tagcast 2.0.0
+
+A redesigned interface: a sidebar grouped under **Listen**, **Library** and **Manage**, **Search everything** (⌘K or Ctrl+K), a separate [Health page](Overview-and-metadata-health), tabs on artist pages and one responsive player bar. Sidebar shortcuts reset once when you upgrade from 1.9.9. See the [2.0.0 screenshots](Screenshots#tagcast-200--2-december-2026) and the [release notes](https://github.com/cyberdeliaAI/tagcast/releases/tag/v2.0.0).
 
 ## Tagcast 1.9.9
 

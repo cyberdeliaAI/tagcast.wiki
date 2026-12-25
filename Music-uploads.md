@@ -4,7 +4,7 @@
 
 Uploads add selected local music to your own iBroadcast library. The feature starts **off**. It does not watch folders, synchronise deletions or change your local files. Requires Tagcast 1.2.0 or later.
 
-[Enable](#enable-and-authorize) · [Choose and review](#choose-prepare-and-review) · [Start](#start-and-follow-progress) · [Find the new music](#find-the-new-music) · [Privacy and recovery](#privacy-interruption-and-recovery)
+[Enable](#enable-and-authorize) · [Choose and review](#choose-prepare-and-review) · [Check albums](#check-albums) · [Compare with your library](#compare-with-your-library) · [Start](#start-and-follow-progress) · [Find the new music](#find-the-new-music) · [Privacy and recovery](#privacy-interruption-and-recovery)
 
 ## Enable and authorize
 
@@ -17,15 +17,36 @@ Once the permission is approved, the approval button disappears. Enabling the se
 
 ## Choose, prepare and review
 
-In the desktop app, use **Choose files…** or **Choose folder…**. To type paths, expand **File and folder paths**. Browser users enter complete paths on the computer running Tagcast, one per line. A folder includes its non-hidden subfolders; hidden files and symbolic links are skipped.
+In the desktop app, use **Choose files…** or **Choose folder…**, or drop files and album folders on the page. To type paths, expand **File and folder paths**. Browser users enter complete paths on the computer running Tagcast, one per line. A folder includes its non-hidden subfolders; hidden files and symbolic links are skipped.
 
 Choose **Prepare & review**. Tagcast reads your selection and checks the supported formats and iBroadcast's list of uploaded file hashes. Audio is not sent yet. The review supports up to 100 chosen paths, 1,000 discovered files and 1.5 GB per file.
 
-The review separates new files, identical copies that are already uploaded, duplicates within your selection, and unreadable or unsupported files. **MD5 matching finds byte-identical files only.** Different tags, artwork or encoding make a different file even if the recording sounds the same. Tagcast does not infer audio identity.
+The review separates new files, identical copies that are already uploaded, duplicates within your selection, and unreadable or unsupported files. **MD5 matching finds byte-identical files only.** Different tags, artwork or encoding make a different file even if the recording sounds the same. Tagcast does not infer audio identity. It does compare tags with your library; see [below](#compare-with-your-library).
 
 [![Reviewed local music files marked Ready to upload and the explicit Start uploads button; the page states that no music has been uploaded.](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/upload-review.png)](https://raw.githubusercontent.com/cyberdeliaAI/tagcast/7ede266defb72a1edba9e76dc882de5a96e06399/docs/screenshots/2026-11-11-guide/upload-review.png)
 
 *Tagcast 1.7.0 guide capture, 11 November 2026. Reviewed local music files marked Ready to upload and the explicit Start uploads button; the page states that no music has been uploaded.*
+
+## Check albums
+
+**Check albums** is optional. It reads the tags, covers and disc numbers of your selection on this computer and lists what deserves a look, such as missing tags, different album titles, gaps in track numbers or no embedded front cover. Open a track to see its details.
+
+The report is advice. It sends nothing to iBroadcast, changes no file and does not block an upload. Correct files in your own tag editor and run the check again if you like.
+
+## Compare with your library
+
+**Prepare & review** compares your files with the loaded library by title, artist, album artist, track number, disc and duration. For each possible match you choose:
+
+- **Keep existing** (the default) skips your local file.
+- **Replace with local FLAC** uploads your file as a replacement. This makes sense when the copy in your library is an MP3 and your FLAC comes from a lossless source. Converting an MP3 to FLAC does not restore quality.
+- **Upload anyway** is offered when Tagcast is not sure that both are the same recording.
+
+**Tagcast does not replace a file itself.** It uploads the new copy, and your duplicate settings in iBroadcast decide what happens to the older one. After processing, choose **Reload library**:
+
+- If only the new copy is active, the result says that the replacement was verified.
+- If both are active, **Review old copies on this album** opens the normal trash confirmation for the older copies. Cancel to keep them.
+
+A new copy can have a different track ID. Do not assume that playlists, ratings, play counts or earlier edits move with it. Different spellings or missing tags can hide a match.
 
 ## Start and follow progress
 
